@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_amb_emit_4_0_jellyfish_swim_fast",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_amb_emit_4_0_jellyfish_swim_fast",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2498826315,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2498826315,
+                "SoundBankPathName": "Event/play_amb_emit_4_0_jellyfish_swim_fast.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_amb_emit_4_0_jellyfish_swim_fast",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 335535946,
+                "MediaPathName": "Media/335535946.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_jellyfish_swim_fast.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_amb_emit_4_0_jellyfish_swim_fast"
+          }
+        }
+      ],
+      "DebugName": "play_amb_emit_4_0_jellyfish_swim_fast",
+      "EventId": 2498826315
+    },
+    "MaximumDuration": 0.1,
+    "MinimumDuration": 0.1,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

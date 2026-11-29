@@ -1,0 +1,79 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_role_anna_bat_ui_alter_tips",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_role_anna_bat_ui_alter_tips",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2592345850,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2592345850,
+                "SoundBankPathName": "Event/play_role_anna_bat_ui_alter_tips.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_role_anna_bat_ui_alter_tips",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 357062867,
+                "MediaPathName": "Media/357062867.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Anna\\role_Anna_bat_ui_alter_tips_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 508032929,
+                "MediaPathName": "Media/508032929.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Anna\\role_Anna_bat_ui_alter_tips_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 585449911,
+                "MediaPathName": "Media/585449911.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Anna\\role_Anna_bat_ui_alter_tips_01.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_role_anna_bat_ui_alter_tips"
+          }
+        }
+      ],
+      "DebugName": "play_role_anna_bat_ui_alter_tips",
+      "EventId": 2592345850
+    },
+    "MaximumDuration": 1.5439534,
+    "MinimumDuration": 1.4572979,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

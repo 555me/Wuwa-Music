@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_amb_emit_4_0_plant_leaves",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_amb_emit_4_0_plant_leaves",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1431684749,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1431684749,
+                "SoundBankPathName": "Event/play_amb_emit_4_0_plant_leaves.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_amb_emit_4_0_plant_leaves",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 106987668,
+                "MediaPathName": "Media/106987668.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_plant_leaves_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 220430633,
+                "MediaPathName": "Media/220430633.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_plant_leaves_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 248434901,
+                "MediaPathName": "Media/248434901.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_plant_leaves_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 541852340,
+                "MediaPathName": "Media/541852340.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_plant_leaves_02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_amb_emit_4_0_plant_leaves"
+          }
+        }
+      ],
+      "DebugName": "play_amb_emit_4_0_plant_leaves",
+      "EventId": 1431684749
+    },
+    "MaximumDuration": 0.1,
+    "MinimumDuration": 0.1,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

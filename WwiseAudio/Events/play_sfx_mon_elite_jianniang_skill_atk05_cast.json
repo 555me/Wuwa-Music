@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_elite_jianniang_skill_atk05_cast",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_elite_jianniang_skill_atk05_cast",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3929502756,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3929502756,
+                "SoundBankPathName": "Event/play_sfx_mon_elite_jianniang_skill_atk05_cast.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_elite_jianniang_skill_atk05_cast",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 626764144,
+                "MediaPathName": "Media/626764144.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Elite\\jianniang\\sfx_mon_elite_jianniang_skill_atk05_cast.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_elite_jianniang_skill_atk05_cast"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_elite_jianniang_skill_atk05_cast",
+      "EventId": 3929502756
+    },
+    "MaximumDuration": 2.4612708,
+    "MinimumDuration": 2.4612708,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

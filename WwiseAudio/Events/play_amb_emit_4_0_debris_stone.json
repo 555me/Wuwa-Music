@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_amb_emit_4_0_debris_stone",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_amb_emit_4_0_debris_stone",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3057234688,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3057234688,
+                "SoundBankPathName": "Event/play_amb_emit_4_0_debris_stone.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_amb_emit_4_0_debris_stone",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 46331479,
+                "MediaPathName": "Media/46331479.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_debris_stone_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 327358727,
+                "MediaPathName": "Media/327358727.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_debris_stone_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 714362031,
+                "MediaPathName": "Media/714362031.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_debris_stone_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 932904793,
+                "MediaPathName": "Media/932904793.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_debris_stone_04.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_amb_emit_4_0_debris_stone"
+          }
+        }
+      ],
+      "DebugName": "play_amb_emit_4_0_debris_stone",
+      "EventId": 3057234688
+    },
+    "MaximumDuration": 0.1,
+    "MinimumDuration": 0.1,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

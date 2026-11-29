@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_chaoxi_tower_close",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_chaoxi_tower_close",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 541754737,
+            "SoundBanks": [
+              {
+                "SoundBankId": 541754737,
+                "SoundBankPathName": "Event/play_sfx_gp_chaoxi_tower_close.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_chaoxi_tower_close",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 137039827,
+                "MediaPathName": "Media/137039827.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_YUKI\\sfx_gp_chaoxi_tower_close.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_chaoxi_tower_close"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_chaoxi_tower_close",
+      "EventId": 541754737
+    },
+    "MaximumDuration": 2.3160834,
+    "MinimumDuration": 2.3160834,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 3000.0
+  }
+]

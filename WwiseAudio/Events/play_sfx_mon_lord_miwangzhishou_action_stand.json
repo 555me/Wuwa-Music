@@ -1,0 +1,109 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_lord_miwangzhishou_action_stand",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_lord_miwangzhishou_action_stand",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 499193048,
+            "SoundBanks": [
+              {
+                "SoundBankId": 499193048,
+                "SoundBankPathName": "Event/play_sfx_mon_lord_miwangzhishou_action_stand.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_lord_miwangzhishou_action_stand",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 36338042,
+                "MediaPathName": "Media/36338042.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Lord\\miwangzhishou\\sfx_mon_lord_miwangzhishou_action_stand_05.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 266724587,
+                "MediaPathName": "Media/266724587.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Lord\\miwangzhishou\\sfx_mon_lord_miwangzhishou_action_stand_06.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 463390475,
+                "MediaPathName": "Media/463390475.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Lord\\miwangzhishou\\sfx_mon_lord_miwangzhishou_action_stand_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 686877587,
+                "MediaPathName": "Media/686877587.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Lord\\miwangzhishou\\sfx_mon_lord_miwangzhishou_action_stand_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 761853161,
+                "MediaPathName": "Media/761853161.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Lord\\miwangzhishou\\sfx_mon_lord_miwangzhishou_action_stand_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 865291084,
+                "MediaPathName": "Media/865291084.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Lord\\miwangzhishou\\sfx_mon_lord_miwangzhishou_action_stand_02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_lord_miwangzhishou_action_stand"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_lord_miwangzhishou_action_stand",
+      "EventId": 499193048
+    },
+    "MaximumDuration": 29.504,
+    "MinimumDuration": 17.004,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 10000.0
+  }
+]

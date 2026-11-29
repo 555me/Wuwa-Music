@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_vo_luxier_com_breakweak",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_vo_luxier_com_breakweak",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 433647557,
+            "SoundBanks": [
+              {
+                "SoundBankId": 433647557,
+                "SoundBankPathName": "Event/play_vo_luxier_com_breakweak.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_luxier_com_breakweak",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 893887075,
+                "MediaPathName": "Media/893887075.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\luxier\\zh_vo_luxier_com_breakweak_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 695784707,
+                "MediaPathName": "Media/695784707.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\luxier\\ja_vo_luxier_com_breakweak_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 151605967,
+                "MediaPathName": "Media/151605967.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\luxier\\en_vo_luxier_com_breakweak_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 71566146,
+                "MediaPathName": "Media/71566146.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\luxier\\ko_vo_luxier_com_breakweak_tone.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_luxier_com_breakweak"
+          }
+        }
+      ],
+      "DebugName": "play_vo_luxier_com_breakweak",
+      "EventId": 433647557
+    },
+    "MaximumDuration": 1.1355417,
+    "MinimumDuration": 0.0,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

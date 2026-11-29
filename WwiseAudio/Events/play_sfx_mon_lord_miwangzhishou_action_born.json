@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_lord_miwangzhishou_action_born",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_lord_miwangzhishou_action_born",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 333263901,
+            "SoundBanks": [
+              {
+                "SoundBankId": 333263901,
+                "SoundBankPathName": "Event/play_sfx_mon_lord_miwangzhishou_action_born.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_lord_miwangzhishou_action_born",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 838562944,
+                "MediaPathName": "Media/838562944.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Lord\\miwangzhishou\\sfx_mon_lord_miwangzhishou_action_born.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_lord_miwangzhishou_action_born"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_lord_miwangzhishou_action_born",
+      "EventId": 333263901
+    },
+    "MaximumDuration": 9.025521,
+    "MinimumDuration": 9.025521,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

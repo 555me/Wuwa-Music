@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_amb_emit_4_0_chandelier",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_amb_emit_4_0_chandelier",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 449109558,
+            "SoundBanks": [
+              {
+                "SoundBankId": 449109558,
+                "SoundBankPathName": "Event/play_amb_emit_4_0_chandelier.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_amb_emit_4_0_chandelier",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 34235592,
+                "MediaPathName": "Media/34235592.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_chandelier_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 400214412,
+                "MediaPathName": "Media/400214412.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_chandelier_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 611657969,
+                "MediaPathName": "Media/611657969.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_chandelier_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 683953142,
+                "MediaPathName": "Media/683953142.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_chandelier_03.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_amb_emit_4_0_chandelier"
+          }
+        }
+      ],
+      "DebugName": "play_amb_emit_4_0_chandelier",
+      "EventId": 449109558
+    },
+    "MaximumDuration": 0.1,
+    "MinimumDuration": 0.1,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

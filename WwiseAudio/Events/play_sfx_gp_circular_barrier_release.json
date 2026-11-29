@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_circular_barrier_release",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_circular_barrier_release",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2397148991,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2397148991,
+                "SoundBankPathName": "Event/play_sfx_gp_circular_barrier_release.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_circular_barrier_release",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 577476698,
+                "MediaPathName": "Media/577476698.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_YUKI\\sfx_gp_circular_barrier_release.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_circular_barrier_release"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_circular_barrier_release",
+      "EventId": 2397148991
+    },
+    "MaximumDuration": 3.1957293,
+    "MinimumDuration": 3.1957293,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

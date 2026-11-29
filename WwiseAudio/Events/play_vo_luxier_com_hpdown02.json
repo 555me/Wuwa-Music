@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_vo_luxier_com_hpdown02",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_vo_luxier_com_hpdown02",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 96196282,
+            "SoundBanks": [
+              {
+                "SoundBankId": 96196282,
+                "SoundBankPathName": "Event/play_vo_luxier_com_hpdown02.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_luxier_com_hpdown02",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 893105895,
+                "MediaPathName": "Media/893105895.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\luxier\\zh_vo_luxier_com_hpdown02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 475978719,
+                "MediaPathName": "Media/475978719.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\luxier\\ja_vo_luxier_com_hpdown02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 295977061,
+                "MediaPathName": "Media/295977061.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\luxier\\en_vo_luxier_com_hpdown02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 931988318,
+                "MediaPathName": "Media/931988318.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\luxier\\ko_vo_luxier_com_hpdown02_word.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_luxier_com_hpdown02"
+          }
+        }
+      ],
+      "DebugName": "play_vo_luxier_com_hpdown02",
+      "EventId": 96196282
+    },
+    "MaximumDuration": 3.8703334,
+    "MinimumDuration": 0.0,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

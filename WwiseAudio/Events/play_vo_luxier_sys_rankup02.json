@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_vo_luxier_sys_rankup02",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_vo_luxier_sys_rankup02",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 821527771,
+            "SoundBanks": [
+              {
+                "SoundBankId": 821527771,
+                "SoundBankPathName": "Event/play_vo_luxier_sys_rankup02.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_luxier_sys_rankup02",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 619615407,
+                "MediaPathName": "Media/619615407.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\luxier\\zh_vo_luxier_sys_rankup02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 205637495,
+                "MediaPathName": "Media/205637495.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\luxier\\ja_vo_luxier_sys_rankup02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 410937548,
+                "MediaPathName": "Media/410937548.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\luxier\\en_vo_luxier_sys_rankup02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 788376448,
+                "MediaPathName": "Media/788376448.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\luxier\\ko_vo_luxier_sys_rankup02_word.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_luxier_sys_rankup02"
+          }
+        }
+      ],
+      "DebugName": "play_vo_luxier_sys_rankup02",
+      "EventId": 821527771
+    },
+    "MaximumDuration": 2.885,
+    "MinimumDuration": 0.0,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

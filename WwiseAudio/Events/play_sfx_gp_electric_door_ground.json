@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_electric_door_ground",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_electric_door_ground",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3929708556,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3929708556,
+                "SoundBankPathName": "Event/play_sfx_gp_electric_door_ground.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_electric_door_ground",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 836870598,
+                "MediaPathName": "Media/836870598.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_YUKI\\sfx_gp_electric_door_ground.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_electric_door_ground"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_electric_door_ground",
+      "EventId": 3929708556
+    },
+    "MaximumDuration": 2.0691667,
+    "MinimumDuration": 2.0691667,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 3000.0
+  }
+]

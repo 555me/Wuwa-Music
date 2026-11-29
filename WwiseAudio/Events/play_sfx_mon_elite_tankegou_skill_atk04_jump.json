@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_elite_tankegou_skill_atk04_jump",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_elite_tankegou_skill_atk04_jump",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3696472161,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3696472161,
+                "SoundBankPathName": "Event/play_sfx_mon_elite_tankegou_skill_atk04_jump.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_elite_tankegou_skill_atk04_jump",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 169261872,
+                "MediaPathName": "Media/169261872.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Elite\\tankegou\\sfx_mon_elite_tankegou_skill_atk04_jump.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_elite_tankegou_skill_atk04_jump"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_elite_tankegou_skill_atk04_jump",
+      "EventId": 3696472161
+    },
+    "MaximumDuration": 1.3824583,
+    "MinimumDuration": 1.3824583,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

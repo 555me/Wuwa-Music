@@ -1,0 +1,99 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_role_suikai_hit_energy_l1",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_role_suikai_hit_energy_l1",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 34694150,
+            "SoundBanks": [
+              {
+                "SoundBankId": 34694150,
+                "SoundBankPathName": "Event/play_role_suikai_hit_energy_l1.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_role_suikai_hit_energy_l1",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 3885019,
+                "MediaPathName": "Media/3885019.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\Hit\\role_Suikai_hit_energy_l1_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 595323022,
+                "MediaPathName": "Media/595323022.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\Hit\\role_Suikai_hit_energy_l1_05.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 752983481,
+                "MediaPathName": "Media/752983481.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\Hit\\role_Suikai_hit_energy_l1_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 753050710,
+                "MediaPathName": "Media/753050710.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\Hit\\role_Suikai_hit_energy_l1_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 886820246,
+                "MediaPathName": "Media/886820246.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\Hit\\role_Suikai_hit_energy_l1_02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_role_suikai_hit_energy_l1"
+          }
+        }
+      ],
+      "DebugName": "play_role_suikai_hit_energy_l1",
+      "EventId": 34694150
+    },
+    "MaximumDuration": 1.0293022,
+    "MinimumDuration": 0.9715319,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

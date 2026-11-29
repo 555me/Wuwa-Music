@@ -1,0 +1,99 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_role_suikai_bat_explosion_shoupao_l1",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_role_suikai_bat_explosion_shoupao_l1",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2346600849,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2346600849,
+                "SoundBankPathName": "Event/play_role_suikai_bat_explosion_shoupao_l1.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_role_suikai_bat_explosion_shoupao_l1",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 4535659,
+                "MediaPathName": "Media/4535659.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\Explosion\\role_Suikai_bat_explosion_shoupao_l1_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 70111132,
+                "MediaPathName": "Media/70111132.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\Explosion\\role_Suikai_bat_explosion_shoupao_l1_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 78167257,
+                "MediaPathName": "Media/78167257.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\Explosion\\role_Suikai_bat_explosion_shoupao_l1_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 689148555,
+                "MediaPathName": "Media/689148555.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\Explosion\\role_Suikai_bat_explosion_shoupao_l1_05.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 698544345,
+                "MediaPathName": "Media/698544345.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\Explosion\\role_Suikai_bat_explosion_shoupao_l1_03.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_role_suikai_bat_explosion_shoupao_l1"
+          }
+        }
+      ],
+      "DebugName": "play_role_suikai_bat_explosion_shoupao_l1",
+      "EventId": 2346600849
+    },
+    "MaximumDuration": 1.4030776,
+    "MinimumDuration": 0.93644196,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 20000.0
+  }
+]

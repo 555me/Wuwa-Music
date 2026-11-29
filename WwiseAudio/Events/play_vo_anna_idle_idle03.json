@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_vo_anna_idle_idle03",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_vo_anna_idle_idle03",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2125113373,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2125113373,
+                "SoundBankPathName": "Event/play_vo_anna_idle_idle03.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_anna_idle_idle03",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 747763495,
+                "MediaPathName": "Media/747763495.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\anna\\ko_vo_anna_idle_idle03_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 400548540,
+                "MediaPathName": "Media/400548540.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\anna\\zh_vo_anna_idle_idle03_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 582818603,
+                "MediaPathName": "Media/582818603.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\anna\\en_vo_anna_idle_idle03_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 993665291,
+                "MediaPathName": "Media/993665291.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\anna\\ja_vo_anna_idle_idle03_word.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_anna_idle_idle03"
+          }
+        }
+      ],
+      "DebugName": "play_vo_anna_idle_idle03",
+      "EventId": 2125113373
+    },
+    "MaximumDuration": 18.662771,
+    "MinimumDuration": 0.0,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

@@ -1,0 +1,169 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_vo_luxier_skill_skill01",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_vo_luxier_skill_skill01",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 259542866,
+            "SoundBanks": [
+              {
+                "SoundBankId": 259542866,
+                "SoundBankPathName": "Event/play_vo_luxier_skill_skill01.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_luxier_skill_skill01",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 550585704,
+                "MediaPathName": "Media/550585704.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\luxier\\zh_vo_luxier_skill_skill01_03_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 31130664,
+                "MediaPathName": "Media/31130664.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\luxier\\ja_vo_luxier_skill_skill01_03_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 386274587,
+                "MediaPathName": "Media/386274587.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\luxier\\en_vo_luxier_skill_skill01_03_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 91200930,
+                "MediaPathName": "Media/91200930.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\luxier\\ko_vo_luxier_skill_skill01_03_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 150457253,
+                "MediaPathName": "Media/150457253.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\luxier\\zh_vo_luxier_skill_skill01_02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 483604817,
+                "MediaPathName": "Media/483604817.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\luxier\\ja_vo_luxier_skill_skill01_02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 286366607,
+                "MediaPathName": "Media/286366607.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\luxier\\en_vo_luxier_skill_skill01_02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 300094141,
+                "MediaPathName": "Media/300094141.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\luxier\\ko_vo_luxier_skill_skill01_02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 645838778,
+                "MediaPathName": "Media/645838778.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\luxier\\zh_vo_luxier_skill_skill01_01_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 84514715,
+                "MediaPathName": "Media/84514715.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\luxier\\ja_vo_luxier_skill_skill01_01_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 541027906,
+                "MediaPathName": "Media/541027906.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\luxier\\en_vo_luxier_skill_skill01_01_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 856535132,
+                "MediaPathName": "Media/856535132.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\luxier\\ko_vo_luxier_skill_skill01_01_tone.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_luxier_skill_skill01"
+          }
+        }
+      ],
+      "DebugName": "play_vo_luxier_skill_skill01",
+      "EventId": 259542866
+    },
+    "MaximumDuration": 2.535,
+    "MinimumDuration": 0.0,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

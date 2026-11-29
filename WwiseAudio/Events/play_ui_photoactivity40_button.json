@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_ui_photoactivity40_button",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_ui_photoactivity40_button",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1392351201,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1392351201,
+                "SoundBankPathName": "Event/play_ui_photoactivity40_button.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_ui_photoactivity40_button",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 261257481,
+                "MediaPathName": "Media/261257481.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\UI\\sfx_ui_page\\branch_4,0\\photoactivity40\\ui_photoactivity40_button.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_ui_photoactivity40_button"
+          }
+        }
+      ],
+      "DebugName": "play_ui_photoactivity40_button",
+      "EventId": 1392351201
+    },
+    "MaximumDuration": 0.2,
+    "MinimumDuration": 0.2,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

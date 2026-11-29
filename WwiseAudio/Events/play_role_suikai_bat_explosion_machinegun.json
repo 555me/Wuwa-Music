@@ -1,0 +1,99 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_role_suikai_bat_explosion_machinegun",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_role_suikai_bat_explosion_machinegun",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2631939529,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2631939529,
+                "SoundBankPathName": "Event/play_role_suikai_bat_explosion_machinegun.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_role_suikai_bat_explosion_machinegun",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 17154410,
+                "MediaPathName": "Media/17154410.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\Explosion\\role_Suikai_bat_explosion_machinegun_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 650665591,
+                "MediaPathName": "Media/650665591.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\Explosion\\role_Suikai_bat_explosion_machinegun_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 690772767,
+                "MediaPathName": "Media/690772767.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\Explosion\\role_Suikai_bat_explosion_machinegun_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 864750710,
+                "MediaPathName": "Media/864750710.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\Explosion\\role_Suikai_bat_explosion_machinegun_05.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 896618319,
+                "MediaPathName": "Media/896618319.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\Explosion\\role_Suikai_bat_explosion_machinegun_04.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_role_suikai_bat_explosion_machinegun"
+          }
+        }
+      ],
+      "DebugName": "play_role_suikai_bat_explosion_machinegun",
+      "EventId": 2631939529
+    },
+    "MaximumDuration": 1.0293022,
+    "MinimumDuration": 0.9715319,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 20000.0
+  }
+]

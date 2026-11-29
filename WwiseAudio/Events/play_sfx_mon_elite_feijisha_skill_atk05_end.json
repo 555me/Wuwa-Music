@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_elite_feijisha_skill_atk05_end",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_elite_feijisha_skill_atk05_end",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1498151458,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1498151458,
+                "SoundBankPathName": "Event/play_sfx_mon_elite_feijisha_skill_atk05_end.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_elite_feijisha_skill_atk05_end",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 1054553857,
+                "MediaPathName": "Media/1054553857.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Elite\\feijisha\\sfx_mon_elite_feijisha_skill_atk05_end.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_elite_feijisha_skill_atk05_end"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_elite_feijisha_skill_atk05_end",
+      "EventId": 1498151458
+    },
+    "MaximumDuration": 1.2710834,
+    "MinimumDuration": 1.2710834,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

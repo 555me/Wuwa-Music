@@ -1,0 +1,79 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_role_suikai_bat_attack02_wm",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_role_suikai_bat_attack02_wm",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3330286099,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3330286099,
+                "SoundBankPathName": "Event/play_role_suikai_bat_attack02_wm.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_role_suikai_bat_attack02_wm",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 774352375,
+                "MediaPathName": "Media/774352375.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack02_wm_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 941847474,
+                "MediaPathName": "Media/941847474.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack02_wm_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1001826014,
+                "MediaPathName": "Media/1001826014.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack02_wm_03.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_role_suikai_bat_attack02_wm"
+          }
+        }
+      ],
+      "DebugName": "play_role_suikai_bat_attack02_wm",
+      "EventId": 3330286099
+    },
+    "MaximumDuration": 1.5439534,
+    "MinimumDuration": 1.4572979,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 10000.0
+  }
+]

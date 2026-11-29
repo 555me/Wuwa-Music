@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_ordinary_milabo_skill_atk02_jump_hit",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_ordinary_milabo_skill_atk02_jump_hit",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2047344958,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2047344958,
+                "SoundBankPathName": "Event/play_sfx_mon_ordinary_milabo_skill_atk02_jump_hit.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_ordinary_milabo_skill_atk02_jump_hit",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 187476005,
+                "MediaPathName": "Media/187476005.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Ordinary\\milabo\\sfx_mon_ordinary_milabo_skill_atk02_jump_hit_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 486729999,
+                "MediaPathName": "Media/486729999.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Ordinary\\milabo\\sfx_mon_ordinary_milabo_skill_atk02_jump_hit_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 704760079,
+                "MediaPathName": "Media/704760079.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Ordinary\\milabo\\sfx_mon_ordinary_milabo_skill_atk02_jump_hit_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 711175435,
+                "MediaPathName": "Media/711175435.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Ordinary\\milabo\\sfx_mon_ordinary_milabo_skill_atk02_jump_hit_02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_ordinary_milabo_skill_atk02_jump_hit"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_ordinary_milabo_skill_atk02_jump_hit",
+      "EventId": 2047344958
+    },
+    "MaximumDuration": 0.6377083,
+    "MinimumDuration": 0.541125,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

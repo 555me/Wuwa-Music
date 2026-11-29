@@ -1,0 +1,109 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_amb_emit_4_0_crowd_talking",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_amb_emit_4_0_crowd_talking",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2039149705,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2039149705,
+                "SoundBankPathName": "Event/play_amb_emit_4_0_crowd_talking.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_amb_emit_4_0_crowd_talking",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 175683255,
+                "MediaPathName": "Media/175683255.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_bed\\3.0\\3.0_amb_bed 城市\\室外_amb_bed_crowd_outdoor_close_Split_2.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 214791855,
+                "MediaPathName": "Media/214791855.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_bed\\3.0\\3.0_amb_bed 城市\\室外_amb_bed_crowd_outdoor_close_Split_5.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 292586981,
+                "MediaPathName": "Media/292586981.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_bed\\3.0\\3.0_amb_bed 城市\\室外_amb_bed_crowd_outdoor_close_Split_4.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 427690725,
+                "MediaPathName": "Media/427690725.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_bed\\3.0\\3.0_amb_bed 城市\\室外_amb_bed_crowd_outdoor_close_Split_3.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 452126354,
+                "MediaPathName": "Media/452126354.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_crowd_talking.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 580256816,
+                "MediaPathName": "Media/580256816.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_bed\\3.0\\3.0_amb_bed 城市\\室外_amb_bed_crowd_outdoor_close_Split_1.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_amb_emit_4_0_crowd_talking"
+          }
+        }
+      ],
+      "DebugName": "play_amb_emit_4_0_crowd_talking",
+      "EventId": 2039149705
+    },
+    "MaximumDuration": 0.0,
+    "MinimumDuration": 0.0,
+    "IsInfinite": true,
+    "MaxAttenuationRadius": 1000.0
+  }
+]

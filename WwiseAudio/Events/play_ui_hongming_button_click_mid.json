@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_ui_hongming_button_click_mid",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_ui_hongming_button_click_mid",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2069560959,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2069560959,
+                "SoundBankPathName": "Event/play_ui_hongming_button_click_mid.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_ui_hongming_button_click_mid",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 840666226,
+                "MediaPathName": "Media/840666226.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\UI\\sfx_ui_page\\branch_4,0\\hongming\\ui_hongming_button_click_mid.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_ui_hongming_button_click_mid"
+          }
+        }
+      ],
+      "DebugName": "play_ui_hongming_button_click_mid",
+      "EventId": 2069560959
+    },
+    "MaximumDuration": 0.93333334,
+    "MinimumDuration": 0.93333334,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

@@ -1,0 +1,169 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_vo_luxier_atk_atk03",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_vo_luxier_atk_atk03",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1526564468,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1526564468,
+                "SoundBankPathName": "Event/play_vo_luxier_atk_atk03.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_luxier_atk_atk03",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 686561100,
+                "MediaPathName": "Media/686561100.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\luxier\\zh_vo_luxier_atk_atk03_03_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 537826465,
+                "MediaPathName": "Media/537826465.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\luxier\\ja_vo_luxier_atk_atk03_03_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 558071153,
+                "MediaPathName": "Media/558071153.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\luxier\\en_vo_luxier_atk_atk03_03_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 211760695,
+                "MediaPathName": "Media/211760695.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\luxier\\ko_vo_luxier_atk_atk03_03_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 986807274,
+                "MediaPathName": "Media/986807274.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\luxier\\zh_vo_luxier_atk_atk03_02_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 985123947,
+                "MediaPathName": "Media/985123947.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\luxier\\ja_vo_luxier_atk_atk03_02_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 41203619,
+                "MediaPathName": "Media/41203619.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\luxier\\en_vo_luxier_atk_atk03_02_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1008516408,
+                "MediaPathName": "Media/1008516408.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\luxier\\ko_vo_luxier_atk_atk03_02_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 622641472,
+                "MediaPathName": "Media/622641472.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\luxier\\zh_vo_luxier_atk_atk03_01_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 205135153,
+                "MediaPathName": "Media/205135153.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\luxier\\ja_vo_luxier_atk_atk03_01_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 614307442,
+                "MediaPathName": "Media/614307442.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\luxier\\en_vo_luxier_atk_atk03_01_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 291483098,
+                "MediaPathName": "Media/291483098.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\luxier\\ko_vo_luxier_atk_atk03_01_tone.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_luxier_atk_atk03"
+          }
+        }
+      ],
+      "DebugName": "play_vo_luxier_atk_atk03",
+      "EventId": 1526564468
+    },
+    "MaximumDuration": 2.285854,
+    "MinimumDuration": 0.0,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

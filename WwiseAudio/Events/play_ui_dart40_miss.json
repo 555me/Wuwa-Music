@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_ui_dart40_miss",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_ui_dart40_miss",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 840953695,
+            "SoundBanks": [
+              {
+                "SoundBankId": 840953695,
+                "SoundBankPathName": "Event/play_ui_dart40_miss.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_ui_dart40_miss",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 634285618,
+                "MediaPathName": "Media/634285618.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\UI\\sfx_ui_page\\branch_4,0\\dart40\\ui_dart40_miss.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_ui_dart40_miss"
+          }
+        }
+      ],
+      "DebugName": "play_ui_dart40_miss",
+      "EventId": 840953695
+    },
+    "MaximumDuration": 1.7505833,
+    "MinimumDuration": 1.7505833,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_role_anna_bat_skill01pro_p02",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_role_anna_bat_skill01pro_p02",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 4126402858,
+            "SoundBanks": [
+              {
+                "SoundBankId": 4126402858,
+                "SoundBankPathName": "Event/play_role_anna_bat_skill01pro_p02.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_role_anna_bat_skill01pro_p02",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 303727994,
+                "MediaPathName": "Media/303727994.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\role_bat_Anna\\role_Anna_bat_skill01pro_p02_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 508151728,
+                "MediaPathName": "Media/508151728.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\role_bat_Anna\\role_Anna_bat_skill01pro_p02_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 729325399,
+                "MediaPathName": "Media/729325399.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\role_bat_Anna\\role_Anna_bat_skill01pro_p02_03.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_role_anna_bat_skill01pro_p02"
+          }
+        }
+      ],
+      "DebugName": "play_role_anna_bat_skill01pro_p02",
+      "EventId": 4126402858
+    },
+    "MaximumDuration": 3.0879068,
+    "MinimumDuration": 2.9145958,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

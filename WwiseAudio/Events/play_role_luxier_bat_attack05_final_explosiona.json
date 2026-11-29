@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_role_luxier_bat_attack05_final_explosiona",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_role_luxier_bat_attack05_final_explosiona",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2580532188,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2580532188,
+                "SoundBankPathName": "Event/play_role_luxier_bat_attack05_final_explosiona.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_role_luxier_bat_attack05_final_explosiona",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 760382627,
+                "MediaPathName": "Media/760382627.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\role_bat_Luxier\\role_luxier_bat_attack05_final_explosiona.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_role_luxier_bat_attack05_final_explosiona"
+          }
+        }
+      ],
+      "DebugName": "play_role_luxier_bat_attack05_final_explosiona",
+      "EventId": 2580532188
+    },
+    "MaximumDuration": 5.198271,
+    "MinimumDuration": 5.198271,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 8000.0
+  }
+]

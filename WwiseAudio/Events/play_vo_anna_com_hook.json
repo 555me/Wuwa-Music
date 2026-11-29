@@ -1,0 +1,169 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_vo_anna_com_hook",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_vo_anna_com_hook",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3697734016,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3697734016,
+                "SoundBankPathName": "Event/play_vo_anna_com_hook.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_anna_com_hook",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 917278866,
+                "MediaPathName": "Media/917278866.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\anna\\ko_vo_anna_com_hook_02_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 452312935,
+                "MediaPathName": "Media/452312935.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\anna\\zh_vo_anna_com_hook_02_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 601277436,
+                "MediaPathName": "Media/601277436.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\anna\\en_vo_anna_com_hook_02_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 659898528,
+                "MediaPathName": "Media/659898528.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\anna\\ja_vo_anna_com_hook_02_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 855155482,
+                "MediaPathName": "Media/855155482.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\anna\\ko_vo_anna_com_hook_03_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 980796854,
+                "MediaPathName": "Media/980796854.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\anna\\zh_vo_anna_com_hook_03_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 305863624,
+                "MediaPathName": "Media/305863624.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\anna\\en_vo_anna_com_hook_03_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 771469228,
+                "MediaPathName": "Media/771469228.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\anna\\ja_vo_anna_com_hook_03_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 948770749,
+                "MediaPathName": "Media/948770749.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\anna\\ko_vo_anna_com_hook_01_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 956726355,
+                "MediaPathName": "Media/956726355.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\anna\\zh_vo_anna_com_hook_01_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 412940820,
+                "MediaPathName": "Media/412940820.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\anna\\en_vo_anna_com_hook_01_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 866392277,
+                "MediaPathName": "Media/866392277.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\anna\\ja_vo_anna_com_hook_01_tone.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_anna_com_hook"
+          }
+        }
+      ],
+      "DebugName": "play_vo_anna_com_hook",
+      "EventId": 3697734016
+    },
+    "MaximumDuration": 0.43247917,
+    "MinimumDuration": 0.0,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

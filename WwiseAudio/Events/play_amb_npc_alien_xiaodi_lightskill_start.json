@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_amb_npc_alien_xiaodi_lightskill_start",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_amb_npc_alien_xiaodi_lightskill_start",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2345114346,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2345114346,
+                "SoundBankPathName": "Event/play_amb_npc_alien_xiaodi_lightskill_start.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_amb_npc_alien_xiaodi_lightskill_start",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 496254694,
+                "MediaPathName": "Media/496254694.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_YUKI\\amb_npc_alien_xiaodi_lightskill_start.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_amb_npc_alien_xiaodi_lightskill_start"
+          }
+        }
+      ],
+      "DebugName": "play_amb_npc_alien_xiaodi_lightskill_start",
+      "EventId": 2345114346
+    },
+    "MaximumDuration": 0.61397916,
+    "MinimumDuration": 0.61397916,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

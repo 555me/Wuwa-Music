@@ -1,0 +1,169 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_vo_luxier_com_openbox",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_vo_luxier_com_openbox",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1995006815,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1995006815,
+                "SoundBankPathName": "Event/play_vo_luxier_com_openbox.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_luxier_com_openbox",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 688802045,
+                "MediaPathName": "Media/688802045.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\luxier\\zh_vo_luxier_com_openbox_03_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 122616073,
+                "MediaPathName": "Media/122616073.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\luxier\\ja_vo_luxier_com_openbox_03_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 325684362,
+                "MediaPathName": "Media/325684362.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\luxier\\en_vo_luxier_com_openbox_03_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 582191615,
+                "MediaPathName": "Media/582191615.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\luxier\\ko_vo_luxier_com_openbox_03_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 933093608,
+                "MediaPathName": "Media/933093608.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\luxier\\zh_vo_luxier_com_openbox_02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 323463939,
+                "MediaPathName": "Media/323463939.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\luxier\\ja_vo_luxier_com_openbox_02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 693857389,
+                "MediaPathName": "Media/693857389.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\luxier\\en_vo_luxier_com_openbox_02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1040087937,
+                "MediaPathName": "Media/1040087937.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\luxier\\ko_vo_luxier_com_openbox_02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1038750637,
+                "MediaPathName": "Media/1038750637.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\luxier\\zh_vo_luxier_com_openbox_01_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 473002035,
+                "MediaPathName": "Media/473002035.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\luxier\\ja_vo_luxier_com_openbox_01_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 527517194,
+                "MediaPathName": "Media/527517194.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\luxier\\en_vo_luxier_com_openbox_01_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 628638212,
+                "MediaPathName": "Media/628638212.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\luxier\\ko_vo_luxier_com_openbox_01_word.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_luxier_com_openbox"
+          }
+        }
+      ],
+      "DebugName": "play_vo_luxier_com_openbox",
+      "EventId": 1995006815
+    },
+    "MaximumDuration": 3.8803542,
+    "MinimumDuration": 0.0,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

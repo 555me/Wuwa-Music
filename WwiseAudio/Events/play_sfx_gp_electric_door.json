@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_electric_door",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_electric_door",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3186363746,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3186363746,
+                "SoundBankPathName": "Event/play_sfx_gp_electric_door.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_electric_door",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 114555619,
+                "MediaPathName": "Media/114555619.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_YUKI\\sfx_gp_electric_door.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_electric_door"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_electric_door",
+      "EventId": 3186363746
+    },
+    "MaximumDuration": 2.0691667,
+    "MinimumDuration": 2.0691667,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 3000.0
+  }
+]

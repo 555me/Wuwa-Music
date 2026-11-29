@@ -1,0 +1,69 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_lord_miwangzhishou_atk03_bullets_hit01",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_lord_miwangzhishou_atk03_bullets_hit01",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2792231765,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2792231765,
+                "SoundBankPathName": "Event/play_sfx_mon_lord_miwangzhishou_atk03_bullets_hit01.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_lord_miwangzhishou_atk03_bullets_hit01",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 537558528,
+                "MediaPathName": "Media/537558528.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Lord\\miwangzhishou\\sfx_mon_lord_miwangzhishou_atk03_bullets_hit01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 691071669,
+                "MediaPathName": "Media/691071669.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Lord\\miwangzhishou\\sfx_mon_lord_miwangzhishou_atk03_bullets_hit02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_lord_miwangzhishou_atk03_bullets_hit01"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_lord_miwangzhishou_atk03_bullets_hit01",
+      "EventId": 2792231765
+    },
+    "MaximumDuration": 1.7433125,
+    "MinimumDuration": 1.47075,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 20000.0
+  }
+]

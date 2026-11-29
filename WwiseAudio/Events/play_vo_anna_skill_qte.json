@@ -1,0 +1,169 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_vo_anna_skill_qte",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_vo_anna_skill_qte",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 442807743,
+            "SoundBanks": [
+              {
+                "SoundBankId": 442807743,
+                "SoundBankPathName": "Event/play_vo_anna_skill_qte.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_anna_skill_qte",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 1032618187,
+                "MediaPathName": "Media/1032618187.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\anna\\ko_vo_anna_skill_qte_02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 543103808,
+                "MediaPathName": "Media/543103808.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\anna\\zh_vo_anna_skill_qte_02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 42281123,
+                "MediaPathName": "Media/42281123.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\anna\\en_vo_anna_skill_qte_02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 410410602,
+                "MediaPathName": "Media/410410602.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\anna\\ja_vo_anna_skill_qte_02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 428508127,
+                "MediaPathName": "Media/428508127.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\anna\\ko_vo_anna_skill_qte_01_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 487419712,
+                "MediaPathName": "Media/487419712.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\anna\\zh_vo_anna_skill_qte_01_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 855118292,
+                "MediaPathName": "Media/855118292.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\anna\\en_vo_anna_skill_qte_01_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 861412446,
+                "MediaPathName": "Media/861412446.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\anna\\ja_vo_anna_skill_qte_01_tone.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 515728221,
+                "MediaPathName": "Media/515728221.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\anna\\ko_vo_anna_skill_qte_03_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1041918473,
+                "MediaPathName": "Media/1041918473.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\anna\\zh_vo_anna_skill_qte_03_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 944288724,
+                "MediaPathName": "Media/944288724.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\anna\\en_vo_anna_skill_qte_03_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 801524690,
+                "MediaPathName": "Media/801524690.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\anna\\ja_vo_anna_skill_qte_03_word.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_anna_skill_qte"
+          }
+        }
+      ],
+      "DebugName": "play_vo_anna_skill_qte",
+      "EventId": 442807743
+    },
+    "MaximumDuration": 2.0870209,
+    "MinimumDuration": 0.0,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

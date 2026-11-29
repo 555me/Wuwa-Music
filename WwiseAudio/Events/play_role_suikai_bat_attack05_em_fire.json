@@ -1,0 +1,349 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_role_suikai_bat_attack05_em_fire",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_role_suikai_bat_attack05_em_fire",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 920039207,
+            "SoundBanks": [
+              {
+                "SoundBankId": 920039207,
+                "SoundBankPathName": "Event/play_role_suikai_bat_attack05_em_fire.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_role_suikai_bat_attack05_em_fire",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 56061796,
+                "MediaPathName": "Media/56061796.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_tail_l1_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 70908208,
+                "MediaPathName": "Media/70908208.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_tail_l1_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 457179042,
+                "MediaPathName": "Media/457179042.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_tail_l1_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 756262340,
+                "MediaPathName": "Media/756262340.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_tail_l1_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 759293038,
+                "MediaPathName": "Media/759293038.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_tail_l1_05.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 64581541,
+                "MediaPathName": "Media/64581541.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_tail_l2_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 202921783,
+                "MediaPathName": "Media/202921783.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_tail_l2_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 528550527,
+                "MediaPathName": "Media/528550527.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_tail_l2_05.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 593875697,
+                "MediaPathName": "Media/593875697.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_tail_l2_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 625418228,
+                "MediaPathName": "Media/625418228.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_tail_l2_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 488444923,
+                "MediaPathName": "Media/488444923.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_tail_l3_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 596931066,
+                "MediaPathName": "Media/596931066.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_tail_l3_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 790424877,
+                "MediaPathName": "Media/790424877.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_tail_l3_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 816580695,
+                "MediaPathName": "Media/816580695.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_tail_l3_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 837158805,
+                "MediaPathName": "Media/837158805.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_tail_l3_05.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 72711534,
+                "MediaPathName": "Media/72711534.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_shot_l1_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 104302768,
+                "MediaPathName": "Media/104302768.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_shot_l1_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 145098393,
+                "MediaPathName": "Media/145098393.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_shot_l1_05.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 255123964,
+                "MediaPathName": "Media/255123964.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_shot_l1_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1057784205,
+                "MediaPathName": "Media/1057784205.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_shot_l1_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 6306513,
+                "MediaPathName": "Media/6306513.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_shot_l2_05.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 487292520,
+                "MediaPathName": "Media/487292520.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_shot_l2_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 604049522,
+                "MediaPathName": "Media/604049522.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_shot_l2_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 659994588,
+                "MediaPathName": "Media/659994588.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_shot_l2_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1054973980,
+                "MediaPathName": "Media/1054973980.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_shot_l2_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 59505968,
+                "MediaPathName": "Media/59505968.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_shot_l3_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 354388156,
+                "MediaPathName": "Media/354388156.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_shot_l3_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 598604242,
+                "MediaPathName": "Media/598604242.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_shot_l3_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 965378716,
+                "MediaPathName": "Media/965378716.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_shot_l3_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1064566806,
+                "MediaPathName": "Media/1064566806.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_em_fire_shot_l3_05.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_role_suikai_bat_attack05_em_fire"
+          }
+        }
+      ],
+      "DebugName": "play_role_suikai_bat_attack05_em_fire",
+      "EventId": 920039207
+    },
+    "MaximumDuration": 1.801279,
+    "MinimumDuration": 1.4572979,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 10000.0
+  }
+]

@@ -1,0 +1,99 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_chaoxi_jellyfish_move",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_chaoxi_jellyfish_move",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 564316991,
+            "SoundBanks": [
+              {
+                "SoundBankId": 564316991,
+                "SoundBankPathName": "Event/play_sfx_gp_chaoxi_jellyfish_move.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_chaoxi_jellyfish_move",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 67724675,
+                "MediaPathName": "Media/67724675.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_YUKI\\sfx_gp_chaoxi_jellyfish_move_05.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 198904383,
+                "MediaPathName": "Media/198904383.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_YUKI\\sfx_gp_chaoxi_jellyfish_move_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 679153943,
+                "MediaPathName": "Media/679153943.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_YUKI\\sfx_gp_chaoxi_jellyfish_move_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 795069140,
+                "MediaPathName": "Media/795069140.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_YUKI\\sfx_gp_chaoxi_jellyfish_move_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 958768459,
+                "MediaPathName": "Media/958768459.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_YUKI\\sfx_gp_chaoxi_jellyfish_move_03.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_chaoxi_jellyfish_move"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_chaoxi_jellyfish_move",
+      "EventId": 564316991
+    },
+    "MaximumDuration": 0.96422917,
+    "MinimumDuration": 0.84870833,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

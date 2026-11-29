@@ -1,0 +1,79 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_role_suikai_bat_attack05_wm_parry_gp",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_role_suikai_bat_attack05_wm_parry_gp",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1622868009,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1622868009,
+                "SoundBankPathName": "Event/play_role_suikai_bat_attack05_wm_parry_gp.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_role_suikai_bat_attack05_wm_parry_gp",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 26312236,
+                "MediaPathName": "Media/26312236.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_wm_parry_gp_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 790775826,
+                "MediaPathName": "Media/790775826.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_wm_parry_gp_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1067885487,
+                "MediaPathName": "Media/1067885487.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\role_bat_Suikai\\role_Suikai_bat_attack05_wm_parry_gp_01.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_role_suikai_bat_attack05_wm_parry_gp"
+          }
+        }
+      ],
+      "DebugName": "play_role_suikai_bat_attack05_wm_parry_gp",
+      "EventId": 1622868009
+    },
+    "MaximumDuration": 2.0,
+    "MinimumDuration": 2.0,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 10000.0
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_ordinary_shenjuezhe_action_attack03_death",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_ordinary_shenjuezhe_action_attack03_death",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2070326979,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2070326979,
+                "SoundBankPathName": "Event/play_sfx_mon_ordinary_shenjuezhe_action_attack03_death.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_ordinary_shenjuezhe_action_attack03_death",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 398093312,
+                "MediaPathName": "Media/398093312.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Ordinary\\shenjuezhe\\sfx_mon_ordinary_shenjuezhe_action_attack03_death.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_ordinary_shenjuezhe_action_attack03_death"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_ordinary_shenjuezhe_action_attack03_death",
+      "EventId": 2070326979
+    },
+    "MaximumDuration": 2.8386042,
+    "MinimumDuration": 2.8386042,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

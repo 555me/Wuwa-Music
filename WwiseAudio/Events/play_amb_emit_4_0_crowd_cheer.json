@@ -1,0 +1,109 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_amb_emit_4_0_crowd_cheer",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_amb_emit_4_0_crowd_cheer",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2648374008,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2648374008,
+                "SoundBankPathName": "Event/play_amb_emit_4_0_crowd_cheer.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_amb_emit_4_0_crowd_cheer",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 58416348,
+                "MediaPathName": "Media/58416348.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_bed\\3.0\\3.0_amb_bed 城市\\室外_amb_bed_crowd_outdoor_restaurant_close_Split_5.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 572227812,
+                "MediaPathName": "Media/572227812.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_bed\\3.0\\3.0_amb_bed 城市\\室外_amb_bed_crowd_outdoor_restaurant_close_Split_2.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 597020548,
+                "MediaPathName": "Media/597020548.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_bed\\3.0\\3.0_amb_bed 城市\\室外_amb_bed_crowd_outdoor_restaurant_close_Split_3.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1000865558,
+                "MediaPathName": "Media/1000865558.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_bed\\3.0\\3.0_amb_bed 城市\\室外_amb_bed_crowd_outdoor_restaurant_close_Split_4.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1032743643,
+                "MediaPathName": "Media/1032743643.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_bed\\3.0\\3.0_amb_bed 城市\\室外_amb_bed_crowd_outdoor_restaurant_close_Split_1.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1070591458,
+                "MediaPathName": "Media/1070591458.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_crowd_cheer.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_amb_emit_4_0_crowd_cheer"
+          }
+        }
+      ],
+      "DebugName": "play_amb_emit_4_0_crowd_cheer",
+      "EventId": 2648374008
+    },
+    "MaximumDuration": 0.0,
+    "MinimumDuration": 0.0,
+    "IsInfinite": true,
+    "MaxAttenuationRadius": 3000.0
+  }
+]
