@@ -1,0 +1,99 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_amb_emit_4_0_cheer_few",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_amb_emit_4_0_cheer_few",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2705080801,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2705080801,
+                "SoundBankPathName": "Event/play_amb_emit_4_0_cheer_few.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_amb_emit_4_0_cheer_few",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 487409131,
+                "MediaPathName": "Media/487409131.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_crowd_cheer_few_temp.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 727543182,
+                "MediaPathName": "Media/727543182.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_crowd_cheer_few_temp.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 791955241,
+                "MediaPathName": "Media/791955241.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_crowd_cheer_few_temp.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 881680218,
+                "MediaPathName": "Media/881680218.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_crowd_cheer_few_temp.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1015520339,
+                "MediaPathName": "Media/1015520339.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_crowd_cheer_few_temp.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_amb_emit_4_0_cheer_few"
+          }
+        }
+      ],
+      "DebugName": "play_amb_emit_4_0_cheer_few",
+      "EventId": 2705080801
+    },
+    "MaximumDuration": 0.0,
+    "MinimumDuration": 0.0,
+    "IsInfinite": true,
+    "MaxAttenuationRadius": 1000.0
+  }
+]
