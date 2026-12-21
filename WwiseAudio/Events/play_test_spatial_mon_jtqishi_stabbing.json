@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_test_spatial_mon_jtqishi_stabbing",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_test_spatial_mon_jtqishi_stabbing",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3297885836,
+            "SoundBanks": [
+              {
+                "SoundBankId": 4196095638,
+                "SoundBankPathName": "Event/play_test_combat_01_simple.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_test_combat_01_simple",
+                "PackagedFile": null
+              },
+              {
+                "SoundBankId": 3297885836,
+                "SoundBankPathName": "Event/play_test_spatial_mon_jtqishi_stabbing.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_test_spatial_mon_jtqishi_stabbing",
+                "PackagedFile": null
+              },
+              {
+                "SoundBankId": 2524387888,
+                "SoundBankPathName": "Event/play_test_combat_02_medium.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_test_combat_02_medium",
+                "PackagedFile": null
+              },
+              {
+                "SoundBankId": 2481552290,
+                "SoundBankPathName": "Event/play_test_combat_03_high.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_test_combat_03_high",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 77639641,
+                "MediaPathName": "Media/77639641.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Ordinary\\jtqishi\\mon_jtqishi_stabbing.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_test_spatial_mon_jtqishi_stabbing"
+          }
+        }
+      ],
+      "DebugName": "play_test_spatial_mon_jtqishi_stabbing",
+      "EventId": 3297885836
+    },
+    "MaximumDuration": 2.992854,
+    "MinimumDuration": 2.992854,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 3000.0
+  }
+]

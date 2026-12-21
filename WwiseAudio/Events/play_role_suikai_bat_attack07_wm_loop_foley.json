@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_role_suikai_bat_attack07_wm_loop_foley",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_role_suikai_bat_attack07_wm_loop_foley",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1374095201,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1374095201,
+                "SoundBankPathName": "Event/play_role_suikai_bat_attack07_wm_loop_foley.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_role_suikai_bat_attack07_wm_loop_foley",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 432559553,
+                "MediaPathName": "Media/432559553.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\role_bat_Suikai\\Foley\\role_Suikai_bat_attack07_wm_loop_foley.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_role_suikai_bat_attack07_wm_loop_foley"
+          }
+        }
+      ],
+      "DebugName": "play_role_suikai_bat_attack07_wm_loop_foley",
+      "EventId": 1374095201
+    },
+    "MaximumDuration": 2.6137414,
+    "MinimumDuration": 2.6137414,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

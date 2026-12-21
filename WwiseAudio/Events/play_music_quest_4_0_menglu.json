@@ -1,0 +1,199 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_music_quest_4_0_menglu",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_music_quest_4_0_menglu",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 4179432961,
+            "SoundBanks": [
+              {
+                "SoundBankId": 4179432961,
+                "SoundBankPathName": "Event/play_music_quest_4_0_menglu.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_music_quest_4_0_menglu",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 895276632,
+                "MediaPathName": "Media/895276632.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\music_quest_4_0_menglu_stage_04_4.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 789480361,
+                "MediaPathName": "Media/789480361.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-story_common_4,x_neutral_jiulianbangshudi_droown.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 399612587,
+                "MediaPathName": "Media/399612587.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-story_quest_4_0_menglu_stage_04_3_intro.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 626451821,
+                "MediaPathName": "Media/626451821.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-story_quest_4_0_menglu_stage_04_3_loop.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 799865375,
+                "MediaPathName": "Media/799865375.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-story_quest_4_0_menglu_stage_04_2_loop.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 738401452,
+                "MediaPathName": "Media/738401452.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-story_quest_4_0_menglu_stage_3_1.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 620823446,
+                "MediaPathName": "Media/620823446.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-story_quest_4_0_menglu_stage_2_2.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 599271984,
+                "MediaPathName": "Media/599271984.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-story_quest_4_0_menglu_stage_04_1_intro.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 753054907,
+                "MediaPathName": "Media/753054907.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-story_quest_4_0_menglu_stage_04_1_loop.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 130720521,
+                "MediaPathName": "Media/130720521.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-story_quest_4_0_menglu_stage_1_2.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 892027363,
+                "MediaPathName": "Media/892027363.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-story_quest_4_0_menglu_stage_3_2.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 324921673,
+                "MediaPathName": "Media/324921673.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music\\music_scene\\silence.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 524361670,
+                "MediaPathName": "Media/524361670.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-story_quest_4_0_menglu_stage_2_1.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 407615429,
+                "MediaPathName": "Media/407615429.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-story_quest_4_0_menglu_stage_1_1.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 412770546,
+                "MediaPathName": "Media/412770546.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-story_common_4,x_neutral_jiulianbangshudi.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_music_quest_4_0_menglu"
+          }
+        }
+      ],
+      "DebugName": "play_music_quest_4_0_menglu",
+      "EventId": 4179432961
+    },
+    "MaximumDuration": 0.0,
+    "MinimumDuration": 0.0,
+    "IsInfinite": true,
+    "MaxAttenuationRadius": 0.0
+  }
+]

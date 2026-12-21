@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_favor_word_luxier_sys_storyexp",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_favor_word_luxier_sys_storyexp",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1033092642,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1033092642,
+                "SoundBankPathName": "Event/play_favor_word_luxier_sys_storyexp.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_favor_word_luxier_sys_storyexp",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 125310343,
+                "MediaPathName": "Media/125310343.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\luxier\\zh_vo_luxier_sys_storyexp_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 847503534,
+                "MediaPathName": "Media/847503534.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\luxier\\ja_vo_luxier_sys_storyexp_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 245733750,
+                "MediaPathName": "Media/245733750.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\luxier\\en_vo_luxier_sys_storyexp_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 140655468,
+                "MediaPathName": "Media/140655468.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\luxier\\ko_vo_luxier_sys_storyexp_word.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_favor_word_luxier_sys_storyexp"
+          }
+        }
+      ],
+      "DebugName": "play_favor_word_luxier_sys_storyexp",
+      "EventId": 1033092642
+    },
+    "MaximumDuration": 41.123543,
+    "MinimumDuration": 35.028313,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_seq_mechatrackplayopen_xiachen",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_seq_mechatrackplayopen_xiachen",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1873895410,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1873895410,
+                "SoundBankPathName": "Event/play_sfx_gp_seq_mechatrackplayopen_xiachen.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_seq_mechatrackplayopen_xiachen",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 916266905,
+                "MediaPathName": "Media/916266905.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_XY\\sfx_gp_Seq_MechaTrackPlayOpen_xiachen.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_seq_mechatrackplayopen_xiachen"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_seq_mechatrackplayopen_xiachen",
+      "EventId": 1873895410
+    },
+    "MaximumDuration": 5.5332427,
+    "MinimumDuration": 5.5332427,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 3000.0
+  }
+]

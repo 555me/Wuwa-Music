@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_lord_miwangzhishou_skill_atk10_amb_start",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_lord_miwangzhishou_skill_atk10_amb_start",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3290824646,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3290824646,
+                "SoundBankPathName": "Event/play_sfx_mon_lord_miwangzhishou_skill_atk10_amb_start.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_lord_miwangzhishou_skill_atk10_amb_start",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 81673252,
+                "MediaPathName": "Media/81673252.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Lord\\miwangzhishou\\sfx_mon_lord_miwangzhishou_skill_atk10_amb_start.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_lord_miwangzhishou_skill_atk10_amb_start"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_lord_miwangzhishou_skill_atk10_amb_start",
+      "EventId": 3290824646
+    },
+    "MaximumDuration": 7.2161875,
+    "MinimumDuration": 7.2161875,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

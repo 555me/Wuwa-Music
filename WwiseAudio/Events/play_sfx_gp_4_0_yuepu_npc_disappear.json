@@ -1,0 +1,48 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_4_0_yuepu_npc_disappear",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_4_0_yuepu_npc_disappear",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3072264898,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3072264898,
+                "SoundBankPathName": "Event/play_sfx_gp_4_0_yuepu_npc_disappear.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_4_0_yuepu_npc_disappear",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_4_0_yuepu_npc_disappear"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_4_0_yuepu_npc_disappear",
+      "EventId": 3072264898
+    },
+    "MaximumDuration": 0.1,
+    "MinimumDuration": 0.1,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

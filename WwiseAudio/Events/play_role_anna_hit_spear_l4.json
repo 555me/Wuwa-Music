@@ -1,0 +1,99 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_role_anna_hit_spear_l4",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_role_anna_hit_spear_l4",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 907554474,
+            "SoundBanks": [
+              {
+                "SoundBankId": 907554474,
+                "SoundBankPathName": "Event/play_role_anna_hit_spear_l4.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_role_anna_hit_spear_l4",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 116014970,
+                "MediaPathName": "Media/116014970.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Anna\\Hit\\role_Anna_hit_spear_l4_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 182295173,
+                "MediaPathName": "Media/182295173.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Anna\\Hit\\role_Anna_hit_spear_l4_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 304398831,
+                "MediaPathName": "Media/304398831.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Anna\\Hit\\role_Anna_hit_spear_l4_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 732171100,
+                "MediaPathName": "Media/732171100.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Anna\\Hit\\role_Anna_hit_spear_l4_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 900194099,
+                "MediaPathName": "Media/900194099.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Anna\\Hit\\role_Anna_hit_spear_l4_05.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_role_anna_hit_spear_l4"
+          }
+        }
+      ],
+      "DebugName": "play_role_anna_hit_spear_l4",
+      "EventId": 907554474
+    },
+    "MaximumDuration": 1.0594631,
+    "MinimumDuration": 0.9715319,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

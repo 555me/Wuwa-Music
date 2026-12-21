@@ -1,0 +1,219 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_vo_mon_shaduolisi_paralysis_start",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_vo_mon_shaduolisi_paralysis_start",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 1819748192,
+            "LanguageName": "en",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 1713998966,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1713998966,
+                "SoundBankPathName": "Event/en/play_vo_mon_shaduolisi_paralysis_start.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_mon_shaduolisi_paralysis_start",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 6734339,
+                "MediaPathName": "Media/en/6734339.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\shaduolisi\\en_vo_mon_shaduolisi_paralysis_start_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 608403384,
+                "MediaPathName": "Media/en/608403384.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\shaduolisi\\en_vo_mon_shaduolisi_paralysis_start_01.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_mon_shaduolisi_paralysis_start"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1735860046,
+            "LanguageName": "ja",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 1713998966,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1713998966,
+                "SoundBankPathName": "Event/ja/play_vo_mon_shaduolisi_paralysis_start.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_mon_shaduolisi_paralysis_start",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 612926791,
+                "MediaPathName": "Media/ja/612926791.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\shaduolisi\\ja_vo_mon_shaduolisi_paralysis_start_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 644889477,
+                "MediaPathName": "Media/ja/644889477.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\shaduolisi\\ja_vo_mon_shaduolisi_paralysis_start_01.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_mon_shaduolisi_paralysis_start"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1719082483,
+            "LanguageName": "ko",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 1713998966,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1713998966,
+                "SoundBankPathName": "Event/ko/play_vo_mon_shaduolisi_paralysis_start.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_mon_shaduolisi_paralysis_start",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 433141723,
+                "MediaPathName": "Media/ko/433141723.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\shaduolisi\\ko_vo_mon_shaduolisi_paralysis_start_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 530938689,
+                "MediaPathName": "Media/ko/530938689.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\shaduolisi\\ko_vo_mon_shaduolisi_paralysis_start_02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_mon_shaduolisi_paralysis_start"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1467418007,
+            "LanguageName": "zh",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsDefault"
+          },
+          "Value": {
+            "EventId": 1713998966,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1713998966,
+                "SoundBankPathName": "Event/zh/play_vo_mon_shaduolisi_paralysis_start.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_mon_shaduolisi_paralysis_start",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 569176095,
+                "MediaPathName": "Media/zh/569176095.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\shaduolisi\\zh_vo_mon_shaduolisi_paralysis_start_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 996638627,
+                "MediaPathName": "Media/zh/996638627.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\shaduolisi\\zh_vo_mon_shaduolisi_paralysis_start_02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_mon_shaduolisi_paralysis_start"
+          }
+        }
+      ],
+      "DebugName": "play_vo_mon_shaduolisi_paralysis_start",
+      "EventId": 1713998966
+    },
+    "MaximumDuration": 2.252,
+    "MinimumDuration": 1.7886667,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 7000.0
+  }
+]

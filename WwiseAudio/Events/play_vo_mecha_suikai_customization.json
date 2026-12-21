@@ -1,0 +1,259 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_vo_mecha_suikai_customization",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_vo_mecha_suikai_customization",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 1819748192,
+            "LanguageName": "en",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 2168479957,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2168479957,
+                "SoundBankPathName": "Event/en/play_vo_mecha_suikai_customization.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_mecha_suikai_customization",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 80022976,
+                "MediaPathName": "Media/en/80022976.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\en_vo_mecha_suikai_customization_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 521014756,
+                "MediaPathName": "Media/en/521014756.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\en_vo_mecha_suikai_customization_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 556223776,
+                "MediaPathName": "Media/en/556223776.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\en_vo_mecha_suikai_customization_03.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_mecha_suikai_customization"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1735860046,
+            "LanguageName": "ja",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 2168479957,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2168479957,
+                "SoundBankPathName": "Event/ja/play_vo_mecha_suikai_customization.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_mecha_suikai_customization",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 543441148,
+                "MediaPathName": "Media/ja/543441148.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\ja_vo_mecha_suikai_customization_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 615838974,
+                "MediaPathName": "Media/ja/615838974.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\ja_vo_mecha_suikai_customization_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 937203712,
+                "MediaPathName": "Media/ja/937203712.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\ja_vo_mecha_suikai_customization_02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_mecha_suikai_customization"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1719082483,
+            "LanguageName": "ko",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 2168479957,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2168479957,
+                "SoundBankPathName": "Event/ko/play_vo_mecha_suikai_customization.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_mecha_suikai_customization",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 15146692,
+                "MediaPathName": "Media/ko/15146692.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\ko_vo_mecha_suikai_customization_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 153514906,
+                "MediaPathName": "Media/ko/153514906.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\ko_vo_mecha_suikai_customization_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 718194223,
+                "MediaPathName": "Media/ko/718194223.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\ko_vo_mecha_suikai_customization_01.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_mecha_suikai_customization"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1467418007,
+            "LanguageName": "zh",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsDefault"
+          },
+          "Value": {
+            "EventId": 2168479957,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2168479957,
+                "SoundBankPathName": "Event/zh/play_vo_mecha_suikai_customization.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_mecha_suikai_customization",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 414155452,
+                "MediaPathName": "Media/zh/414155452.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\zh_vo_mecha_suikai_customization_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 685140820,
+                "MediaPathName": "Media/zh/685140820.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\zh_vo_mecha_suikai_customization_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 929931320,
+                "MediaPathName": "Media/zh/929931320.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\zh_vo_mecha_suikai_customization_02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_mecha_suikai_customization"
+          }
+        }
+      ],
+      "DebugName": "play_vo_mecha_suikai_customization",
+      "EventId": 2168479957
+    },
+    "MaximumDuration": 4.8402915,
+    "MinimumDuration": 1.6653334,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_anfc_horn_honk",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_anfc_horn_honk",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1462807279,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1462807279,
+                "SoundBankPathName": "Event/play_sfx_gp_anfc_horn_honk.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_anfc_horn_honk",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 39837525,
+                "MediaPathName": "Media/39837525.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WJK\\sfx_gp_anfc_horn_honk_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 215757398,
+                "MediaPathName": "Media/215757398.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WJK\\sfx_gp_anfc_horn_honk_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 402885924,
+                "MediaPathName": "Media/402885924.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WJK\\sfx_gp_anfc_horn_honk_02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_anfc_horn_honk"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_anfc_horn_honk",
+      "EventId": 1462807279
+    },
+    "MaximumDuration": 1.1146874,
+    "MinimumDuration": 0.61333334,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

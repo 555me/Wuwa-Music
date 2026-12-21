@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_4_0_jijia_tsunami_background_idle",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_4_0_jijia_tsunami_background_idle",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1088050615,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1088050615,
+                "SoundBankPathName": "Event/play_sfx_gp_4_0_jijia_tsunami_background_idle.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_4_0_jijia_tsunami_background_idle",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 258640719,
+                "MediaPathName": "Media/258640719.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WJK\\sfx_gp_4_0_jijia_tsunami_background_idle.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_4_0_jijia_tsunami_background_idle"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_4_0_jijia_tsunami_background_idle",
+      "EventId": 1088050615
+    },
+    "MaximumDuration": 16.920958,
+    "MinimumDuration": 16.920958,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_amb_emit_4_0_car_flyby_oneshot",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_amb_emit_4_0_car_flyby_oneshot",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1935576407,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1935576407,
+                "SoundBankPathName": "Event/play_amb_emit_4_0_car_flyby_oneshot.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_amb_emit_4_0_car_flyby_oneshot",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 376441870,
+                "MediaPathName": "Media/376441870.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_car_flyby_horn_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 766999142,
+                "MediaPathName": "Media/766999142.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_car_flyby_horn_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1035640619,
+                "MediaPathName": "Media/1035640619.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_car_flyby_horn_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1044121811,
+                "MediaPathName": "Media/1044121811.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_car_flyby_horn_01.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_amb_emit_4_0_car_flyby_oneshot"
+          }
+        }
+      ],
+      "DebugName": "play_amb_emit_4_0_car_flyby_oneshot",
+      "EventId": 1935576407
+    },
+    "MaximumDuration": 4.875479,
+    "MinimumDuration": 3.372521,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 3000.0
+  }
+]

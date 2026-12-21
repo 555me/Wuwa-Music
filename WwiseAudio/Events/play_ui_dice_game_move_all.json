@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_ui_dice_game_move_all",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_ui_dice_game_move_all",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1572450361,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1572450361,
+                "SoundBankPathName": "Event/play_ui_dice_game_move_all.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_ui_dice_game_move_all",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 892006120,
+                "MediaPathName": "Media/892006120.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\UI\\sfx_ui_page\\branch_4,0\\dice_ingame\\ui_dice_game_move_all.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_ui_dice_game_move_all"
+          }
+        }
+      ],
+      "DebugName": "play_ui_dice_game_move_all",
+      "EventId": 1572450361
+    },
+    "MaximumDuration": 2.2,
+    "MinimumDuration": 2.2,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

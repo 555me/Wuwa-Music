@@ -1,0 +1,79 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_xcl_vo",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_xcl_vo",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 18629287,
+            "SoundBanks": [
+              {
+                "SoundBankId": 18629287,
+                "SoundBankPathName": "Event/play_sfx_gp_xcl_vo.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_xcl_vo",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 515609920,
+                "MediaPathName": "Media/515609920.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WCJ\\sfx_gp_xcl\\sfx_gp_xcl_vo_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 607157146,
+                "MediaPathName": "Media/607157146.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WCJ\\sfx_gp_xcl\\sfx_gp_xcl_vo_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1071357887,
+                "MediaPathName": "Media/1071357887.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WCJ\\sfx_gp_xcl\\sfx_gp_xcl_vo_01.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_xcl_vo"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_xcl_vo",
+      "EventId": 18629287
+    },
+    "MaximumDuration": 4.9336457,
+    "MinimumDuration": 0.01,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_lord_bolaimosi_atk01_burst",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_lord_bolaimosi_atk01_burst",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1657136475,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1657136475,
+                "SoundBankPathName": "Event/play_sfx_mon_lord_bolaimosi_atk01_burst.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_lord_bolaimosi_atk01_burst",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 797094550,
+                "MediaPathName": "Media/797094550.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Lord\\bolaimosi\\sfx_mon_lord_bolaimosi_atk01_burst.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_lord_bolaimosi_atk01_burst"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_lord_bolaimosi_atk01_burst",
+      "EventId": 1657136475
+    },
+    "MaximumDuration": 3.8366666,
+    "MinimumDuration": 3.8366666,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 20000.0
+  }
+]

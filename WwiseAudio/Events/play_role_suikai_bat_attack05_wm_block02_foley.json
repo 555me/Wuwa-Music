@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_role_suikai_bat_attack05_wm_block02_foley",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_role_suikai_bat_attack05_wm_block02_foley",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3082583418,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3082583418,
+                "SoundBankPathName": "Event/play_role_suikai_bat_attack05_wm_block02_foley.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_role_suikai_bat_attack05_wm_block02_foley",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 427737393,
+                "MediaPathName": "Media/427737393.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\role_bat_Suikai\\Foley\\role_Suikai_bat_attack05_wm_block02_foley.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_role_suikai_bat_attack05_wm_block02_foley"
+          }
+        }
+      ],
+      "DebugName": "play_role_suikai_bat_attack05_wm_block02_foley",
+      "EventId": 3082583418
+    },
+    "MaximumDuration": 4.480181,
+    "MinimumDuration": 4.480181,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

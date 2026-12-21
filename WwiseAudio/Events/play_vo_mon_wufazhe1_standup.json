@@ -1,0 +1,219 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_vo_mon_wufazhe1_standup",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_vo_mon_wufazhe1_standup",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 1819748192,
+            "LanguageName": "en",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 2139262918,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2139262918,
+                "SoundBankPathName": "Event/en/play_vo_mon_wufazhe1_standup.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_mon_wufazhe1_standup",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 496282932,
+                "MediaPathName": "Media/en/496282932.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\wufazhe\\en_vo_mon_wufazhe1_standup_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 966622047,
+                "MediaPathName": "Media/en/966622047.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\wufazhe\\en_vo_mon_wufazhe1_standup_01.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_mon_wufazhe1_standup"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1735860046,
+            "LanguageName": "ja",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 2139262918,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2139262918,
+                "SoundBankPathName": "Event/ja/play_vo_mon_wufazhe1_standup.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_mon_wufazhe1_standup",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 48677899,
+                "MediaPathName": "Media/ja/48677899.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\wufazhe\\ja_vo_mon_wufazhe1_standup_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 826736665,
+                "MediaPathName": "Media/ja/826736665.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\wufazhe\\ja_vo_mon_wufazhe1_standup_01.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_mon_wufazhe1_standup"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1719082483,
+            "LanguageName": "ko",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 2139262918,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2139262918,
+                "SoundBankPathName": "Event/ko/play_vo_mon_wufazhe1_standup.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_mon_wufazhe1_standup",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 58677995,
+                "MediaPathName": "Media/ko/58677995.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\wufazhe\\ko_vo_mon_wufazhe1_standup_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 98204710,
+                "MediaPathName": "Media/ko/98204710.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\wufazhe\\ko_vo_mon_wufazhe1_standup_02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_mon_wufazhe1_standup"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1467418007,
+            "LanguageName": "zh",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsDefault"
+          },
+          "Value": {
+            "EventId": 2139262918,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2139262918,
+                "SoundBankPathName": "Event/zh/play_vo_mon_wufazhe1_standup.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_mon_wufazhe1_standup",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 656416131,
+                "MediaPathName": "Media/zh/656416131.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\wufazhe\\zh_vo_mon_wufazhe1_standup_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 950798765,
+                "MediaPathName": "Media/zh/950798765.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\wufazhe\\zh_vo_mon_wufazhe1_standup_02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_mon_wufazhe1_standup"
+          }
+        }
+      ],
+      "DebugName": "play_vo_mon_wufazhe1_standup",
+      "EventId": 2139262918
+    },
+    "MaximumDuration": 2.970646,
+    "MinimumDuration": 2.6657293,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 2000.0
+  }
+]

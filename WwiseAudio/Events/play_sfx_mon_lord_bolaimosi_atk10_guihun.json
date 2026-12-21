@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_lord_bolaimosi_atk10_guihun",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_lord_bolaimosi_atk10_guihun",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3561068847,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3561068847,
+                "SoundBankPathName": "Event/play_sfx_mon_lord_bolaimosi_atk10_guihun.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_lord_bolaimosi_atk10_guihun",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 42998324,
+                "MediaPathName": "Media/42998324.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Lord\\bolaimosi\\sfx_mon_lord_bolaimosi_atk10_guihun_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 198352040,
+                "MediaPathName": "Media/198352040.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Lord\\bolaimosi\\sfx_mon_lord_bolaimosi_atk10_guihun_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 400774685,
+                "MediaPathName": "Media/400774685.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Lord\\bolaimosi\\sfx_mon_lord_bolaimosi_atk10_guihun_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 948305211,
+                "MediaPathName": "Media/948305211.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Lord\\bolaimosi\\sfx_mon_lord_bolaimosi_atk10_guihun_03.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_lord_bolaimosi_atk10_guihun"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_lord_bolaimosi_atk10_guihun",
+      "EventId": 3561068847
+    },
+    "MaximumDuration": 10.423271,
+    "MinimumDuration": 7.84275,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 20000.0
+  }
+]

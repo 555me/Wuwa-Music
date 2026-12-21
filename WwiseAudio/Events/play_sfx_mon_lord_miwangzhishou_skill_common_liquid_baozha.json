@@ -1,0 +1,69 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_lord_miwangzhishou_skill_common_liquid_baozha",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_lord_miwangzhishou_skill_common_liquid_baozha",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1179661973,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1179661973,
+                "SoundBankPathName": "Event/play_sfx_mon_lord_miwangzhishou_skill_common_liquid_baozha.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_lord_miwangzhishou_skill_common_liquid_baozha",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 324239223,
+                "MediaPathName": "Media/324239223.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Lord\\miwangzhishou\\sfx_mon_lord_miwangzhishou_skill_common_liquid_baozha_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 976876830,
+                "MediaPathName": "Media/976876830.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Lord\\miwangzhishou\\sfx_mon_lord_miwangzhishou_skill_common_liquid_baozha_03.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_lord_miwangzhishou_skill_common_liquid_baozha"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_lord_miwangzhishou_skill_common_liquid_baozha",
+      "EventId": 1179661973
+    },
+    "MaximumDuration": 3.2429376,
+    "MinimumDuration": 3.1817918,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 20000.0
+  }
+]

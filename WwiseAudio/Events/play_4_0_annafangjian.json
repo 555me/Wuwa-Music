@@ -1,0 +1,69 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_4_0_annafangjian",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_4_0_annafangjian",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1453316260,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1453316260,
+                "SoundBankPathName": "Event/play_4_0_annafangjian.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_4_0_annafangjian",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 826742831,
+                "MediaPathName": "Media/826742831.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_scene\\4_0\\bgm-scene_annafangjian-all-full-70bpm-4_4.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 219123463,
+                "MediaPathName": "Media/219123463.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_scene\\4_0\\bgm-scene_jiuyidian_annafangjian_mishi_guanmen-all-full-70bpm-4_4.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_4_0_annafangjian"
+          }
+        }
+      ],
+      "DebugName": "play_4_0_annafangjian",
+      "EventId": 1453316260
+    },
+    "MaximumDuration": 0.0,
+    "MinimumDuration": 0.0,
+    "IsInfinite": true,
+    "MaxAttenuationRadius": 4200.0
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_lord_bolaimosi_atk10_shot",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_lord_bolaimosi_atk10_shot",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3827915037,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3827915037,
+                "SoundBankPathName": "Event/play_sfx_mon_lord_bolaimosi_atk10_shot.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_lord_bolaimosi_atk10_shot",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 82305253,
+                "MediaPathName": "Media/82305253.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Lord\\bolaimosi\\sfx_mon_lord_bolaimosi_atk10_shot_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 186848305,
+                "MediaPathName": "Media/186848305.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Lord\\bolaimosi\\sfx_mon_lord_bolaimosi_atk10_shot_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 881248955,
+                "MediaPathName": "Media/881248955.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Lord\\bolaimosi\\sfx_mon_lord_bolaimosi_atk10_shot_01.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_lord_bolaimosi_atk10_shot"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_lord_bolaimosi_atk10_shot",
+      "EventId": 3827915037
+    },
+    "MaximumDuration": 1.9691666,
+    "MinimumDuration": 1.9691458,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 20000.0
+  }
+]

@@ -1,0 +1,69 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_ui_activity_page_open_mainreward40",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_ui_activity_page_open_mainreward40",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2663314534,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2663314534,
+                "SoundBankPathName": "Event/play_ui_activity_page_open_mainreward40.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_ui_activity_page_open_mainreward40",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 383294138,
+                "MediaPathName": "Media/383294138.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\UI\\sfx_ui_page\\branch_4,0\\mainreward40\\ui_music_activity_page_open_mainreward40.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 933597889,
+                "MediaPathName": "Media/933597889.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\UI\\sfx_ui_page\\branch_4,0\\mainreward40\\ui_activity_page_open_mainreward40.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_ui_activity_page_open_mainreward40"
+          }
+        }
+      ],
+      "DebugName": "play_ui_activity_page_open_mainreward40",
+      "EventId": 2663314534
+    },
+    "MaximumDuration": 5.8725834,
+    "MinimumDuration": 5.8725834,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

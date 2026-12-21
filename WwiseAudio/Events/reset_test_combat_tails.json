@@ -1,0 +1,138 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "reset_test_combat_tails",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/reset_test_combat_tails",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 205226624,
+            "SoundBanks": [
+              {
+                "SoundBankId": 4196095638,
+                "SoundBankPathName": "Event/play_test_combat_01_simple.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_test_combat_01_simple",
+                "PackagedFile": null
+              },
+              {
+                "SoundBankId": 3369680746,
+                "SoundBankPathName": "Event/stop_test_combat_02_medium.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "stop_test_combat_02_medium",
+                "PackagedFile": null
+              },
+              {
+                "SoundBankId": 2584897204,
+                "SoundBankPathName": "Event/play_test_combat_04_boss.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_test_combat_04_boss",
+                "PackagedFile": null
+              },
+              {
+                "SoundBankId": 2524387888,
+                "SoundBankPathName": "Event/play_test_combat_02_medium.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_test_combat_02_medium",
+                "PackagedFile": null
+              },
+              {
+                "SoundBankId": 2481552290,
+                "SoundBankPathName": "Event/play_test_combat_03_high.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_test_combat_03_high",
+                "PackagedFile": null
+              },
+              {
+                "SoundBankId": 2019093864,
+                "SoundBankPathName": "Event/stop_test_combat_03_high.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "stop_test_combat_03_high",
+                "PackagedFile": null
+              },
+              {
+                "SoundBankId": 1938429287,
+                "SoundBankPathName": "Event/stop_test_combat_all.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "stop_test_combat_all",
+                "PackagedFile": null
+              },
+              {
+                "SoundBankId": 1482660784,
+                "SoundBankPathName": "Event/stop_test_combat_01_simple.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "stop_test_combat_01_simple",
+                "PackagedFile": null
+              },
+              {
+                "SoundBankId": 293417162,
+                "SoundBankPathName": "Event/stop_test_combat_04_boss.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "stop_test_combat_04_boss",
+                "PackagedFile": null
+              },
+              {
+                "SoundBankId": 205226624,
+                "SoundBankPathName": "Event/reset_test_combat_tails.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "reset_test_combat_tails",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "reset_test_combat_tails"
+          }
+        }
+      ],
+      "DebugName": "reset_test_combat_tails",
+      "EventId": 205226624
+    },
+    "MaximumDuration": 0.0,
+    "MinimumDuration": 0.0,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

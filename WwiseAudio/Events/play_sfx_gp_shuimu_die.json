@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_shuimu_die",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_shuimu_die",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3036537648,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3036537648,
+                "SoundBankPathName": "Event/play_sfx_gp_shuimu_die.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_shuimu_die",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 552349446,
+                "MediaPathName": "Media/552349446.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "sfx_gp_shuimu_die.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_shuimu_die"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_shuimu_die",
+      "EventId": 3036537648
+    },
+    "MaximumDuration": 1.9663945,
+    "MinimumDuration": 1.9663945,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

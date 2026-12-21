@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_boss_shaduolisi_skill_am_stage1to2_explo",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_boss_shaduolisi_skill_am_stage1to2_explo",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1616579039,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1616579039,
+                "SoundBankPathName": "Event/play_sfx_mon_boss_shaduolisi_skill_AM_Stage1To2_explo.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_boss_shaduolisi_skill_AM_Stage1To2_explo",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 330535695,
+                "MediaPathName": "Media/330535695.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Boss\\shaduolisi\\sfx_mon_boss_shaduolisi_skill_AM_Stage1To2_explo02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 464880679,
+                "MediaPathName": "Media/464880679.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Boss\\shaduolisi\\sfx_mon_boss_shaduolisi_skill_AM_Stage1To2_explo04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 624767573,
+                "MediaPathName": "Media/624767573.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Boss\\shaduolisi\\sfx_mon_boss_shaduolisi_skill_AM_Stage1To2_explo03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 885109019,
+                "MediaPathName": "Media/885109019.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Boss\\shaduolisi\\sfx_mon_boss_shaduolisi_skill_AM_Stage1To2_explo01.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_boss_shaduolisi_skill_AM_Stage1To2_explo"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_boss_shaduolisi_skill_AM_Stage1To2_explo",
+      "EventId": 1616579039
+    },
+    "MaximumDuration": 3.5290833,
+    "MinimumDuration": 2.7406042,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 20000.0
+  }
+]

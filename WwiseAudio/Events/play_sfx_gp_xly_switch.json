@@ -1,0 +1,69 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_xly_switch",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_xly_switch",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2631034054,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2631034054,
+                "SoundBankPathName": "Event/play_sfx_gp_xly_switch.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_xly_switch",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 598551803,
+                "MediaPathName": "Media/598551803.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WCJ\\sfx_gp_xly_switch_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 632930013,
+                "MediaPathName": "Media/632930013.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WCJ\\sfx_gp_xly_switch_01.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_xly_switch"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_xly_switch",
+      "EventId": 2631034054
+    },
+    "MaximumDuration": 0.82177085,
+    "MinimumDuration": 0.82177085,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 3000.0
+  }
+]

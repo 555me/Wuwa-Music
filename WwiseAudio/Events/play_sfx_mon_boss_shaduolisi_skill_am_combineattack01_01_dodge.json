@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_boss_shaduolisi_skill_am_combineattack01_01_dodge",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_boss_shaduolisi_skill_am_combineattack01_01_dodge",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 329644114,
+            "SoundBanks": [
+              {
+                "SoundBankId": 329644114,
+                "SoundBankPathName": "Event/play_sfx_mon_boss_shaduolisi_skill_AM_CombineAttack01_01_dodge.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_boss_shaduolisi_skill_AM_CombineAttack01_01_dodge",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 101672839,
+                "MediaPathName": "Media/101672839.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Boss\\shaduolisi\\sfx_mon_boss_shaduolisi_skill_AM_CombineAttack01_01_dodge.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_boss_shaduolisi_skill_AM_CombineAttack01_01_dodge"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_boss_shaduolisi_skill_AM_CombineAttack01_01_dodge",
+      "EventId": 329644114
+    },
+    "MaximumDuration": 1.4176458,
+    "MinimumDuration": 1.4176458,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 20000.0
+  }
+]

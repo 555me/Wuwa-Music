@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_lord_bolaimosi_atk02_guancai",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_lord_bolaimosi_atk02_guancai",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2522227964,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2522227964,
+                "SoundBankPathName": "Event/play_sfx_mon_lord_bolaimosi_atk02_guancai.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_lord_bolaimosi_atk02_guancai",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 339622745,
+                "MediaPathName": "Media/339622745.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Lord\\bolaimosi\\sfx_mon_lord_bolaimosi_atk02_guancai.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_lord_bolaimosi_atk02_guancai"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_lord_bolaimosi_atk02_guancai",
+      "EventId": 2522227964
+    },
+    "MaximumDuration": 3.4134583,
+    "MinimumDuration": 3.4134583,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 20000.0
+  }
+]

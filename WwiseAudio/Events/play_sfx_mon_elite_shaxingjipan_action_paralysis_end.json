@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_elite_shaxingjipan_action_paralysis_end",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_elite_shaxingjipan_action_paralysis_end",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2905724587,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2905724587,
+                "SoundBankPathName": "Event/play_sfx_mon_elite_shaxingjipan_action_paralysis_end.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_elite_shaxingjipan_action_paralysis_end",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 929738598,
+                "MediaPathName": "Media/929738598.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Elite\\shaxingjipan\\sfx_mon_elite_shaxingjipan_action_paralysis_end.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_elite_shaxingjipan_action_paralysis_end"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_elite_shaxingjipan_action_paralysis_end",
+      "EventId": 2905724587
+    },
+    "MaximumDuration": 4.3685627,
+    "MinimumDuration": 4.3685627,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

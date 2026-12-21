@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_elite_aibaer_action_a_paoxiao_p31",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_elite_aibaer_action_a_paoxiao_p31",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2794177489,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2794177489,
+                "SoundBankPathName": "Event/play_sfx_mon_elite_aibaer_action_A_PaoXiao_P31.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_elite_aibaer_action_A_PaoXiao_P31",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 514600698,
+                "MediaPathName": "Media/514600698.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Elite\\aibaer\\sfx_mon_elite_aibaer_action_A_PaoXiao_P31.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_elite_aibaer_action_A_PaoXiao_P31"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_elite_aibaer_action_A_PaoXiao_P31",
+      "EventId": 2794177489
+    },
+    "MaximumDuration": 3.7524166,
+    "MinimumDuration": 3.7524166,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

@@ -1,0 +1,99 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_elite_aibaer_action_fts",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_elite_aibaer_action_fts",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2703357388,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2703357388,
+                "SoundBankPathName": "Event/play_sfx_mon_elite_aibaer_action_fts.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_elite_aibaer_action_fts",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 115356001,
+                "MediaPathName": "Media/115356001.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Elite\\aibaer\\sfx_mon_elite_aibaer_action_fts_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 475949762,
+                "MediaPathName": "Media/475949762.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Elite\\aibaer\\sfx_mon_elite_aibaer_action_fts_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 512606213,
+                "MediaPathName": "Media/512606213.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Elite\\aibaer\\sfx_mon_elite_aibaer_action_fts_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 853098589,
+                "MediaPathName": "Media/853098589.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Elite\\aibaer\\sfx_mon_elite_aibaer_action_fts_05.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 879528964,
+                "MediaPathName": "Media/879528964.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Elite\\aibaer\\sfx_mon_elite_aibaer_action_fts_03.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_elite_aibaer_action_fts"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_elite_aibaer_action_fts",
+      "EventId": 2703357388
+    },
+    "MaximumDuration": 1.0999521,
+    "MinimumDuration": 0.957564,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

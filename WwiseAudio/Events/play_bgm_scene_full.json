@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_bgm_scene_full",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_bgm_scene_full",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 164669719,
+            "SoundBanks": [
+              {
+                "SoundBankId": 164669719,
+                "SoundBankPathName": "Event/play_bgm_scene_full.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_bgm_scene_full",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 552958213,
+                "MediaPathName": "Media/552958213.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-scene_camp_full.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_bgm_scene_full"
+          }
+        }
+      ],
+      "DebugName": "play_bgm_scene_full",
+      "EventId": 164669719
+    },
+    "MaximumDuration": 48.0,
+    "MinimumDuration": 48.0,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 3000.0
+  }
+]

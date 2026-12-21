@@ -1,0 +1,79 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_bgm_quest_chenjindong",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_bgm_quest_chenjindong",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3788797887,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3788797887,
+                "SoundBankPathName": "Event/play_bgm_quest_chenjindong.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_bgm_quest_chenjindong",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 547945192,
+                "MediaPathName": "Media/547945192.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-story_quest_4_0_chenjindong_stinger-all-full-74bpm-4_4.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 36273995,
+                "MediaPathName": "Media/36273995.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-story_quest_4_0_chenjindong_p1-all-full-74bpm-4_4.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 291182694,
+                "MediaPathName": "Media/291182694.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-story_quest_4_0_chenjindong_p2-all-full-74bpm-4_4.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_bgm_quest_chenjindong"
+          }
+        }
+      ],
+      "DebugName": "play_bgm_quest_chenjindong",
+      "EventId": 3788797887
+    },
+    "MaximumDuration": 0.0,
+    "MinimumDuration": 0.0,
+    "IsInfinite": true,
+    "MaxAttenuationRadius": 0.0
+  }
+]

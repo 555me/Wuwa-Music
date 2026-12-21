@@ -1,0 +1,79 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_petal_flower_burst_oneshot",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_petal_flower_burst_oneshot",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3231716650,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3231716650,
+                "SoundBankPathName": "Event/play_sfx_gp_petal_flower_burst_oneshot.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_petal_flower_burst_oneshot",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 211191005,
+                "MediaPathName": "Media/211191005.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WJK\\sfx_gp_petal_flower_burst_oneshot_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 353147473,
+                "MediaPathName": "Media/353147473.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WJK\\sfx_gp_petal_flower_burst_oneshot_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 490463325,
+                "MediaPathName": "Media/490463325.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WJK\\sfx_gp_petal_flower_burst_oneshot_01.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_petal_flower_burst_oneshot"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_petal_flower_burst_oneshot",
+      "EventId": 3231716650
+    },
+    "MaximumDuration": 2.5475833,
+    "MinimumDuration": 2.1522708,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

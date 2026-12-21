@@ -1,0 +1,259 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_vo_rogue_link_suikai",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_vo_rogue_link_suikai",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 1819748192,
+            "LanguageName": "en",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 1115002100,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1115002100,
+                "SoundBankPathName": "Event/en/play_vo_rogue_link_suikai.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_rogue_link_suikai",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 74045338,
+                "MediaPathName": "Media/en/74045338.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\en_vo_mecha_suikai_link_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 614261470,
+                "MediaPathName": "Media/en/614261470.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\en_vo_mecha_suikai_link_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 848636430,
+                "MediaPathName": "Media/en/848636430.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\en_vo_mecha_suikai_link_02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_rogue_link_suikai"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1735860046,
+            "LanguageName": "ja",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 1115002100,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1115002100,
+                "SoundBankPathName": "Event/ja/play_vo_rogue_link_suikai.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_rogue_link_suikai",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 1269323,
+                "MediaPathName": "Media/ja/1269323.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\ja_vo_mecha_suikai_link_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 751841831,
+                "MediaPathName": "Media/ja/751841831.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\ja_vo_mecha_suikai_link_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1005991918,
+                "MediaPathName": "Media/ja/1005991918.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\ja_vo_mecha_suikai_link_02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_rogue_link_suikai"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1719082483,
+            "LanguageName": "ko",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 1115002100,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1115002100,
+                "SoundBankPathName": "Event/ko/play_vo_rogue_link_suikai.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_rogue_link_suikai",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 101269256,
+                "MediaPathName": "Media/ko/101269256.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\ko_vo_mecha_suikai_link_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 264199390,
+                "MediaPathName": "Media/ko/264199390.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\ko_vo_mecha_suikai_link_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 466297311,
+                "MediaPathName": "Media/ko/466297311.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\ko_vo_mecha_suikai_link_03.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_rogue_link_suikai"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1467418007,
+            "LanguageName": "zh",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsDefault"
+          },
+          "Value": {
+            "EventId": 1115002100,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1115002100,
+                "SoundBankPathName": "Event/zh/play_vo_rogue_link_suikai.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_rogue_link_suikai",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 137751105,
+                "MediaPathName": "Media/zh/137751105.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\zh_vo_mecha_suikai_link_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 531090595,
+                "MediaPathName": "Media/zh/531090595.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\zh_vo_mecha_suikai_link_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 805712587,
+                "MediaPathName": "Media/zh/805712587.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\zh_vo_mecha_suikai_link_01.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_rogue_link_suikai"
+          }
+        }
+      ],
+      "DebugName": "play_vo_rogue_link_suikai",
+      "EventId": 1115002100
+    },
+    "MaximumDuration": 2.2603126,
+    "MinimumDuration": 1.4570625,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

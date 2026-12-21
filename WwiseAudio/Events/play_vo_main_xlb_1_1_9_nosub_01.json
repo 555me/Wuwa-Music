@@ -1,0 +1,219 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_vo_main_xlb_1_1_9_nosub_01",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_vo_main_xlb_1_1_9_nosub_01",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 1819748192,
+            "LanguageName": "en",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 1501249080,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1501249080,
+                "SoundBankPathName": "Event/en/play_vo_main_xlb_1_1_9_nosub_01.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_main_xlb_1_1_9_nosub_01",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 255847510,
+                "MediaPathName": "Media/en/255847510.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "plot\\4.0\\level_b\\en_vo_Main_XLB_1_1_9_NOSUB_01_M.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 860967306,
+                "MediaPathName": "Media/en/860967306.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "plot\\4.0\\level_b\\en_vo_Main_XLB_1_1_9_NOSUB_01_F.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_main_xlb_1_1_9_nosub_01"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1735860046,
+            "LanguageName": "ja",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 1501249080,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1501249080,
+                "SoundBankPathName": "Event/ja/play_vo_main_xlb_1_1_9_nosub_01.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_main_xlb_1_1_9_nosub_01",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 892332464,
+                "MediaPathName": "Media/ja/892332464.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "plot\\4.0\\level_b\\ja_vo_Main_XLB_1_1_9_NOSUB_01_M.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 133649766,
+                "MediaPathName": "Media/ja/133649766.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "plot\\4.0\\level_b\\ja_vo_Main_XLB_1_1_9_NOSUB_01_F.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_main_xlb_1_1_9_nosub_01"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1719082483,
+            "LanguageName": "ko",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 1501249080,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1501249080,
+                "SoundBankPathName": "Event/ko/play_vo_main_xlb_1_1_9_nosub_01.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_main_xlb_1_1_9_nosub_01",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 210207065,
+                "MediaPathName": "Media/ko/210207065.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "plot\\4.0\\level_b\\ko_vo_Main_XLB_1_1_9_NOSUB_01_M.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 381551190,
+                "MediaPathName": "Media/ko/381551190.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "plot\\4.0\\level_b\\ko_vo_Main_XLB_1_1_9_NOSUB_01_F.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_main_xlb_1_1_9_nosub_01"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1467418007,
+            "LanguageName": "zh",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsDefault"
+          },
+          "Value": {
+            "EventId": 1501249080,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1501249080,
+                "SoundBankPathName": "Event/zh/play_vo_main_xlb_1_1_9_nosub_01.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_main_xlb_1_1_9_nosub_01",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 391898719,
+                "MediaPathName": "Media/zh/391898719.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "plot\\4.0\\level_b\\zh_vo_Main_XLB_1_1_9_NOSUB_01_M.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 295010791,
+                "MediaPathName": "Media/zh/295010791.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "plot\\4.0\\level_b\\zh_vo_Main_XLB_1_1_9_NOSUB_01_F.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_main_xlb_1_1_9_nosub_01"
+          }
+        }
+      ],
+      "DebugName": "play_vo_main_xlb_1_1_9_nosub_01",
+      "EventId": 1501249080
+    },
+    "MaximumDuration": 3.9156666,
+    "MinimumDuration": 3.244,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

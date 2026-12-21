@@ -1,0 +1,179 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_vo_mecha_suikai_hovertofly",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_vo_mecha_suikai_hovertofly",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 1819748192,
+            "LanguageName": "en",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 1649685198,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1649685198,
+                "SoundBankPathName": "Event/en/play_vo_mecha_suikai_hovertofly.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_mecha_suikai_hovertofly",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 409520733,
+                "MediaPathName": "Media/en/409520733.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\en_vo_mecha_suikai_hovertofly.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_mecha_suikai_hovertofly"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1735860046,
+            "LanguageName": "ja",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 1649685198,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1649685198,
+                "SoundBankPathName": "Event/ja/play_vo_mecha_suikai_hovertofly.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_mecha_suikai_hovertofly",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 1005726716,
+                "MediaPathName": "Media/ja/1005726716.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\ja_vo_mecha_suikai_hovertofly.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_mecha_suikai_hovertofly"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1719082483,
+            "LanguageName": "ko",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 1649685198,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1649685198,
+                "SoundBankPathName": "Event/ko/play_vo_mecha_suikai_hovertofly.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_mecha_suikai_hovertofly",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 911305679,
+                "MediaPathName": "Media/ko/911305679.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\ko_vo_mecha_suikai_hovertofly.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_mecha_suikai_hovertofly"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1467418007,
+            "LanguageName": "zh",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsDefault"
+          },
+          "Value": {
+            "EventId": 1649685198,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1649685198,
+                "SoundBankPathName": "Event/zh/play_vo_mecha_suikai_hovertofly.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_mecha_suikai_hovertofly",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 278282687,
+                "MediaPathName": "Media/zh/278282687.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\branch_4,0\\suikai\\zh_vo_mecha_suikai_hovertofly.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_mecha_suikai_hovertofly"
+          }
+        }
+      ],
+      "DebugName": "play_vo_mecha_suikai_hovertofly",
+      "EventId": 1649685198
+    },
+    "MaximumDuration": 1.8570209,
+    "MinimumDuration": 1.1941875,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

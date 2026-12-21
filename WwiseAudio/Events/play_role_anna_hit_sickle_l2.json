@@ -1,0 +1,99 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_role_anna_hit_sickle_l2",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_role_anna_hit_sickle_l2",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 990637140,
+            "SoundBanks": [
+              {
+                "SoundBankId": 990637140,
+                "SoundBankPathName": "Event/play_role_anna_hit_sickle_l2.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_role_anna_hit_sickle_l2",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 13098073,
+                "MediaPathName": "Media/13098073.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Anna\\Hit\\role_Anna_hit_sickle_l2_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 57757620,
+                "MediaPathName": "Media/57757620.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Anna\\Hit\\role_Anna_hit_sickle_l2_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 101077318,
+                "MediaPathName": "Media/101077318.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Anna\\Hit\\role_Anna_hit_sickle_l2_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 793669878,
+                "MediaPathName": "Media/793669878.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Anna\\Hit\\role_Anna_hit_sickle_l2_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 912296891,
+                "MediaPathName": "Media/912296891.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Anna\\Hit\\role_Anna_hit_sickle_l2_05.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_role_anna_hit_sickle_l2"
+          }
+        }
+      ],
+      "DebugName": "play_role_anna_hit_sickle_l2",
+      "EventId": 990637140
+    },
+    "MaximumDuration": 1.0594631,
+    "MinimumDuration": 0.9715319,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

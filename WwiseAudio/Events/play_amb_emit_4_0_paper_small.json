@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_amb_emit_4_0_paper_small",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_amb_emit_4_0_paper_small",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 64066583,
+            "SoundBanks": [
+              {
+                "SoundBankId": 64066583,
+                "SoundBankPathName": "Event/play_amb_emit_4_0_paper_small.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_amb_emit_4_0_paper_small",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 856397703,
+                "MediaPathName": "Media/856397703.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_paper_small_shimmer.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 865172969,
+                "MediaPathName": "Media/865172969.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_paper_small_shimmer.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 891123161,
+                "MediaPathName": "Media/891123161.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_paper_small_shimmer.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 997281971,
+                "MediaPathName": "Media/997281971.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_paper_small_shimmer.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_amb_emit_4_0_paper_small"
+          }
+        }
+      ],
+      "DebugName": "play_amb_emit_4_0_paper_small",
+      "EventId": 64066583
+    },
+    "MaximumDuration": 0.0,
+    "MinimumDuration": 0.0,
+    "IsInfinite": true,
+    "MaxAttenuationRadius": 1000.0
+  }
+]

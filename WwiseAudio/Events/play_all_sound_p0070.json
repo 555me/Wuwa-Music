@@ -1,0 +1,69 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_all_sound_p0070",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_all_sound_p0070",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3395333295,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3395333295,
+                "SoundBankPathName": "Event/play_all_sound_p0070.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_all_sound_p0070",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 375583198,
+                "MediaPathName": "Media/375583198.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Plot_LevelA\\4.0\\sfx_lva_p0070.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 471789968,
+                "MediaPathName": "Media/471789968.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\mov-story_video_p0070-all-full-null-null.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_all_sound_p0070"
+          }
+        }
+      ],
+      "DebugName": "play_all_sound_p0070",
+      "EventId": 3395333295
+    },
+    "MaximumDuration": 16.779667,
+    "MinimumDuration": 16.779667,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

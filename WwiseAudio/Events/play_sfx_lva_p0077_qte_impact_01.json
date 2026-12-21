@@ -1,0 +1,139 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_lva_p0077_qte_impact_01",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_lva_p0077_qte_impact_01",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3412439702,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3412439702,
+                "SoundBankPathName": "Event/play_sfx_lva_p0077_qte_impact_01.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_lva_p0077_qte_impact_01",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 137832408,
+                "MediaPathName": "Media/137832408.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Elite\\feijisha\\sfx_mon_elite_feijisha_action_behit_vo_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 147352428,
+                "MediaPathName": "Media/147352428.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Plot_LevelA\\4.0\\sfx_lva_p0077_qte_impact_01_1.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 522524765,
+                "MediaPathName": "Media/522524765.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Elite\\feijisha\\sfx_mon_elite_feijisha_action_behit_vo_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 599589802,
+                "MediaPathName": "Media/599589802.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Plot_LevelA\\4.0\\sfx_lva_p0077_qte_impact_01_3.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 653459580,
+                "MediaPathName": "Media/653459580.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Elite\\feijisha\\sfx_mon_elite_feijisha_action_behit_vo_06.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 759932496,
+                "MediaPathName": "Media/759932496.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Plot_LevelA\\4.0\\sfx_lva_p0077_qte_impact_01_2.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 763504570,
+                "MediaPathName": "Media/763504570.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Elite\\feijisha\\sfx_mon_elite_feijisha_action_behit_vo_05.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1004507922,
+                "MediaPathName": "Media/1004507922.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Elite\\feijisha\\sfx_mon_elite_feijisha_action_behit_vo_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1049608752,
+                "MediaPathName": "Media/1049608752.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Elite\\feijisha\\sfx_mon_elite_feijisha_action_behit_vo_01.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_lva_p0077_qte_impact_01"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_lva_p0077_qte_impact_01",
+      "EventId": 3412439702
+    },
+    "MaximumDuration": 4.877792,
+    "MinimumDuration": 3.3098125,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

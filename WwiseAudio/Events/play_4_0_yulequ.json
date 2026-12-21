@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_4_0_yulequ",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_4_0_yulequ",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 593300711,
+            "SoundBanks": [
+              {
+                "SoundBankId": 593300711,
+                "SoundBankPathName": "Event/play_4_0_yulequ.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_4_0_yulequ",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 75688750,
+                "MediaPathName": "Media/75688750.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_scene\\4_0\\bgm-scene_yulequ-b-all-full-136bpm-4_4.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 82406438,
+                "MediaPathName": "Media/82406438.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_scene\\4_0\\bgm-scene_yulequ-a-all-full-136bpm-4_4.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 309926175,
+                "MediaPathName": "Media/309926175.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_scene\\4_0\\bgm-scene_yulequ-d-all-full-136bpm-4_4.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 965855121,
+                "MediaPathName": "Media/965855121.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_scene\\4_0\\bgm-scene_yulequ-c-all-full-136bpm-4_4.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_4_0_yulequ"
+          }
+        }
+      ],
+      "DebugName": "play_4_0_yulequ",
+      "EventId": 593300711
+    },
+    "MaximumDuration": 0.0,
+    "MinimumDuration": 0.0,
+    "IsInfinite": true,
+    "MaxAttenuationRadius": 40000.0
+  }
+]

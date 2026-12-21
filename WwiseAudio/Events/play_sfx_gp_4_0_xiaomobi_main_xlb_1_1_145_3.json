@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_4_0_xiaomobi_main_xlb_1_1_145_3",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_4_0_xiaomobi_main_xlb_1_1_145_3",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3142907056,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3142907056,
+                "SoundBankPathName": "Event/play_sfx_gp_4_0_xiaomobi_main_xlb_1_1_145_3.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_4_0_xiaomobi_main_xlb_1_1_145_3",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 704215462,
+                "MediaPathName": "Media/704215462.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\role_bat_Luxier\\role_luxier_bat_skill02_start_breath_02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_4_0_xiaomobi_main_xlb_1_1_145_3"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_4_0_xiaomobi_main_xlb_1_1_145_3",
+      "EventId": 3142907056
+    },
+    "MaximumDuration": 2.6611667,
+    "MinimumDuration": 2.6611667,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

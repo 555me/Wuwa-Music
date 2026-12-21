@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_boss_shaduolisi_skill_am_uppercut_impact",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_boss_shaduolisi_skill_am_uppercut_impact",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3734952975,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3734952975,
+                "SoundBankPathName": "Event/play_sfx_mon_boss_shaduolisi_skill_AM_UpperCut_impact.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_boss_shaduolisi_skill_AM_UpperCut_impact",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 424704920,
+                "MediaPathName": "Media/424704920.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Boss\\shaduolisi\\sfx_mon_boss_shaduolisi_skill_AM_UpperCut_impact.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_boss_shaduolisi_skill_AM_UpperCut_impact"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_boss_shaduolisi_skill_AM_UpperCut_impact",
+      "EventId": 3734952975
+    },
+    "MaximumDuration": 2.3898125,
+    "MinimumDuration": 2.3898125,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 20000.0
+  }
+]

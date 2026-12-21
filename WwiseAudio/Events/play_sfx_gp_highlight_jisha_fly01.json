@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_highlight_jisha_fly01",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_highlight_jisha_fly01",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2690491967,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2690491967,
+                "SoundBankPathName": "Event/play_sfx_gp_highlight_jisha_fly01.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_highlight_jisha_fly01",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 322735384,
+                "MediaPathName": "Media/322735384.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_XY\\sfx_gp_highlight_jisha_fly01.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_highlight_jisha_fly01"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_highlight_jisha_fly01",
+      "EventId": 2690491967
+    },
+    "MaximumDuration": 6.2805896,
+    "MinimumDuration": 6.2805896,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

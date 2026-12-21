@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_jht_tx",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_jht_tx",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 4201120931,
+            "SoundBanks": [
+              {
+                "SoundBankId": 4201120931,
+                "SoundBankPathName": "Event/play_sfx_gp_jht_tx.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_jht_tx",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 622013834,
+                "MediaPathName": "Media/622013834.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WCJ\\sfx_gp_jht_tx.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_jht_tx"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_jht_tx",
+      "EventId": 4201120931
+    },
+    "MaximumDuration": 1.9397708,
+    "MinimumDuration": 1.9397708,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 1500.0
+  }
+]

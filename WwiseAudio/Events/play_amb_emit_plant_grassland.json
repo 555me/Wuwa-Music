@@ -1,0 +1,79 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_amb_emit_plant_grassland",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_amb_emit_plant_grassland",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 876277834,
+            "SoundBanks": [
+              {
+                "SoundBankId": 876277834,
+                "SoundBankPathName": "Event/play_amb_emit_plant_grassland.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_amb_emit_plant_grassland",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 326589186,
+                "MediaPathName": "Media/326589186.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_bed\\modular\\amb_bed_leaves_grassland_rustle.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 527518428,
+                "MediaPathName": "Media/527518428.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_bed\\modular\\amb_bed_leaves_grassland_rustle.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 752537123,
+                "MediaPathName": "Media/752537123.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_bed\\modular\\amb_bed_leaves_grassland_rustle.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_amb_emit_plant_grassland"
+          }
+        }
+      ],
+      "DebugName": "play_amb_emit_plant_grassland",
+      "EventId": 876277834
+    },
+    "MaximumDuration": 0.0,
+    "MinimumDuration": 0.0,
+    "IsInfinite": true,
+    "MaxAttenuationRadius": 1500.0
+  }
+]

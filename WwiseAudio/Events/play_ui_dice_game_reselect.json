@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_ui_dice_game_reselect",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_ui_dice_game_reselect",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 902764221,
+            "SoundBanks": [
+              {
+                "SoundBankId": 902764221,
+                "SoundBankPathName": "Event/play_ui_dice_game_reselect.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_ui_dice_game_reselect",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 955186284,
+                "MediaPathName": "Media/955186284.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\UI\\sfx_ui_page\\branch_4,0\\dice_ingame\\ui_dice_game_reselect.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_ui_dice_game_reselect"
+          }
+        }
+      ],
+      "DebugName": "play_ui_dice_game_reselect",
+      "EventId": 902764221
+    },
+    "MaximumDuration": 0.8,
+    "MinimumDuration": 0.8,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

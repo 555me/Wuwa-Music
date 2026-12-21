@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_an_elevator_move_arrive",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_an_elevator_move_arrive",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2021915302,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2021915302,
+                "SoundBankPathName": "Event/play_sfx_gp_an_elevator_move_arrive.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_an_elevator_move_arrive",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 560905816,
+                "MediaPathName": "Media/560905816.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WCJ\\sfx_gp_an_elevator_move_arrive.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_an_elevator_move_arrive"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_an_elevator_move_arrive",
+      "EventId": 2021915302
+    },
+    "MaximumDuration": 0.66079,
+    "MinimumDuration": 0.66079,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 3000.0
+  }
+]

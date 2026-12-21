@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_all_sound_p0073",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_all_sound_p0073",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3395333292,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3395333292,
+                "SoundBankPathName": "Event/play_all_sound_p0073.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_all_sound_p0073",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 243119836,
+                "MediaPathName": "Media/243119836.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\mov-story_video_p0073-all-full-null-4_4.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_all_sound_p0073"
+          }
+        }
+      ],
+      "DebugName": "play_all_sound_p0073",
+      "EventId": 3395333292
+    },
+    "MaximumDuration": 21.818167,
+    "MinimumDuration": 21.818167,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

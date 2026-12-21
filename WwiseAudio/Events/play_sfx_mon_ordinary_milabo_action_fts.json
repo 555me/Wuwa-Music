@@ -1,0 +1,109 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_ordinary_milabo_action_fts",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_ordinary_milabo_action_fts",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2845970683,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2845970683,
+                "SoundBankPathName": "Event/play_sfx_mon_ordinary_milabo_action_fts.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_ordinary_milabo_action_fts",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 512407121,
+                "MediaPathName": "Media/512407121.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Ordinary\\milabo\\sfx_mon_ordinary_milabo_action_fts_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 622088330,
+                "MediaPathName": "Media/622088330.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Ordinary\\milabo\\sfx_mon_ordinary_milabo_action_fts_06.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 723899446,
+                "MediaPathName": "Media/723899446.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Ordinary\\milabo\\sfx_mon_ordinary_milabo_action_fts_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 725846195,
+                "MediaPathName": "Media/725846195.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Ordinary\\milabo\\sfx_mon_ordinary_milabo_action_fts_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 865916107,
+                "MediaPathName": "Media/865916107.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Ordinary\\milabo\\sfx_mon_ordinary_milabo_action_fts_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 942225899,
+                "MediaPathName": "Media/942225899.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Ordinary\\milabo\\sfx_mon_ordinary_milabo_action_fts_05.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_ordinary_milabo_action_fts"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_ordinary_milabo_action_fts",
+      "EventId": 2845970683
+    },
+    "MaximumDuration": 1.5132917,
+    "MinimumDuration": 0.9423958,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

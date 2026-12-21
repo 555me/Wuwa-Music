@@ -1,0 +1,109 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_amb_emit_4_0_insect_night",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_amb_emit_4_0_insect_night",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1192571736,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1192571736,
+                "SoundBankPathName": "Event/play_amb_emit_4_0_insect_night.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_amb_emit_4_0_insect_night",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 107917858,
+                "MediaPathName": "Media/107917858.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_insect_dreammaze_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 215233091,
+                "MediaPathName": "Media/215233091.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_insect_dreammaze_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 421947766,
+                "MediaPathName": "Media/421947766.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_insect_dreammaze_05.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 527966652,
+                "MediaPathName": "Media/527966652.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_insect_dreammaze_06.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 652447888,
+                "MediaPathName": "Media/652447888.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_insect_dreammaze_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 804024492,
+                "MediaPathName": "Media/804024492.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_insect_dreammaze_03.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_amb_emit_4_0_insect_night"
+          }
+        }
+      ],
+      "DebugName": "play_amb_emit_4_0_insect_night",
+      "EventId": 1192571736
+    },
+    "MaximumDuration": 0.0,
+    "MinimumDuration": 0.0,
+    "IsInfinite": true,
+    "MaxAttenuationRadius": 1000.0
+  }
+]

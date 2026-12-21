@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_elite_aibaer_skill_atk05_hit",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_elite_aibaer_skill_atk05_hit",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1474811405,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1474811405,
+                "SoundBankPathName": "Event/play_sfx_mon_elite_aibaer_skill_atk05_hit.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_elite_aibaer_skill_atk05_hit",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 211477193,
+                "MediaPathName": "Media/211477193.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Elite\\aibaer\\sfx_mon_elite_aibaer_skill_atk05_hit_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 316787931,
+                "MediaPathName": "Media/316787931.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Elite\\aibaer\\sfx_mon_elite_aibaer_skill_atk05_hit_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 424058553,
+                "MediaPathName": "Media/424058553.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Elite\\aibaer\\sfx_mon_elite_aibaer_skill_atk05_hit_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 937267735,
+                "MediaPathName": "Media/937267735.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Elite\\aibaer\\sfx_mon_elite_aibaer_skill_atk05_hit_02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_elite_aibaer_skill_atk05_hit"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_elite_aibaer_skill_atk05_hit",
+      "EventId": 1474811405
+    },
+    "MaximumDuration": 2.8918958,
+    "MinimumDuration": 2.0510833,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

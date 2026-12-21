@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_amb_emit_4_0_stone_dreamcatcher_oneshot",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_amb_emit_4_0_stone_dreamcatcher_oneshot",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 658785779,
+            "SoundBanks": [
+              {
+                "SoundBankId": 658785779,
+                "SoundBankPathName": "Event/play_amb_emit_4_0_stone_dreamcatcher_oneshot.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_amb_emit_4_0_stone_dreamcatcher_oneshot",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 508373677,
+                "MediaPathName": "Media/508373677.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_stone_dreamcatcher_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 799284021,
+                "MediaPathName": "Media/799284021.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_stone_dreamcatcher_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1044885148,
+                "MediaPathName": "Media/1044885148.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_stone_dreamcatcher_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1055583938,
+                "MediaPathName": "Media/1055583938.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_emit_4_0_stone_dreamcatcher_01.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_amb_emit_4_0_stone_dreamcatcher_oneshot"
+          }
+        }
+      ],
+      "DebugName": "play_amb_emit_4_0_stone_dreamcatcher_oneshot",
+      "EventId": 658785779
+    },
+    "MaximumDuration": 5.996135,
+    "MinimumDuration": 4.1362777,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 500.0
+  }
+]

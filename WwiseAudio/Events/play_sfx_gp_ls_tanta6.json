@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_ls_tanta6",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_ls_tanta6",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2913656794,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2913656794,
+                "SoundBankPathName": "Event/play_sfx_gp_ls_tanta6.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_ls_tanta6",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 884142812,
+                "MediaPathName": "Media/884142812.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_HYH\\sfx_gp_ls_tanta6.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_ls_tanta6"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_ls_tanta6",
+      "EventId": 2913656794
+    },
+    "MaximumDuration": 6.446229,
+    "MinimumDuration": 6.446229,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

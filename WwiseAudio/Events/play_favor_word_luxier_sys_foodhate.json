@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_favor_word_luxier_sys_foodhate",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_favor_word_luxier_sys_foodhate",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 4147644342,
+            "SoundBanks": [
+              {
+                "SoundBankId": 4147644342,
+                "SoundBankPathName": "Event/play_favor_word_luxier_sys_foodhate.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_favor_word_luxier_sys_foodhate",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 451223125,
+                "MediaPathName": "Media/451223125.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\luxier\\zh_vo_luxier_sys_foodhate_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 210110573,
+                "MediaPathName": "Media/210110573.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\luxier\\ja_vo_luxier_sys_foodhate_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1069137329,
+                "MediaPathName": "Media/1069137329.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\luxier\\en_vo_luxier_sys_foodhate_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 475679573,
+                "MediaPathName": "Media/475679573.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\luxier\\ko_vo_luxier_sys_foodhate_word.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_favor_word_luxier_sys_foodhate"
+          }
+        }
+      ],
+      "DebugName": "play_favor_word_luxier_sys_foodhate",
+      "EventId": 4147644342
+    },
+    "MaximumDuration": 15.994625,
+    "MinimumDuration": 12.536792,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

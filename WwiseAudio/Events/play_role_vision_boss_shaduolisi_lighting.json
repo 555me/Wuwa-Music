@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_role_vision_boss_shaduolisi_lighting",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_role_vision_boss_shaduolisi_lighting",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3022084000,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3022084000,
+                "SoundBankPathName": "Event/play_role_vision_boss_shaduolisi_lighting.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_role_vision_boss_shaduolisi_lighting",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 424281947,
+                "MediaPathName": "Media/424281947.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Vision\\role_vision_boss_shaduolisi_lighting.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_role_vision_boss_shaduolisi_lighting"
+          }
+        }
+      ],
+      "DebugName": "play_role_vision_boss_shaduolisi_lighting",
+      "EventId": 3022084000
+    },
+    "MaximumDuration": 6.752,
+    "MinimumDuration": 6.752,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 20000.0
+  }
+]

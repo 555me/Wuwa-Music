@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_test_spatial_sfx_boss_tianyanhuanxin_skill_80044002_small_cast",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_test_spatial_sfx_boss_tianyanhuanxin_skill_80044002_small_cast",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3207646214,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3207646214,
+                "SoundBankPathName": "Event/play_test_spatial_sfx_boss_tianyanhuanxin_skill_80044002_small_cast.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_test_spatial_sfx_boss_tianyanhuanxin_skill_80044002_small_cast",
+                "PackagedFile": null
+              },
+              {
+                "SoundBankId": 2584897204,
+                "SoundBankPathName": "Event/play_test_combat_04_boss.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_test_combat_04_boss",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 797194002,
+                "MediaPathName": "Media/797194002.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Boss\\TianYanHuanXin\\sfx_boss_tianyanhuanxin_skill_80044002_small_cast_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 928102390,
+                "MediaPathName": "Media/928102390.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Boss\\TianYanHuanXin\\sfx_boss_tianyanhuanxin_skill_80044002_small_cast_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1012149060,
+                "MediaPathName": "Media/1012149060.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Boss\\TianYanHuanXin\\sfx_boss_tianyanhuanxin_skill_80044002_small_cast_03.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_test_spatial_sfx_boss_tianyanhuanxin_skill_80044002_small_cast"
+          }
+        }
+      ],
+      "DebugName": "play_test_spatial_sfx_boss_tianyanhuanxin_skill_80044002_small_cast",
+      "EventId": 3207646214
+    },
+    "MaximumDuration": 1.268875,
+    "MinimumDuration": 1.268875,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 10000.0
+  }
+]

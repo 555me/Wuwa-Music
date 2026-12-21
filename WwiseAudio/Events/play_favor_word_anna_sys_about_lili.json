@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_favor_word_anna_sys_about_lili",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_favor_word_anna_sys_about_lili",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1999586417,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1999586417,
+                "SoundBankPathName": "Event/play_favor_word_anna_sys_about_lili.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_favor_word_anna_sys_about_lili",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 411138930,
+                "MediaPathName": "Media/411138930.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\anna\\ko_vo_anna_sys_about_lili_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 388973794,
+                "MediaPathName": "Media/388973794.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\anna\\zh_vo_anna_sys_about_lili_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 443294188,
+                "MediaPathName": "Media/443294188.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\anna\\en_vo_anna_sys_about_lili_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 984165840,
+                "MediaPathName": "Media/984165840.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\anna\\ja_vo_anna_sys_about_lili_word.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_favor_word_anna_sys_about_lili"
+          }
+        }
+      ],
+      "DebugName": "play_favor_word_anna_sys_about_lili",
+      "EventId": 1999586417
+    },
+    "MaximumDuration": 75.90235,
+    "MinimumDuration": 50.751125,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

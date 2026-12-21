@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_chaoxi_seq_ball",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_chaoxi_seq_ball",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1675836246,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1675836246,
+                "SoundBankPathName": "Event/play_sfx_gp_chaoxi_seq_ball.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_chaoxi_seq_ball",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 815505128,
+                "MediaPathName": "Media/815505128.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "sfx_gp_chaoxi_seq_ball.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_chaoxi_seq_ball"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_chaoxi_seq_ball",
+      "EventId": 1675836246
+    },
+    "MaximumDuration": 4.11,
+    "MinimumDuration": 4.11,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

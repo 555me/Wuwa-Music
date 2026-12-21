@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_ui_travelogue_photo_unlocka",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_ui_travelogue_photo_unlocka",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1825114070,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1825114070,
+                "SoundBankPathName": "Event/play_ui_travelogue_photo_unlocka.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_ui_travelogue_photo_unlocka",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 1039294688,
+                "MediaPathName": "Media/1039294688.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\UI\\sfx_ui_page\\branch_4,0\\travelogue\\ui_travelogue_photo_unlocka.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_ui_travelogue_photo_unlocka"
+          }
+        }
+      ],
+      "DebugName": "play_ui_travelogue_photo_unlocka",
+      "EventId": 1825114070
+    },
+    "MaximumDuration": 3.1471875,
+    "MinimumDuration": 3.1471875,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

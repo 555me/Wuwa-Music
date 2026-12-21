@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_bgm_story_quest_jiulianbang_lilitanqin",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_bgm_story_quest_jiulianbang_lilitanqin",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3945246038,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3945246038,
+                "SoundBankPathName": "Event/play_bgm_story_quest_jiulianbang_lilitanqin.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_bgm_story_quest_jiulianbang_lilitanqin",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 94264720,
+                "MediaPathName": "Media/94264720.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-story_quest_jiulianbang_lilitanqin.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_bgm_story_quest_jiulianbang_lilitanqin"
+          }
+        }
+      ],
+      "DebugName": "play_bgm_story_quest_jiulianbang_lilitanqin",
+      "EventId": 3945246038
+    },
+    "MaximumDuration": 90.112,
+    "MinimumDuration": 90.112,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

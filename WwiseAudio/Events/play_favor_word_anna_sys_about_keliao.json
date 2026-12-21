@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_favor_word_anna_sys_about_keliao",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_favor_word_anna_sys_about_keliao",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1207326588,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1207326588,
+                "SoundBankPathName": "Event/play_favor_word_anna_sys_about_keliao.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_favor_word_anna_sys_about_keliao",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 677605338,
+                "MediaPathName": "Media/677605338.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\anna\\ko_vo_anna_sys_about_keliao_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 325131854,
+                "MediaPathName": "Media/325131854.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\anna\\zh_vo_anna_sys_about_keliao_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 554738945,
+                "MediaPathName": "Media/554738945.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\anna\\en_vo_anna_sys_about_keliao_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 373995830,
+                "MediaPathName": "Media/373995830.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\anna\\ja_vo_anna_sys_about_keliao_word.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_favor_word_anna_sys_about_keliao"
+          }
+        }
+      ],
+      "DebugName": "play_favor_word_anna_sys_about_keliao",
+      "EventId": 1207326588
+    },
+    "MaximumDuration": 65.460915,
+    "MinimumDuration": 46.376373,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_elite_aibaer_action_behit_vo",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_elite_aibaer_action_behit_vo",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2555704815,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2555704815,
+                "SoundBankPathName": "Event/play_sfx_mon_elite_aibaer_action_behit_vo.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_elite_aibaer_action_behit_vo",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 20141446,
+                "MediaPathName": "Media/20141446.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Elite\\aibaer\\sfx_mon_elite_aibaer_action_behit_vo_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 549669029,
+                "MediaPathName": "Media/549669029.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Elite\\aibaer\\sfx_mon_elite_aibaer_action_behit_vo_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 702023853,
+                "MediaPathName": "Media/702023853.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Elite\\aibaer\\sfx_mon_elite_aibaer_action_behit_vo_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 781151578,
+                "MediaPathName": "Media/781151578.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Elite\\aibaer\\sfx_mon_elite_aibaer_action_behit_vo_04.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_elite_aibaer_action_behit_vo"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_elite_aibaer_action_behit_vo",
+      "EventId": 2555704815
+    },
+    "MaximumDuration": 3.2169175,
+    "MinimumDuration": 1.4740641,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

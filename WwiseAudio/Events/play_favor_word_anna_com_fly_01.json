@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_favor_word_anna_com_fly_01",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_favor_word_anna_com_fly_01",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1031973012,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1031973012,
+                "SoundBankPathName": "Event/play_favor_word_anna_com_fly_01.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_favor_word_anna_com_fly_01",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 1022933491,
+                "MediaPathName": "Media/1022933491.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\anna\\ko_vo_anna_com_fly_01_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 528602402,
+                "MediaPathName": "Media/528602402.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\anna\\zh_vo_anna_com_fly_01_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 671149270,
+                "MediaPathName": "Media/671149270.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\anna\\en_vo_anna_com_fly_01_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 718676090,
+                "MediaPathName": "Media/718676090.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\anna\\ja_vo_anna_com_fly_01_word.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_favor_word_anna_com_fly_01"
+          }
+        }
+      ],
+      "DebugName": "play_favor_word_anna_com_fly_01",
+      "EventId": 1031973012
+    },
+    "MaximumDuration": 2.6757083,
+    "MinimumDuration": 1.4410208,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_lord_bolaimosi_atk09_mls09_zidan_bao",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_lord_bolaimosi_atk09_mls09_zidan_bao",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3740126136,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3740126136,
+                "SoundBankPathName": "Event/play_sfx_mon_lord_bolaimosi_atk09_MLs09_Zidan_Bao.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_lord_bolaimosi_atk09_MLs09_Zidan_Bao",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 11579924,
+                "MediaPathName": "Media/11579924.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Lord\\bolaimosi\\sfx_mon_lord_bolaimosi_atk09_MLs09_Zidan_Bao_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 24163736,
+                "MediaPathName": "Media/24163736.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Lord\\bolaimosi\\sfx_mon_lord_bolaimosi_atk09_MLs09_Zidan_Bao_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 693720377,
+                "MediaPathName": "Media/693720377.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Lord\\bolaimosi\\sfx_mon_lord_bolaimosi_atk09_MLs09_Zidan_Bao_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 776330571,
+                "MediaPathName": "Media/776330571.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Lord\\bolaimosi\\sfx_mon_lord_bolaimosi_atk09_MLs09_Zidan_Bao_03.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_lord_bolaimosi_atk09_MLs09_Zidan_Bao"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_lord_bolaimosi_atk09_MLs09_Zidan_Bao",
+      "EventId": 3740126136
+    },
+    "MaximumDuration": 2.0212917,
+    "MinimumDuration": 1.827375,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 20000.0
+  }
+]

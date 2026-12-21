@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_ordinary_milabo_skill_atk01_fusillade",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_ordinary_milabo_skill_atk01_fusillade",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 429817946,
+            "SoundBanks": [
+              {
+                "SoundBankId": 429817946,
+                "SoundBankPathName": "Event/play_sfx_mon_ordinary_milabo_skill_atk01_fusillade.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_ordinary_milabo_skill_atk01_fusillade",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 496120414,
+                "MediaPathName": "Media/496120414.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Ordinary\\milabo\\sfx_mon_ordinary_milabo_skill_atk01_fusillade.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_ordinary_milabo_skill_atk01_fusillade"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_ordinary_milabo_skill_atk01_fusillade",
+      "EventId": 429817946
+    },
+    "MaximumDuration": 3.9364166,
+    "MinimumDuration": 3.9364166,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

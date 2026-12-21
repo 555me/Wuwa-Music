@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_petal_player_trail_stage02_burst_oneshot",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_petal_player_trail_stage02_burst_oneshot",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1892003284,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1892003284,
+                "SoundBankPathName": "Event/play_sfx_gp_petal_player_trail_stage02_burst_oneshot.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_petal_player_trail_stage02_burst_oneshot",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 576361238,
+                "MediaPathName": "Media/576361238.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WJK\\sfx_gp_petal_player_trail_stage02_burst_oneshot_01.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_petal_player_trail_stage02_burst_oneshot"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_petal_player_trail_stage02_burst_oneshot",
+      "EventId": 1892003284
+    },
+    "MaximumDuration": 1.6907917,
+    "MinimumDuration": 1.6907917,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

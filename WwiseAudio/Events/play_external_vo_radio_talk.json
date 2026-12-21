@@ -1,0 +1,53 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_external_vo_radio_talk",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_external_vo_radio_talk",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1045117208,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1045117208,
+                "SoundBankPathName": "Event/play_external_vo_radio_talk.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_external_vo_radio_talk",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [],
+            "ExternalSources": [
+              {
+                "Cookie": 1576794389,
+                "DebugName": "external_radio_talk"
+              }
+            ],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_external_vo_radio_talk"
+          }
+        }
+      ],
+      "DebugName": "play_external_vo_radio_talk",
+      "EventId": 1045117208
+    },
+    "MaximumDuration": 0.0,
+    "MinimumDuration": 0.0,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 1000.0
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_boss_shaduolisi_action_behit_s",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_boss_shaduolisi_action_behit_s",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1082592124,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1082592124,
+                "SoundBankPathName": "Event/play_sfx_mon_boss_shaduolisi_action_behit_s.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_boss_shaduolisi_action_behit_s",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 606950973,
+                "MediaPathName": "Media/606950973.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Boss\\shaduolisi\\sfx_mon_boss_shaduolisi_action_behit_s.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_boss_shaduolisi_action_behit_s"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_boss_shaduolisi_action_behit_s",
+      "EventId": 1082592124
+    },
+    "MaximumDuration": 0.87754166,
+    "MinimumDuration": 0.87754166,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 20000.0
+  }
+]

@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_test_spatial_mon_jtqishi_defend_broken",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_test_spatial_mon_jtqishi_defend_broken",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1817437266,
+            "SoundBanks": [
+              {
+                "SoundBankId": 4196095638,
+                "SoundBankPathName": "Event/play_test_combat_01_simple.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_test_combat_01_simple",
+                "PackagedFile": null
+              },
+              {
+                "SoundBankId": 2524387888,
+                "SoundBankPathName": "Event/play_test_combat_02_medium.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_test_combat_02_medium",
+                "PackagedFile": null
+              },
+              {
+                "SoundBankId": 2481552290,
+                "SoundBankPathName": "Event/play_test_combat_03_high.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_test_combat_03_high",
+                "PackagedFile": null
+              },
+              {
+                "SoundBankId": 1817437266,
+                "SoundBankPathName": "Event/play_test_spatial_mon_jtqishi_defend_broken.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_test_spatial_mon_jtqishi_defend_broken",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 979466270,
+                "MediaPathName": "Media/979466270.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Ordinary\\jtqishi\\mon_jtqishi_defend_broken.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_test_spatial_mon_jtqishi_defend_broken"
+          }
+        }
+      ],
+      "DebugName": "play_test_spatial_mon_jtqishi_defend_broken",
+      "EventId": 1817437266
+    },
+    "MaximumDuration": 2.4955416,
+    "MinimumDuration": 2.4955416,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 3000.0
+  }
+]

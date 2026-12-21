@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_elite_tankegou_skill_atk04_jump_vo",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_elite_tankegou_skill_atk04_jump_vo",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3935071641,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3935071641,
+                "SoundBankPathName": "Event/play_sfx_mon_elite_tankegou_skill_atk04_jump_vo.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_elite_tankegou_skill_atk04_jump_vo",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 589467758,
+                "MediaPathName": "Media/589467758.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Elite\\tankegou\\sfx_mon_elite_tankegou_skill_atk04_jump_vo.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_elite_tankegou_skill_atk04_jump_vo"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_elite_tankegou_skill_atk04_jump_vo",
+      "EventId": 3935071641
+    },
+    "MaximumDuration": 1.0776666,
+    "MinimumDuration": 1.0776666,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

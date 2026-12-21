@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_boss_shaduolisi_skill_am_combineattack01_01_fall",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_boss_shaduolisi_skill_am_combineattack01_01_fall",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3208413962,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3208413962,
+                "SoundBankPathName": "Event/play_sfx_mon_boss_shaduolisi_skill_AM_CombineAttack01_01_fall.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_boss_shaduolisi_skill_AM_CombineAttack01_01_fall",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 490497482,
+                "MediaPathName": "Media/490497482.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Boss\\shaduolisi\\sfx_mon_boss_shaduolisi_skill_AM_CombineAttack01_01_fall.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_boss_shaduolisi_skill_AM_CombineAttack01_01_fall"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_boss_shaduolisi_skill_AM_CombineAttack01_01_fall",
+      "EventId": 3208413962
+    },
+    "MaximumDuration": 1.3567041,
+    "MinimumDuration": 1.3567041,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 20000.0
+  }
+]

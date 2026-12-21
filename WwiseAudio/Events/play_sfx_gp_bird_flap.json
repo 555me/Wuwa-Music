@@ -1,0 +1,99 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_bird_flap",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_bird_flap",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 650925843,
+            "SoundBanks": [
+              {
+                "SoundBankId": 650925843,
+                "SoundBankPathName": "Event/play_sfx_gp_bird_flap.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_bird_flap",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 178467809,
+                "MediaPathName": "Media/178467809.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_YUKI\\sfx_gp_bird_flap_05.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 561254950,
+                "MediaPathName": "Media/561254950.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_YUKI\\sfx_gp_bird_flap_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 740063731,
+                "MediaPathName": "Media/740063731.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_YUKI\\sfx_gp_bird_flap_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 864853459,
+                "MediaPathName": "Media/864853459.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_YUKI\\sfx_gp_bird_flap_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1066278896,
+                "MediaPathName": "Media/1066278896.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_YUKI\\sfx_gp_bird_flap_02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_bird_flap"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_bird_flap",
+      "EventId": 650925843
+    },
+    "MaximumDuration": 1.8863125,
+    "MinimumDuration": 0.7729167,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 3000.0
+  }
+]

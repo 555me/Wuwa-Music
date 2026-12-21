@@ -1,0 +1,179 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_vo_mon_shaduolisi_death",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_vo_mon_shaduolisi_death",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 1819748192,
+            "LanguageName": "en",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 4124484003,
+            "SoundBanks": [
+              {
+                "SoundBankId": 4124484003,
+                "SoundBankPathName": "Event/en/play_vo_mon_shaduolisi_death.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_mon_shaduolisi_death",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 464237192,
+                "MediaPathName": "Media/en/464237192.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\shaduolisi\\en_vo_mon_shaduolisi_death.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_mon_shaduolisi_death"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1735860046,
+            "LanguageName": "ja",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 4124484003,
+            "SoundBanks": [
+              {
+                "SoundBankId": 4124484003,
+                "SoundBankPathName": "Event/ja/play_vo_mon_shaduolisi_death.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_mon_shaduolisi_death",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 965045178,
+                "MediaPathName": "Media/ja/965045178.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\shaduolisi\\ja_vo_mon_shaduolisi_death.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_mon_shaduolisi_death"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1719082483,
+            "LanguageName": "ko",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 4124484003,
+            "SoundBanks": [
+              {
+                "SoundBankId": 4124484003,
+                "SoundBankPathName": "Event/ko/play_vo_mon_shaduolisi_death.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_mon_shaduolisi_death",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 459632640,
+                "MediaPathName": "Media/ko/459632640.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\shaduolisi\\ko_vo_mon_shaduolisi_death.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_mon_shaduolisi_death"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1467418007,
+            "LanguageName": "zh",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsDefault"
+          },
+          "Value": {
+            "EventId": 4124484003,
+            "SoundBanks": [
+              {
+                "SoundBankId": 4124484003,
+                "SoundBankPathName": "Event/zh/play_vo_mon_shaduolisi_death.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_mon_shaduolisi_death",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 965818020,
+                "MediaPathName": "Media/zh/965818020.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\shaduolisi\\zh_vo_mon_shaduolisi_death.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_mon_shaduolisi_death"
+          }
+        }
+      ],
+      "DebugName": "play_vo_mon_shaduolisi_death",
+      "EventId": 4124484003
+    },
+    "MaximumDuration": 7.162229,
+    "MinimumDuration": 6.1087084,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 7000.0
+  }
+]

@@ -1,0 +1,69 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_lucy_fire_whoosh_2d",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_lucy_fire_whoosh_2d",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1706828320,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1706828320,
+                "SoundBankPathName": "Event/play_sfx_gp_lucy_fire_whoosh_2d.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_lucy_fire_whoosh_2d",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 117083059,
+                "MediaPathName": "Media/117083059.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "sfx_gp_lucy_fire_whoosh_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 339047037,
+                "MediaPathName": "Media/339047037.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "sfx_gp_lucy_fire_whoosh_02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_lucy_fire_whoosh_2d"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_lucy_fire_whoosh_2d",
+      "EventId": 1706828320
+    },
+    "MaximumDuration": 2.9442291,
+    "MinimumDuration": 2.6371043,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

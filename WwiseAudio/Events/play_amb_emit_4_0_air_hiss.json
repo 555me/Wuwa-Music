@@ -1,0 +1,79 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_amb_emit_4_0_air_hiss",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_amb_emit_4_0_air_hiss",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 347239759,
+            "SoundBanks": [
+              {
+                "SoundBankId": 347239759,
+                "SoundBankPathName": "Event/play_amb_emit_4_0_air_hiss.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_amb_emit_4_0_air_hiss",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 477257944,
+                "MediaPathName": "Media/477257944.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\amb\\amb_emit\\amb_emit_hk_steam_pipe_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 595213922,
+                "MediaPathName": "Media/595213922.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\amb\\amb_emit\\amb_emit_hk_steam_pipe_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 979804963,
+                "MediaPathName": "Media/979804963.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\amb\\amb_emit\\amb_emit_hk_steam_pipe_03.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_amb_emit_4_0_air_hiss"
+          }
+        }
+      ],
+      "DebugName": "play_amb_emit_4_0_air_hiss",
+      "EventId": 347239759
+    },
+    "MaximumDuration": 0.0,
+    "MinimumDuration": 0.0,
+    "IsInfinite": true,
+    "MaxAttenuationRadius": 2000.0
+  }
+]

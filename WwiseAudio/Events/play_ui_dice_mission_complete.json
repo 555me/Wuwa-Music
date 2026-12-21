@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_ui_dice_mission_complete",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_ui_dice_mission_complete",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 215256409,
+            "SoundBanks": [
+              {
+                "SoundBankId": 215256409,
+                "SoundBankPathName": "Event/play_ui_dice_mission_complete.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_ui_dice_mission_complete",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 860962222,
+                "MediaPathName": "Media/860962222.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\UI\\sfx_ui_page\\branch_4,0\\dice_ingame\\ui_dice_mission_complete.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_ui_dice_mission_complete"
+          }
+        }
+      ],
+      "DebugName": "play_ui_dice_mission_complete",
+      "EventId": 215256409
+    },
+    "MaximumDuration": 1.8497652,
+    "MinimumDuration": 1.8497652,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

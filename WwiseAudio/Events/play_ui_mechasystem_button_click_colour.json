@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_ui_mechasystem_button_click_colour",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_ui_mechasystem_button_click_colour",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 730164899,
+            "SoundBanks": [
+              {
+                "SoundBankId": 730164899,
+                "SoundBankPathName": "Event/play_ui_mechasystem_button_click_colour.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_ui_mechasystem_button_click_colour",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 490977415,
+                "MediaPathName": "Media/490977415.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\UI\\sfx_ui_page\\branch_4,0\\mecha_system\\ui_mechasystem_button_click_colour.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_ui_mechasystem_button_click_colour"
+          }
+        }
+      ],
+      "DebugName": "play_ui_mechasystem_button_click_colour",
+      "EventId": 730164899
+    },
+    "MaximumDuration": 0.25418666,
+    "MinimumDuration": 0.25418666,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

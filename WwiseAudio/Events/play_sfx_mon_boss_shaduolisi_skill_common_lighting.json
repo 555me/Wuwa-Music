@@ -1,0 +1,79 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_boss_shaduolisi_skill_common_lighting",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_boss_shaduolisi_skill_common_lighting",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3223868329,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3223868329,
+                "SoundBankPathName": "Event/play_sfx_mon_boss_shaduolisi_skill_common_lighting.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_boss_shaduolisi_skill_common_lighting",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 155701041,
+                "MediaPathName": "Media/155701041.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Boss\\shaduolisi\\sfx_mon_boss_shaduolisi_skill_common_lighting_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 246374111,
+                "MediaPathName": "Media/246374111.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Boss\\shaduolisi\\sfx_mon_boss_shaduolisi_skill_common_lighting_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 700420738,
+                "MediaPathName": "Media/700420738.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Boss\\shaduolisi\\sfx_mon_boss_shaduolisi_skill_common_lighting_02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_boss_shaduolisi_skill_common_lighting"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_boss_shaduolisi_skill_common_lighting",
+      "EventId": 3223868329
+    },
+    "MaximumDuration": 4.7868233,
+    "MinimumDuration": 3.7355819,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 20000.0
+  }
+]

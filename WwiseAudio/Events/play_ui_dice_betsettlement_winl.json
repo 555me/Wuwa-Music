@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_ui_dice_betsettlement_winl",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_ui_dice_betsettlement_winl",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 651895940,
+            "SoundBanks": [
+              {
+                "SoundBankId": 651895940,
+                "SoundBankPathName": "Event/play_ui_dice_betsettlement_winl.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_ui_dice_betsettlement_winl",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 748075296,
+                "MediaPathName": "Media/748075296.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\UI\\sfx_ui_page\\branch_4,0\\dice_normal\\ui_dice_betsettlement_winl.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_ui_dice_betsettlement_winl"
+          }
+        }
+      ],
+      "DebugName": "play_ui_dice_betsettlement_winl",
+      "EventId": 651895940
+    },
+    "MaximumDuration": 4.5360208,
+    "MinimumDuration": 4.5360208,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

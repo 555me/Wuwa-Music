@@ -1,0 +1,219 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_vo_mon_shaduolisi_atk02_b",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_vo_mon_shaduolisi_atk02_b",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 1819748192,
+            "LanguageName": "en",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 1384026490,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1384026490,
+                "SoundBankPathName": "Event/en/play_vo_mon_shaduolisi_atk02_b.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_mon_shaduolisi_atk02_b",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 407258588,
+                "MediaPathName": "Media/en/407258588.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\shaduolisi\\en_vo_mon_shaduolisi_atk02_b_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 425970411,
+                "MediaPathName": "Media/en/425970411.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\shaduolisi\\en_vo_mon_shaduolisi_atk02_b_01.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_mon_shaduolisi_atk02_b"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1735860046,
+            "LanguageName": "ja",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 1384026490,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1384026490,
+                "SoundBankPathName": "Event/ja/play_vo_mon_shaduolisi_atk02_b.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_mon_shaduolisi_atk02_b",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 278757403,
+                "MediaPathName": "Media/ja/278757403.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\shaduolisi\\ja_vo_mon_shaduolisi_atk02_b_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 281093474,
+                "MediaPathName": "Media/ja/281093474.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\shaduolisi\\ja_vo_mon_shaduolisi_atk02_b_02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_mon_shaduolisi_atk02_b"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1719082483,
+            "LanguageName": "ko",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 1384026490,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1384026490,
+                "SoundBankPathName": "Event/ko/play_vo_mon_shaduolisi_atk02_b.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_mon_shaduolisi_atk02_b",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 148948061,
+                "MediaPathName": "Media/ko/148948061.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\shaduolisi\\ko_vo_mon_shaduolisi_atk02_b_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 302988987,
+                "MediaPathName": "Media/ko/302988987.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\shaduolisi\\ko_vo_mon_shaduolisi_atk02_b_02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_mon_shaduolisi_atk02_b"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1467418007,
+            "LanguageName": "zh",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsDefault"
+          },
+          "Value": {
+            "EventId": 1384026490,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1384026490,
+                "SoundBankPathName": "Event/zh/play_vo_mon_shaduolisi_atk02_b.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_mon_shaduolisi_atk02_b",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 258909955,
+                "MediaPathName": "Media/zh/258909955.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\shaduolisi\\zh_vo_mon_shaduolisi_atk02_b_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 493749645,
+                "MediaPathName": "Media/zh/493749645.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\shaduolisi\\zh_vo_mon_shaduolisi_atk02_b_01.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_mon_shaduolisi_atk02_b"
+          }
+        }
+      ],
+      "DebugName": "play_vo_mon_shaduolisi_atk02_b",
+      "EventId": 1384026490
+    },
+    "MaximumDuration": 2.34625,
+    "MinimumDuration": 1.4019166,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 7000.0
+  }
+]

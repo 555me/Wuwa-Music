@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_ui_dart40_round",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_ui_dart40_round",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 683547061,
+            "SoundBanks": [
+              {
+                "SoundBankId": 683547061,
+                "SoundBankPathName": "Event/play_ui_dart40_round.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_ui_dart40_round",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 845992077,
+                "MediaPathName": "Media/845992077.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\UI\\sfx_ui_page\\branch_4,0\\dart40\\ui_dart40_round.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_ui_dart40_round"
+          }
+        }
+      ],
+      "DebugName": "play_ui_dart40_round",
+      "EventId": 683547061
+    },
+    "MaximumDuration": 2.7529583,
+    "MinimumDuration": 2.7529583,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

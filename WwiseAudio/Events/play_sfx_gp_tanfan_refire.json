@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_tanfan_refire",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_tanfan_refire",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2969674762,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2969674762,
+                "SoundBankPathName": "Event/play_sfx_gp_tanfan_refire.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_tanfan_refire",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 510421489,
+                "MediaPathName": "Media/510421489.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_XY\\sfx_gp_TanFan_ReFire.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_tanfan_refire"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_tanfan_refire",
+      "EventId": 2969674762
+    },
+    "MaximumDuration": 2.1153967,
+    "MinimumDuration": 2.1153967,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 3000.0
+  }
+]

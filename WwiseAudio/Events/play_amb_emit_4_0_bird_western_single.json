@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_amb_emit_4_0_bird_western_single",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_amb_emit_4_0_bird_western_single",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1807181724,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1807181724,
+                "SoundBankPathName": "Event/play_amb_emit_4_0_bird_western_single.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_amb_emit_4_0_bird_western_single",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 28619581,
+                "MediaPathName": "Media/28619581.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_beds_bird_western_single_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 368953243,
+                "MediaPathName": "Media/368953243.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_beds_bird_western_single_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 855105949,
+                "MediaPathName": "Media/855105949.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_beds_bird_western_single_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 959769858,
+                "MediaPathName": "Media/959769858.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\4.0\\amb_beds_bird_western_single_02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_amb_emit_4_0_bird_western_single"
+          }
+        }
+      ],
+      "DebugName": "play_amb_emit_4_0_bird_western_single",
+      "EventId": 1807181724
+    },
+    "MaximumDuration": 0.0,
+    "MinimumDuration": 0.0,
+    "IsInfinite": true,
+    "MaxAttenuationRadius": 3000.0
+  }
+]

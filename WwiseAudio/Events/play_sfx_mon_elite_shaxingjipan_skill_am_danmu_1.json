@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_elite_shaxingjipan_skill_am_danmu_1",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_elite_shaxingjipan_skill_am_danmu_1",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 658038118,
+            "SoundBanks": [
+              {
+                "SoundBankId": 658038118,
+                "SoundBankPathName": "Event/play_sfx_mon_elite_shaxingjipan_skill_am_danmu_1.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_elite_shaxingjipan_skill_am_danmu_1",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 781616246,
+                "MediaPathName": "Media/781616246.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Elite\\shaxingjipan\\sfx_mon_elite_shaxingjipan_skill_AM_danmu_1.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_elite_shaxingjipan_skill_am_danmu_1"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_elite_shaxingjipan_skill_am_danmu_1",
+      "EventId": 658038118
+    },
+    "MaximumDuration": 14.755208,
+    "MinimumDuration": 14.755208,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

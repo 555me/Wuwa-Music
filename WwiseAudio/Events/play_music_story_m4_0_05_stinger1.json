@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_music_story_m4_0_05_stinger1",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_music_story_m4_0_05_stinger1",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3582456320,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3582456320,
+                "SoundBankPathName": "Event/play_music_story_m4_0_05_stinger1.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_music_story_m4_0_05_stinger1",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 730618482,
+                "MediaPathName": "Media/730618482.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\music_story_m4_0_05_stinger1.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_music_story_m4_0_05_stinger1"
+          }
+        }
+      ],
+      "DebugName": "play_music_story_m4_0_05_stinger1",
+      "EventId": 3582456320
+    },
+    "MaximumDuration": 13.612812,
+    "MinimumDuration": 13.612812,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

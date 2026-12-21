@@ -1,0 +1,219 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_music_quest_jijia_highlight",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_music_quest_jijia_highlight",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2110020429,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2110020429,
+                "SoundBankPathName": "Event/play_music_quest_jijia_highlight.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_music_quest_jijia_highlight",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 94095783,
+                "MediaPathName": "Media/94095783.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-story_quest_4_0_jijia_highlight_huaban-p2_transition.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 134985131,
+                "MediaPathName": "Media/134985131.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\music_story_m4_0_39_1_Transition.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 470270473,
+                "MediaPathName": "Media/470270473.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_scene\\4_0\\bgm-story_quest_4_0_jijia_highlight_huaban-all-full-p3-1.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 851806056,
+                "MediaPathName": "Media/851806056.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\mov-story_video_m0406-all-full-120bpm-4_4.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 324921673,
+                "MediaPathName": "Media/324921673.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music\\music_scene\\silence.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 506175366,
+                "MediaPathName": "Media/506175366.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_scene\\4_0\\music_story_m4_0_39_p3_pulse_Cm_bpm155_v2.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 651770146,
+                "MediaPathName": "Media/651770146.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\music_story_m4_0_39_p2loop_Cm_bpm155_v2.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 626503006,
+                "MediaPathName": "Media/626503006.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\music_story_m4_0_39_1intro_Cm_bpm155_v2.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 786188473,
+                "MediaPathName": "Media/786188473.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\music_story_m4_0_39_p1loop_Cm_bpm155_v2.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 523840213,
+                "MediaPathName": "Media/523840213.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\mov-story_video_m0408-all-full-153bpm-4_4.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 152694144,
+                "MediaPathName": "Media/152694144.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-story_quest_4_0_jijia_highlight_huaban-all-full-null-null.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 490119226,
+                "MediaPathName": "Media/490119226.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\mov-story_video_m0408-intro-full-153bpm-4_4.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 674806107,
+                "MediaPathName": "Media/674806107.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\mov-story_video_m0407-all-full-155bpm-null.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 757490146,
+                "MediaPathName": "Media/757490146.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-story_quest_4_0_jijia_highlight_huaban-p3-v4.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 716620882,
+                "MediaPathName": "Media/716620882.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-story_quest_4_0_jijia_highlight_huaban-p2-1.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 198835473,
+                "MediaPathName": "Media/198835473.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_dungeon\\4_0_dungeon\\bgm-dungeon_4_0_jijia_highlight-loop-full-155bpm-null.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 907907069,
+                "MediaPathName": "Media/907907069.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_dungeon\\4_0_dungeon\\bgm-dungeon_4_0_jijia_highlight-intro-full-155bpm-null.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_music_quest_jijia_highlight"
+          }
+        }
+      ],
+      "DebugName": "play_music_quest_jijia_highlight",
+      "EventId": 2110020429
+    },
+    "MaximumDuration": 0.0,
+    "MinimumDuration": 0.0,
+    "IsInfinite": true,
+    "MaxAttenuationRadius": 0.0
+  }
+]

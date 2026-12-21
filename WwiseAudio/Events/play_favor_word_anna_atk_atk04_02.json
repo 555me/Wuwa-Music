@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_favor_word_anna_atk_atk04_02",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_favor_word_anna_atk_atk04_02",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2346776555,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2346776555,
+                "SoundBankPathName": "Event/play_favor_word_anna_atk_atk04_02.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_favor_word_anna_atk_atk04_02",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 52069713,
+                "MediaPathName": "Media/52069713.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\anna\\ko_vo_anna_atk_atk04_02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 310354317,
+                "MediaPathName": "Media/310354317.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\anna\\zh_vo_anna_atk_atk04_02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 471968,
+                "MediaPathName": "Media/471968.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\anna\\en_vo_anna_atk_atk04_02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 231288923,
+                "MediaPathName": "Media/231288923.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\anna\\ja_vo_anna_atk_atk04_02_word.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_favor_word_anna_atk_atk04_02"
+          }
+        }
+      ],
+      "DebugName": "play_favor_word_anna_atk_atk04_02",
+      "EventId": 2346776555
+    },
+    "MaximumDuration": 1.4853333,
+    "MinimumDuration": 1.22,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

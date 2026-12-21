@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_favor_word_luxier_sys_foodlike",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_favor_word_luxier_sys_foodlike",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3229970507,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3229970507,
+                "SoundBankPathName": "Event/play_favor_word_luxier_sys_foodlike.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_favor_word_luxier_sys_foodlike",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 743386619,
+                "MediaPathName": "Media/743386619.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\luxier\\zh_vo_luxier_sys_foodlike_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 193032918,
+                "MediaPathName": "Media/193032918.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\luxier\\ja_vo_luxier_sys_foodlike_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 929620743,
+                "MediaPathName": "Media/929620743.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\luxier\\en_vo_luxier_sys_foodlike_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 385726101,
+                "MediaPathName": "Media/385726101.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\luxier\\ko_vo_luxier_sys_foodlike_word.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_favor_word_luxier_sys_foodlike"
+          }
+        }
+      ],
+      "DebugName": "play_favor_word_luxier_sys_foodlike",
+      "EventId": 3229970507
+    },
+    "MaximumDuration": 3.393979,
+    "MinimumDuration": 2.3835626,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

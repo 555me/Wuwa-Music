@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_lva_p0074",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_lva_p0074",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2488616785,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2488616785,
+                "SoundBankPathName": "Event/play_sfx_lva_p0074.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_lva_p0074",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 892773138,
+                "MediaPathName": "Media/892773138.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Plot_LevelA\\4.0\\sfx_lva_p0074.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_lva_p0074"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_lva_p0074",
+      "EventId": 2488616785
+    },
+    "MaximumDuration": 10.4,
+    "MinimumDuration": 10.4,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

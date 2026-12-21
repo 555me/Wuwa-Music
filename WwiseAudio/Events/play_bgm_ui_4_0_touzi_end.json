@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_bgm_ui_4_0_touzi_end",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_bgm_ui_4_0_touzi_end",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2048530937,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2048530937,
+                "SoundBankPathName": "Event/play_bgm_ui_4_0_touzi_end.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_bgm_ui_4_0_touzi_end",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 675821952,
+                "MediaPathName": "Media/675821952.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_ui\\4_0\\bgm-ui_4_0_touzi-end-full-125bpm-4_4.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_bgm_ui_4_0_touzi_end"
+          }
+        }
+      ],
+      "DebugName": "play_bgm_ui_4_0_touzi_end",
+      "EventId": 2048530937
+    },
+    "MaximumDuration": 11.52,
+    "MinimumDuration": 11.52,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

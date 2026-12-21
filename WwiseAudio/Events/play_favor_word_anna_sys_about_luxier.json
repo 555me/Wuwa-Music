@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_favor_word_anna_sys_about_luxier",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_favor_word_anna_sys_about_luxier",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2598381888,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2598381888,
+                "SoundBankPathName": "Event/play_favor_word_anna_sys_about_luxier.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_favor_word_anna_sys_about_luxier",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 739658665,
+                "MediaPathName": "Media/739658665.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\anna\\ko_vo_anna_sys_about_luxier_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 974324182,
+                "MediaPathName": "Media/974324182.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\anna\\zh_vo_anna_sys_about_luxier_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 415590150,
+                "MediaPathName": "Media/415590150.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\anna\\en_vo_anna_sys_about_luxier_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 291301002,
+                "MediaPathName": "Media/291301002.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\anna\\ja_vo_anna_sys_about_luxier_word.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_favor_word_anna_sys_about_luxier"
+          }
+        }
+      ],
+      "DebugName": "play_favor_word_anna_sys_about_luxier",
+      "EventId": 2598381888
+    },
+    "MaximumDuration": 57.624374,
+    "MinimumDuration": 42.424835,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

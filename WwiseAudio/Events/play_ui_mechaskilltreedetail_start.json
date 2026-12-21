@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_ui_mechaskilltreedetail_start",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_ui_mechaskilltreedetail_start",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3284423386,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3284423386,
+                "SoundBankPathName": "Event/play_ui_mechaskilltreedetail_start.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_ui_mechaskilltreedetail_start",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 262820255,
+                "MediaPathName": "Media/262820255.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\UI\\sfx_ui_page\\branch_4,0\\mecha_system\\ui_mechaskilltreedetail_start.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_ui_mechaskilltreedetail_start"
+          }
+        }
+      ],
+      "DebugName": "play_ui_mechaskilltreedetail_start",
+      "EventId": 3284423386
+    },
+    "MaximumDuration": 1.9347084,
+    "MinimumDuration": 1.9347084,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

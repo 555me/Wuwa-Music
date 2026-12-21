@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_dart40_wanbiao_failed",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_dart40_wanbiao_failed",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3295031031,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3295031031,
+                "SoundBankPathName": "Event/play_sfx_gp_dart40_wanbiao_failed.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_dart40_wanbiao_failed",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 683761655,
+                "MediaPathName": "Media/683761655.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_LJY\\sfx_gp_dart40_wanbiao_failed.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_dart40_wanbiao_failed"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_dart40_wanbiao_failed",
+      "EventId": 3295031031
+    },
+    "MaximumDuration": 3.0604167,
+    "MinimumDuration": 3.0604167,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

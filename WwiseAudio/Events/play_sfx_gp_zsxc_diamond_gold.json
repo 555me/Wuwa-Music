@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_zsxc_diamond_gold",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_zsxc_diamond_gold",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1501323622,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1501323622,
+                "SoundBankPathName": "Event/play_sfx_gp_zsxc_diamond_gold.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_zsxc_diamond_gold",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 202540867,
+                "MediaPathName": "Media/202540867.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_XY\\sfx_gp_zsxc_diamond_gold.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_zsxc_diamond_gold"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_zsxc_diamond_gold",
+      "EventId": 1501323622
+    },
+    "MaximumDuration": 1.5489796,
+    "MinimumDuration": 1.5489796,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

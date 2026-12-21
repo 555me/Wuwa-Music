@@ -1,0 +1,109 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_music_quest_4_0_boss_laodie",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_music_quest_4_0_boss_laodie",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1009896073,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1009896073,
+                "SoundBankPathName": "Event/play_music_quest_4_0_boss_laodie.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_music_quest_4_0_boss_laodie",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 578865945,
+                "MediaPathName": "Media/578865945.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-story_quest_4_0_boss_laodie_03_loop.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 734088880,
+                "MediaPathName": "Media/734088880.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-story_quest_4_0_boss_laodie_03_m0404.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 620599119,
+                "MediaPathName": "Media/620599119.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-story_quest_4_0_boss_laodie_stage1_battle.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 312672572,
+                "MediaPathName": "Media/312672572.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\M4_0_37_Em_bpm120_4-4_loop.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 412770546,
+                "MediaPathName": "Media/412770546.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-story_common_4,x_neutral_jiulianbangshudi.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 324921673,
+                "MediaPathName": "Media/324921673.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music\\music_scene\\silence.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_music_quest_4_0_boss_laodie"
+          }
+        }
+      ],
+      "DebugName": "play_music_quest_4_0_boss_laodie",
+      "EventId": 1009896073
+    },
+    "MaximumDuration": 0.0,
+    "MinimumDuration": 0.0,
+    "IsInfinite": true,
+    "MaxAttenuationRadius": 0.0
+  }
+]

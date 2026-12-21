@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_main_fly_deer",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_main_fly_deer",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 118751474,
+            "SoundBanks": [
+              {
+                "SoundBankId": 118751474,
+                "SoundBankPathName": "Event/play_sfx_gp_main_fly_deer.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_main_fly_deer",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 234309719,
+                "MediaPathName": "Media/234309719.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\amb\\amb_npc_animal\\amb_npc_animal_deer_death.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_main_fly_deer"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_main_fly_deer",
+      "EventId": 118751474
+    },
+    "MaximumDuration": 1.6688,
+    "MinimumDuration": 1.6688,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_elite_aibaer_skill_atk01_cast",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_elite_aibaer_skill_atk01_cast",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1554486467,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1554486467,
+                "SoundBankPathName": "Event/play_sfx_mon_elite_aibaer_skill_atk01_cast.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_elite_aibaer_skill_atk01_cast",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 696790979,
+                "MediaPathName": "Media/696790979.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Elite\\aibaer\\sfx_mon_elite_aibaer_skill_atk01_cast.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_elite_aibaer_skill_atk01_cast"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_elite_aibaer_skill_atk01_cast",
+      "EventId": 1554486467
+    },
+    "MaximumDuration": 1.8742708,
+    "MinimumDuration": 1.8742708,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

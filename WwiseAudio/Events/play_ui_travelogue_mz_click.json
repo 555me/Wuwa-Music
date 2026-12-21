@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_ui_travelogue_mz_click",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_ui_travelogue_mz_click",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 75221082,
+            "SoundBanks": [
+              {
+                "SoundBankId": 75221082,
+                "SoundBankPathName": "Event/play_ui_travelogue_mz_click.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_ui_travelogue_mz_click",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 566066153,
+                "MediaPathName": "Media/566066153.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\UI\\sfx_ui_page\\branch_4,0\\travelogue\\ui_travelogue_mz_click.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_ui_travelogue_mz_click"
+          }
+        }
+      ],
+      "DebugName": "play_ui_travelogue_mz_click",
+      "EventId": 75221082
+    },
+    "MaximumDuration": 2.25,
+    "MinimumDuration": 2.25,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

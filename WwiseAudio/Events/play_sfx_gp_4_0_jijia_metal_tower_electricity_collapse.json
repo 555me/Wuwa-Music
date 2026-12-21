@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_4_0_jijia_metal_tower_electricity_collapse",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_4_0_jijia_metal_tower_electricity_collapse",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3365200411,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3365200411,
+                "SoundBankPathName": "Event/play_sfx_gp_4_0_jijia_metal_tower_electricity_collapse.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_4_0_jijia_metal_tower_electricity_collapse",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 989692408,
+                "MediaPathName": "Media/989692408.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WJK\\sfx_gp_4_0_jijia_metal_tower_electricity_collapse.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_4_0_jijia_metal_tower_electricity_collapse"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_4_0_jijia_metal_tower_electricity_collapse",
+      "EventId": 3365200411
+    },
+    "MaximumDuration": 12.352104,
+    "MinimumDuration": 12.352104,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 100000.0
+  }
+]

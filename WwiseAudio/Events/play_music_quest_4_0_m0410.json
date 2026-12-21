@@ -1,0 +1,106 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_music_quest_4_0_m0410",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_music_quest_4_0_m0410",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3108319659,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3108319659,
+                "SoundBankPathName": "Event/play_music_quest_4_0_m0410.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_music_quest_4_0_m0410",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 281306826,
+                "MediaPathName": "Media/281306826.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\bgm-story_quest_4_0_4_0_m0410_1.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1000231409,
+                "MediaPathName": "Media/1000231409.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\music_quest_4_0_m0410_2_ZH.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1001909077,
+                "MediaPathName": "Media/1001909077.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\music_quest_4_0_m0410_2_KO.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 740563903,
+                "MediaPathName": "Media/740563903.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\music_quest_4_0_m0410_2_JA.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 216166091,
+                "MediaPathName": "Media/216166091.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\music_quest_4_0_m0410_2_EN.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [
+              {
+                "Type": "EWwiseGroupType::State",
+                "GroupId": 455844564,
+                "ID": 0,
+                "DebugName": "music_quest_4_0_m410_1"
+              }
+            ],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_music_quest_4_0_m0410"
+          }
+        }
+      ],
+      "DebugName": "play_music_quest_4_0_m0410",
+      "EventId": 3108319659
+    },
+    "MaximumDuration": 0.0,
+    "MinimumDuration": 0.0,
+    "IsInfinite": true,
+    "MaxAttenuationRadius": 0.0
+  }
+]

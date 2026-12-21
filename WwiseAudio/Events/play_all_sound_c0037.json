@@ -1,0 +1,259 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_all_sound_c0037",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_all_sound_c0037",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 1819748192,
+            "LanguageName": "en",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 2609657307,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2609657307,
+                "SoundBankPathName": "Event/en/play_all_sound_c0037.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_all_sound_c0037",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 895999601,
+                "MediaPathName": "Media/895999601.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\mov-story_video_c0037-all-full-null-null.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 962070349,
+                "MediaPathName": "Media/962070349.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Plot_LevelA\\4.0\\sfx_lva_c0037.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1037327585,
+                "MediaPathName": "Media/en/1037327585.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "plot\\4.0\\en_vo_story_c0037_mixed.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_all_sound_c0037"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1735860046,
+            "LanguageName": "ja",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 2609657307,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2609657307,
+                "SoundBankPathName": "Event/ja/play_all_sound_c0037.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_all_sound_c0037",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 728542690,
+                "MediaPathName": "Media/ja/728542690.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "plot\\4.0\\ja_vo_story_c0037_mixed.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 895999601,
+                "MediaPathName": "Media/895999601.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\mov-story_video_c0037-all-full-null-null.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 962070349,
+                "MediaPathName": "Media/962070349.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Plot_LevelA\\4.0\\sfx_lva_c0037.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_all_sound_c0037"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1719082483,
+            "LanguageName": "ko",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 2609657307,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2609657307,
+                "SoundBankPathName": "Event/ko/play_all_sound_c0037.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_all_sound_c0037",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 573644167,
+                "MediaPathName": "Media/ko/573644167.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "plot\\4.0\\ko_vo_story_c0037_mixed.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 895999601,
+                "MediaPathName": "Media/895999601.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\mov-story_video_c0037-all-full-null-null.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 962070349,
+                "MediaPathName": "Media/962070349.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Plot_LevelA\\4.0\\sfx_lva_c0037.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_all_sound_c0037"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1467418007,
+            "LanguageName": "zh",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsDefault"
+          },
+          "Value": {
+            "EventId": 2609657307,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2609657307,
+                "SoundBankPathName": "Event/zh/play_all_sound_c0037.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_all_sound_c0037",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 12421995,
+                "MediaPathName": "Media/zh/12421995.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "plot\\4.0\\zh_vo_story_c0037_mixed.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 895999601,
+                "MediaPathName": "Media/895999601.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_story\\4_0\\mov-story_video_c0037-all-full-null-null.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 962070349,
+                "MediaPathName": "Media/962070349.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Plot_LevelA\\4.0\\sfx_lva_c0037.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_all_sound_c0037"
+          }
+        }
+      ],
+      "DebugName": "play_all_sound_c0037",
+      "EventId": 2609657307
+    },
+    "MaximumDuration": 141.6754,
+    "MinimumDuration": 141.6754,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_lva_p0076_slow_motion",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_lva_p0076_slow_motion",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1263146842,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1263146842,
+                "SoundBankPathName": "Event/play_sfx_lva_p0076_slow_motion.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_lva_p0076_slow_motion",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 528948313,
+                "MediaPathName": "Media/528948313.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Plot_LevelA\\4.0\\sfx_lva_p0076_slow_motion.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_lva_p0076_slow_motion"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_lva_p0076_slow_motion",
+      "EventId": 1263146842
+    },
+    "MaximumDuration": 1.0778911,
+    "MinimumDuration": 1.0778911,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

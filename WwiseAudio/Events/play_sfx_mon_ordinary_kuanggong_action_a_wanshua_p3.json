@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_ordinary_kuanggong_action_a_wanshua_p3",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_ordinary_kuanggong_action_a_wanshua_p3",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1712859824,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1712859824,
+                "SoundBankPathName": "Event/play_sfx_mon_ordinary_kuanggong_action_A_WanShua_P3.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_ordinary_kuanggong_action_A_WanShua_P3",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 11954290,
+                "MediaPathName": "Media/11954290.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Ordinary\\kuanggong\\sfx_mon_ordinary_kuanggong_action_A_WanShua_P3.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_ordinary_kuanggong_action_A_WanShua_P3"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_ordinary_kuanggong_action_A_WanShua_P3",
+      "EventId": 1712859824
+    },
+    "MaximumDuration": 6.4560623,
+    "MinimumDuration": 6.4560623,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 2000.0
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_tprefab_4_0_keydoor_open",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_tprefab_4_0_keydoor_open",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2962520615,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2962520615,
+                "SoundBankPathName": "Event/play_sfx_gp_tprefab_4_0_keydoor_open.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_tprefab_4_0_keydoor_open",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 414792407,
+                "MediaPathName": "Media/414792407.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_XY\\sfx_gp_TPrefab_4_0_KeyDoor_open.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_tprefab_4_0_keydoor_open"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_tprefab_4_0_keydoor_open",
+      "EventId": 2962520615
+    },
+    "MaximumDuration": 3.5457144,
+    "MinimumDuration": 3.5457144,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 3000.0
+  }
+]

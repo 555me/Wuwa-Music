@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_ui_music_zhuxian_jindu",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_ui_music_zhuxian_jindu",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1195047817,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1195047817,
+                "SoundBankPathName": "Event/play_ui_music_zhuxian_jindu.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_ui_music_zhuxian_jindu",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 633763647,
+                "MediaPathName": "Media/633763647.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_ui\\4_0\\zhuxian_jindu\\bgm-ui_common_zhuxianjindu-all-full-140bpm-4_4.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 711771136,
+                "MediaPathName": "Media/711771136.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_ui\\ui_music_zhuxian_jindu\\bgm-story_common_4,x_elevate.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 993151466,
+                "MediaPathName": "Media/993151466.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_ui\\ui_music_zhuxian_jindu\\ui_music_zhuxian_3_7_incomplete.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 291005222,
+                "MediaPathName": "Media/291005222.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_ui\\ui_music_zhuxian_jindu\\ui_music_zhuxian_3_7_complete.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_ui_music_zhuxian_jindu"
+          }
+        }
+      ],
+      "DebugName": "play_ui_music_zhuxian_jindu",
+      "EventId": 1195047817
+    },
+    "MaximumDuration": 0.0,
+    "MinimumDuration": 0.0,
+    "IsInfinite": true,
+    "MaxAttenuationRadius": 0.0
+  }
+]

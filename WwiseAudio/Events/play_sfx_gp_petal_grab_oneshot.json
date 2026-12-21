@@ -1,0 +1,79 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_petal_grab_oneshot",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_petal_grab_oneshot",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3989029318,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3989029318,
+                "SoundBankPathName": "Event/play_sfx_gp_petal_grab_oneshot.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_petal_grab_oneshot",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 252170451,
+                "MediaPathName": "Media/252170451.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WJK\\sfx_gp_petal_grab_oneshot_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 721225728,
+                "MediaPathName": "Media/721225728.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WJK\\sfx_gp_petal_grab_oneshot_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 831273552,
+                "MediaPathName": "Media/831273552.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WJK\\sfx_gp_petal_grab_oneshot_02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_petal_grab_oneshot"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_petal_grab_oneshot",
+      "EventId": 3989029318
+    },
+    "MaximumDuration": 2.499854,
+    "MinimumDuration": 2.1025417,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

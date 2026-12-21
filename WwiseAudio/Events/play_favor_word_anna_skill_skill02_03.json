@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_favor_word_anna_skill_skill02_03",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_favor_word_anna_skill_skill02_03",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2179877636,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2179877636,
+                "SoundBankPathName": "Event/play_favor_word_anna_skill_skill02_03.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_favor_word_anna_skill_skill02_03",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 770972579,
+                "MediaPathName": "Media/770972579.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\anna\\ko_vo_anna_skill_skill02_03_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 441511314,
+                "MediaPathName": "Media/441511314.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\anna\\zh_vo_anna_skill_skill02_03_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 200549994,
+                "MediaPathName": "Media/200549994.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\anna\\en_vo_anna_skill_skill02_03_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 207745545,
+                "MediaPathName": "Media/207745545.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\anna\\ja_vo_anna_skill_skill02_03_word.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_favor_word_anna_skill_skill02_03"
+          }
+        }
+      ],
+      "DebugName": "play_favor_word_anna_skill_skill02_03",
+      "EventId": 2179877636
+    },
+    "MaximumDuration": 1.7265834,
+    "MinimumDuration": 1.1280833,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

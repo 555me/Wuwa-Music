@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_favor_word_luxier_sys_taste",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_favor_word_luxier_sys_taste",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 884573379,
+            "SoundBanks": [
+              {
+                "SoundBankId": 884573379,
+                "SoundBankPathName": "Event/play_favor_word_luxier_sys_taste.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_favor_word_luxier_sys_taste",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 763918195,
+                "MediaPathName": "Media/763918195.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\luxier\\zh_vo_luxier_sys_taste_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 155910686,
+                "MediaPathName": "Media/155910686.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\luxier\\ja_vo_luxier_sys_taste_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 55457355,
+                "MediaPathName": "Media/55457355.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\luxier\\en_vo_luxier_sys_taste_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 52912522,
+                "MediaPathName": "Media/52912522.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\luxier\\ko_vo_luxier_sys_taste_word.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_favor_word_luxier_sys_taste"
+          }
+        }
+      ],
+      "DebugName": "play_favor_word_luxier_sys_taste",
+      "EventId": 884573379
+    },
+    "MaximumDuration": 21.768333,
+    "MinimumDuration": 14.92773,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

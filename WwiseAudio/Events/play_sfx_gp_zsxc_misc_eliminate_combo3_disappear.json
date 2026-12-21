@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_zsxc_misc_eliminate_combo3_disappear",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_zsxc_misc_eliminate_combo3_disappear",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 229210914,
+            "SoundBanks": [
+              {
+                "SoundBankId": 229210914,
+                "SoundBankPathName": "Event/play_sfx_gp_zsxc_misc_eliminate_combo3_disappear.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_zsxc_misc_eliminate_combo3_disappear",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 908055426,
+                "MediaPathName": "Media/908055426.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_XY\\sfx_gp_zsxc_misc_eliminate_combo3_disappear.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_zsxc_misc_eliminate_combo3_disappear"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_zsxc_misc_eliminate_combo3_disappear",
+      "EventId": 229210914
+    },
+    "MaximumDuration": 2.862653,
+    "MinimumDuration": 2.862653,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

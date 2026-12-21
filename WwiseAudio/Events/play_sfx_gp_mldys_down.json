@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_mldys_down",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_mldys_down",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 893663566,
+            "SoundBanks": [
+              {
+                "SoundBankId": 893663566,
+                "SoundBankPathName": "Event/play_sfx_gp_mldys_down.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_mldys_down",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 277177730,
+                "MediaPathName": "Media/277177730.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "sfx_gp_mldys_down.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_mldys_down"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_mldys_down",
+      "EventId": 893663566
+    },
+    "MaximumDuration": 11.045813,
+    "MinimumDuration": 11.045813,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

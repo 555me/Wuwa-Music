@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_role_luxier_bat_attack03_explo",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_role_luxier_bat_attack03_explo",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 950217055,
+            "SoundBanks": [
+              {
+                "SoundBankId": 950217055,
+                "SoundBankPathName": "Event/play_role_luxier_bat_attack03_explo.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_role_luxier_bat_attack03_explo",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 977168410,
+                "MediaPathName": "Media/977168410.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\role_bat_Luxier\\role_luxier_bat_attack03_explo.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_role_luxier_bat_attack03_explo"
+          }
+        }
+      ],
+      "DebugName": "play_role_luxier_bat_attack03_explo",
+      "EventId": 950217055
+    },
+    "MaximumDuration": 3.40225,
+    "MinimumDuration": 3.40225,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 8000.0
+  }
+]

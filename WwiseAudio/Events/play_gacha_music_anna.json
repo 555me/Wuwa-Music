@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_gacha_music_anna",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_gacha_music_anna",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1704247457,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1704247457,
+                "SoundBankPathName": "Event/play_gacha_music_anna.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_gacha_music_anna",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 711860950,
+                "MediaPathName": "Media/711860950.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_ui\\4_0\\mov-gacha_anna-all-full-null-null.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_gacha_music_anna"
+          }
+        }
+      ],
+      "DebugName": "play_gacha_music_anna",
+      "EventId": 1704247457
+    },
+    "MaximumDuration": 21.5,
+    "MinimumDuration": 21.5,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

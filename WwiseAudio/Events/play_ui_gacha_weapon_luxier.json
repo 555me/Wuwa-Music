@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_ui_gacha_weapon_luxier",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_ui_gacha_weapon_luxier",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2504327608,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2504327608,
+                "SoundBankPathName": "Event/play_ui_gacha_weapon_luxier.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_ui_gacha_weapon_luxier",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 791953197,
+                "MediaPathName": "Media/791953197.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\role_bat_Luxier\\gacha\\ui_gacha_weapon_luxier.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_ui_gacha_weapon_luxier"
+          }
+        }
+      ],
+      "DebugName": "play_ui_gacha_weapon_luxier",
+      "EventId": 2504327608
+    },
+    "MaximumDuration": 16.645166,
+    "MinimumDuration": 16.645166,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

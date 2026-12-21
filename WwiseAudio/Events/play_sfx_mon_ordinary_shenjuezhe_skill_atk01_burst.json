@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_ordinary_shenjuezhe_skill_atk01_burst",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_ordinary_shenjuezhe_skill_atk01_burst",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1933336720,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1933336720,
+                "SoundBankPathName": "Event/play_sfx_mon_ordinary_shenjuezhe_skill_atk01_burst.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_ordinary_shenjuezhe_skill_atk01_burst",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 168798372,
+                "MediaPathName": "Media/168798372.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Ordinary\\shenjuezhe\\sfx_mon_ordinary_shenjuezhe_skill_atk01_burst.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_ordinary_shenjuezhe_skill_atk01_burst"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_ordinary_shenjuezhe_skill_atk01_burst",
+      "EventId": 1933336720
+    },
+    "MaximumDuration": 1.9805624,
+    "MinimumDuration": 1.9805624,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

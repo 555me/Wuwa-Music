@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_lvb_m4_0_34_amb_thunder_01",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_lvb_m4_0_34_amb_thunder_01",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1967773093,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1967773093,
+                "SoundBankPathName": "Event/play_sfx_lvb_m4_0_34_amb_thunder_01.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_lvb_m4_0_34_amb_thunder_01",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 795279089,
+                "MediaPathName": "Media/795279089.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "levelb\\section04\\sfx_lvb_m4_0_34_amb_thunder_01.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_lvb_m4_0_34_amb_thunder_01"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_lvb_m4_0_34_amb_thunder_01",
+      "EventId": 1967773093
+    },
+    "MaximumDuration": 9.476687,
+    "MinimumDuration": 9.476687,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

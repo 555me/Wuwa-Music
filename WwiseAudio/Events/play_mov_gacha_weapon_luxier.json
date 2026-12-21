@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_mov_gacha_weapon_luxier",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_mov_gacha_weapon_luxier",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2871909484,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2871909484,
+                "SoundBankPathName": "Event/play_mov_gacha_weapon_luxier.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_mov_gacha_weapon_luxier",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 439461822,
+                "MediaPathName": "Media/439461822.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_ui\\4_0\\mov-gacha_weapon_luxier-all-full-120bpm-4_4.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_mov_gacha_weapon_luxier"
+          }
+        }
+      ],
+      "DebugName": "play_mov_gacha_weapon_luxier",
+      "EventId": 2871909484
+    },
+    "MaximumDuration": 16.645166,
+    "MinimumDuration": 16.645166,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

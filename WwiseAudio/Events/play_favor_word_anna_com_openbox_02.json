@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_favor_word_anna_com_openbox_02",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_favor_word_anna_com_openbox_02",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 92937971,
+            "SoundBanks": [
+              {
+                "SoundBankId": 92937971,
+                "SoundBankPathName": "Event/play_favor_word_anna_com_openbox_02.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_favor_word_anna_com_openbox_02",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 530269087,
+                "MediaPathName": "Media/530269087.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\anna\\ko_vo_anna_com_openbox_02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 866847680,
+                "MediaPathName": "Media/866847680.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\anna\\zh_vo_anna_com_openbox_02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 906872302,
+                "MediaPathName": "Media/906872302.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\anna\\en_vo_anna_com_openbox_02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 710068043,
+                "MediaPathName": "Media/710068043.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\anna\\ja_vo_anna_com_openbox_02_word.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_favor_word_anna_com_openbox_02"
+          }
+        }
+      ],
+      "DebugName": "play_favor_word_anna_com_openbox_02",
+      "EventId": 92937971
+    },
+    "MaximumDuration": 2.15525,
+    "MinimumDuration": 1.5593542,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

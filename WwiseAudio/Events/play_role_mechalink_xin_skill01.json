@@ -1,0 +1,79 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_role_mechalink_xin_skill01",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_role_mechalink_xin_skill01",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 122368864,
+            "SoundBanks": [
+              {
+                "SoundBankId": 122368864,
+                "SoundBankPathName": "Event/play_role_mechalink_xin_skill01.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_role_mechalink_xin_skill01",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 708824903,
+                "MediaPathName": "Media/708824903.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\UI\\sfx_ui_page\\branch_4,0\\mechalink\\role_mechalink_xin_skill01_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 944885991,
+                "MediaPathName": "Media/944885991.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\UI\\sfx_ui_page\\branch_4,0\\mechalink\\role_mechalink_xin_skill01_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 986037019,
+                "MediaPathName": "Media/986037019.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\UI\\sfx_ui_page\\branch_4,0\\mechalink\\role_mechalink_xin_skill01_03.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_role_mechalink_xin_skill01"
+          }
+        }
+      ],
+      "DebugName": "play_role_mechalink_xin_skill01",
+      "EventId": 122368864
+    },
+    "MaximumDuration": 11.81575,
+    "MinimumDuration": 11.81575,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 20000.0
+  }
+]

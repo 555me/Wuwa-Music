@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_ost_album_29_track_18",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_ost_album_29_track_18",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1847236868,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1847236868,
+                "SoundBankPathName": "Event/play_ost_album_29_track_18.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_ost_album_29_track_18",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 732153376,
+                "MediaPathName": "Media/732153376.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_phonograph_albums\\ost_album_29\\ost-album29_18_ode-all-full-null-null.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_ost_album_29_track_18"
+          }
+        }
+      ],
+      "DebugName": "play_ost_album_29_track_18",
+      "EventId": 1847236868
+    },
+    "MaximumDuration": 214.54857,
+    "MinimumDuration": 214.54857,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 2000.0
+  }
+]

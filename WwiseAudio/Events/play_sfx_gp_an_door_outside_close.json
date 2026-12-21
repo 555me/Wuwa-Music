@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_an_door_outside_close",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_an_door_outside_close",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 322738235,
+            "SoundBanks": [
+              {
+                "SoundBankId": 322738235,
+                "SoundBankPathName": "Event/play_sfx_gp_an_door_outside_close.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_an_door_outside_close",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 262566072,
+                "MediaPathName": "Media/262566072.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WCJ\\sfx_gp_an_door_outside_close.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_an_door_outside_close"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_an_door_outside_close",
+      "EventId": 322738235
+    },
+    "MaximumDuration": 1.5017291,
+    "MinimumDuration": 1.5017291,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 3000.0
+  }
+]

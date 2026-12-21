@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_ui_birthday_4_0_button_normal_click",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_ui_birthday_4_0_button_normal_click",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3208144846,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3208144846,
+                "SoundBankPathName": "Event/play_ui_birthday_4_0_button_normal_click.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_ui_birthday_4_0_button_normal_click",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 473307223,
+                "MediaPathName": "Media/473307223.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\UI\\sfx_ui_page\\branch_4,0\\birthday40\\ui_birthday_4_0_button_normal_click.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_ui_birthday_4_0_button_normal_click"
+          }
+        }
+      ],
+      "DebugName": "play_ui_birthday_4_0_button_normal_click",
+      "EventId": 3208144846
+    },
+    "MaximumDuration": 1.4746667,
+    "MinimumDuration": 1.4746667,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

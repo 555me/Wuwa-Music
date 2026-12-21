@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_amb_emit_4_0_fabric_roof",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_amb_emit_4_0_fabric_roof",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 895136997,
+            "SoundBanks": [
+              {
+                "SoundBankId": 895136997,
+                "SoundBankPathName": "Event/play_amb_emit_4_0_fabric_roof.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_amb_emit_4_0_fabric_roof",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 30106007,
+                "MediaPathName": "Media/30106007.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\3.0\\Nov16 (ready export)\\amb_emit_flag_flap\\amb_emit_flag_flap_1.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 236072334,
+                "MediaPathName": "Media/236072334.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\3.0\\Nov16 (ready export)\\amb_emit_flag_flap\\amb_emit_flag_flap_2.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 440097654,
+                "MediaPathName": "Media/440097654.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\3.0\\Nov16 (ready export)\\amb_emit_flag_flap\\amb_emit_flag_flap_3.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1013760463,
+                "MediaPathName": "Media/1013760463.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "amb\\amb_emit\\3.0\\Nov16 (ready export)\\amb_emit_flag_flap\\amb_emit_flag_flap_4.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_amb_emit_4_0_fabric_roof"
+          }
+        }
+      ],
+      "DebugName": "play_amb_emit_4_0_fabric_roof",
+      "EventId": 895136997
+    },
+    "MaximumDuration": 0.0,
+    "MinimumDuration": 0.0,
+    "IsInfinite": true,
+    "MaxAttenuationRadius": 1000.0
+  }
+]

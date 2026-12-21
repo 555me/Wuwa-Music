@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_suikai_flymode_pushstopmove",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_suikai_flymode_pushstopmove",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1143524649,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1143524649,
+                "SoundBankPathName": "Event/play_sfx_suikai_flymode_pushstopmove.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_suikai_flymode_pushstopmove",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 876181843,
+                "MediaPathName": "Media/876181843.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "role\\role_vehicle\\suikai\\sfx_suikai_FlyMode_PushStopMove.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_suikai_flymode_pushstopmove"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_suikai_flymode_pushstopmove",
+      "EventId": 1143524649
+    },
+    "MaximumDuration": 2.464,
+    "MinimumDuration": 2.464,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

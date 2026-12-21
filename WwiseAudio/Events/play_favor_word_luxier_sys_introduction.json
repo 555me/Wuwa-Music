@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_favor_word_luxier_sys_introduction",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_favor_word_luxier_sys_introduction",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 938287842,
+            "SoundBanks": [
+              {
+                "SoundBankId": 938287842,
+                "SoundBankPathName": "Event/play_favor_word_luxier_sys_introduction.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_favor_word_luxier_sys_introduction",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 534464865,
+                "MediaPathName": "Media/534464865.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\luxier\\zh_vo_luxier_sys_introduction_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 315245926,
+                "MediaPathName": "Media/315245926.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\luxier\\ja_vo_luxier_sys_introduction_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 314498430,
+                "MediaPathName": "Media/314498430.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\luxier\\en_vo_luxier_sys_introduction_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 451242896,
+                "MediaPathName": "Media/451242896.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\luxier\\ko_vo_luxier_sys_introduction_word.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_favor_word_luxier_sys_introduction"
+          }
+        }
+      ],
+      "DebugName": "play_favor_word_luxier_sys_introduction",
+      "EventId": 938287842
+    },
+    "MaximumDuration": 5.296,
+    "MinimumDuration": 4.8465624,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

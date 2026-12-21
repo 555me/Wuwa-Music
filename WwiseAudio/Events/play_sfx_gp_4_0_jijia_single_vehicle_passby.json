@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_4_0_jijia_single_vehicle_passby",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_4_0_jijia_single_vehicle_passby",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1714624226,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1714624226,
+                "SoundBankPathName": "Event/play_sfx_gp_4_0_jijia_single_vehicle_passby.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_4_0_jijia_single_vehicle_passby",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 85617968,
+                "MediaPathName": "Media/85617968.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WJK\\sfx_gp_4_0_jijia_single_vehicle_passby_01.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_4_0_jijia_single_vehicle_passby"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_4_0_jijia_single_vehicle_passby",
+      "EventId": 1714624226
+    },
+    "MaximumDuration": 4.226604,
+    "MinimumDuration": 4.226604,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 30000.0
+  }
+]

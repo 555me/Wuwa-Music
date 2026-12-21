@@ -1,0 +1,69 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_sjk_light",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_sjk_light",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2282557089,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2282557089,
+                "SoundBankPathName": "Event/play_sfx_gp_sjk_light.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_sjk_light",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 561848478,
+                "MediaPathName": "Media/561848478.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WCJ\\sfx_gp_sjk_light_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 979198233,
+                "MediaPathName": "Media/979198233.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WCJ\\sfx_gp_sjk_light_02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_sjk_light"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_sjk_light",
+      "EventId": 2282557089
+    },
+    "MaximumDuration": 1.903525,
+    "MinimumDuration": 1.85209,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 40000.0
+  }
+]

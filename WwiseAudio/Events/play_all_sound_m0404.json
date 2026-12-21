@@ -1,0 +1,287 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_all_sound_m0404",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_all_sound_m0404",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 1819748192,
+            "LanguageName": "en",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 4154420347,
+            "SoundBanks": [
+              {
+                "SoundBankId": 4154420347,
+                "SoundBankPathName": "Event/en/play_all_sound_m0404.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_all_sound_m0404",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 886217384,
+                "MediaPathName": "Media/886217384.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Plot_LevelA\\4.0\\sfx_lva_m0404.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 57321466,
+                "MediaPathName": "Media/en/57321466.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "plot\\4.0\\en_vo_story_m0404_mixed_m.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1008594701,
+                "MediaPathName": "Media/en/1008594701.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "plot\\4.0\\en_vo_story_m0404_mixed_f.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [
+              {
+                "Type": "EWwiseGroupType::State",
+                "GroupId": -371815544,
+                "ID": 0,
+                "DebugName": "boss_4_0_laodie_04"
+              }
+            ],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_all_sound_m0404"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1735860046,
+            "LanguageName": "ja",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 4154420347,
+            "SoundBanks": [
+              {
+                "SoundBankId": 4154420347,
+                "SoundBankPathName": "Event/ja/play_all_sound_m0404.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_all_sound_m0404",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 886217384,
+                "MediaPathName": "Media/886217384.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Plot_LevelA\\4.0\\sfx_lva_m0404.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 179247400,
+                "MediaPathName": "Media/ja/179247400.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "plot\\4.0\\ja_vo_story_m0404_mixed_m.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 737194638,
+                "MediaPathName": "Media/ja/737194638.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "plot\\4.0\\ja_vo_story_m0404_mixed_f.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [
+              {
+                "Type": "EWwiseGroupType::State",
+                "GroupId": -371815544,
+                "ID": 0,
+                "DebugName": "boss_4_0_laodie_04"
+              }
+            ],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_all_sound_m0404"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1719082483,
+            "LanguageName": "ko",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 4154420347,
+            "SoundBanks": [
+              {
+                "SoundBankId": 4154420347,
+                "SoundBankPathName": "Event/ko/play_all_sound_m0404.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_all_sound_m0404",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 886217384,
+                "MediaPathName": "Media/886217384.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Plot_LevelA\\4.0\\sfx_lva_m0404.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 997969944,
+                "MediaPathName": "Media/ko/997969944.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "plot\\4.0\\ko_vo_story_m0404_mixed_m.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 146145471,
+                "MediaPathName": "Media/ko/146145471.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "plot\\4.0\\ko_vo_story_m0404_mixed_f.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [
+              {
+                "Type": "EWwiseGroupType::State",
+                "GroupId": -371815544,
+                "ID": 0,
+                "DebugName": "boss_4_0_laodie_04"
+              }
+            ],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_all_sound_m0404"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1467418007,
+            "LanguageName": "zh",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsDefault"
+          },
+          "Value": {
+            "EventId": 4154420347,
+            "SoundBanks": [
+              {
+                "SoundBankId": 4154420347,
+                "SoundBankPathName": "Event/zh/play_all_sound_m0404.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_all_sound_m0404",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 886217384,
+                "MediaPathName": "Media/886217384.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Plot_LevelA\\4.0\\sfx_lva_m0404.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 678589852,
+                "MediaPathName": "Media/zh/678589852.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "plot\\4.0\\zh_vo_story_m0404_mixed_m.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 623616022,
+                "MediaPathName": "Media/zh/623616022.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "plot\\4.0\\zh_vo_story_m0404_mixed_f.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [
+              {
+                "Type": "EWwiseGroupType::State",
+                "GroupId": -371815544,
+                "ID": 0,
+                "DebugName": "boss_4_0_laodie_04"
+              }
+            ],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_all_sound_m0404"
+          }
+        }
+      ],
+      "DebugName": "play_all_sound_m0404",
+      "EventId": 4154420347
+    },
+    "MaximumDuration": 51.723167,
+    "MinimumDuration": 51.723167,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

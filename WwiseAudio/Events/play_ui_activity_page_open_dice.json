@@ -1,0 +1,69 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_ui_activity_page_open_dice",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_ui_activity_page_open_dice",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3855827909,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3855827909,
+                "SoundBankPathName": "Event/play_ui_activity_page_open_dice.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_ui_activity_page_open_dice",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 113953562,
+                "MediaPathName": "Media/113953562.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\UI\\sfx_ui_page\\branch_4,0\\dice_normal\\ui_activity_page_open_dice.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 413378597,
+                "MediaPathName": "Media/413378597.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\UI\\sfx_ui_page\\branch_4,0\\dice_normal\\ui_music_activity_dice.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_ui_activity_page_open_dice"
+          }
+        }
+      ],
+      "DebugName": "play_ui_activity_page_open_dice",
+      "EventId": 3855827909
+    },
+    "MaximumDuration": 3.5,
+    "MinimumDuration": 3.5,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

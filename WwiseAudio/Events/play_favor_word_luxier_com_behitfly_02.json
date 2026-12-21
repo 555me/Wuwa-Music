@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_favor_word_luxier_com_behitfly_02",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_favor_word_luxier_com_behitfly_02",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 642449672,
+            "SoundBanks": [
+              {
+                "SoundBankId": 642449672,
+                "SoundBankPathName": "Event/play_favor_word_luxier_com_behitfly_02.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_favor_word_luxier_com_behitfly_02",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 710989158,
+                "MediaPathName": "Media/710989158.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\luxier\\zh_vo_luxier_com_behitfly_02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 324021567,
+                "MediaPathName": "Media/324021567.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\luxier\\ja_vo_luxier_com_behitfly_02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 303298350,
+                "MediaPathName": "Media/303298350.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\luxier\\en_vo_luxier_com_behitfly_02_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 733071548,
+                "MediaPathName": "Media/733071548.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\luxier\\ko_vo_luxier_com_behitfly_02_word.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_favor_word_luxier_com_behitfly_02"
+          }
+        }
+      ],
+      "DebugName": "play_favor_word_luxier_com_behitfly_02",
+      "EventId": 642449672
+    },
+    "MaximumDuration": 2.262625,
+    "MinimumDuration": 1.5194792,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

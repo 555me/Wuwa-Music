@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_ls_monsterborn3_1z",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_ls_monsterborn3_1z",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 806006488,
+            "SoundBanks": [
+              {
+                "SoundBankId": 806006488,
+                "SoundBankPathName": "Event/play_sfx_gp_ls_monsterborn3_1z.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_ls_monsterborn3_1z",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 540989912,
+                "MediaPathName": "Media/540989912.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_HYH\\sfx_gp_ls_monsterborn3_1z.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_ls_monsterborn3_1z"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_ls_monsterborn3_1z",
+      "EventId": 806006488
+    },
+    "MaximumDuration": 3.6683543,
+    "MinimumDuration": 3.6683543,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

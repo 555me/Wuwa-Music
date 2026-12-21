@@ -1,0 +1,99 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_role_anna_hit_magic_l1",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_role_anna_hit_magic_l1",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 581578181,
+            "SoundBanks": [
+              {
+                "SoundBankId": 581578181,
+                "SoundBankPathName": "Event/play_role_anna_hit_magic_l1.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_role_anna_hit_magic_l1",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 262351498,
+                "MediaPathName": "Media/262351498.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Anna\\Hit\\role_Anna_hit_magic_l1_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 689028060,
+                "MediaPathName": "Media/689028060.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Anna\\Hit\\role_Anna_hit_magic_l1_05.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 740859941,
+                "MediaPathName": "Media/740859941.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Anna\\Hit\\role_Anna_hit_magic_l1_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 901371376,
+                "MediaPathName": "Media/901371376.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Anna\\Hit\\role_Anna_hit_magic_l1_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1003605605,
+                "MediaPathName": "Media/1003605605.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "role\\role_bat_Anna\\Hit\\role_Anna_hit_magic_l1_02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_role_anna_hit_magic_l1"
+          }
+        }
+      ],
+      "DebugName": "play_role_anna_hit_magic_l1",
+      "EventId": 581578181
+    },
+    "MaximumDuration": 1.0594631,
+    "MinimumDuration": 0.9715319,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

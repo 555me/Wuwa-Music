@@ -1,0 +1,79 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_test_spatial_mon_jtsheshou_tripleshot",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_test_spatial_mon_jtsheshou_tripleshot",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1416599643,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2524387888,
+                "SoundBankPathName": "Event/play_test_combat_02_medium.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_test_combat_02_medium",
+                "PackagedFile": null
+              },
+              {
+                "SoundBankId": 2481552290,
+                "SoundBankPathName": "Event/play_test_combat_03_high.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_test_combat_03_high",
+                "PackagedFile": null
+              },
+              {
+                "SoundBankId": 1416599643,
+                "SoundBankPathName": "Event/play_test_spatial_mon_jtsheshou_tripleshot.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_test_spatial_mon_jtsheshou_tripleshot",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 833189619,
+                "MediaPathName": "Media/833189619.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Ordinary\\jtsheshou\\mon_jtsheshou_tripleshot.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_test_spatial_mon_jtsheshou_tripleshot"
+          }
+        }
+      ],
+      "DebugName": "play_test_spatial_mon_jtsheshou_tripleshot",
+      "EventId": 1416599643
+    },
+    "MaximumDuration": 4.745929,
+    "MinimumDuration": 4.745929,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 3000.0
+  }
+]

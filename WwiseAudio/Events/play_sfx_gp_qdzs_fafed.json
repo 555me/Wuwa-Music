@@ -1,0 +1,69 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_qdzs_fafed",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_qdzs_fafed",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 340363497,
+            "SoundBanks": [
+              {
+                "SoundBankId": 340363497,
+                "SoundBankPathName": "Event/play_sfx_gp_qdzs_fafed.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_qdzs_fafed",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 455381920,
+                "MediaPathName": "Media/455381920.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\UI\\sfx_ui_page\\ui_jingjichang_card_unlock.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 656826289,
+                "MediaPathName": "Media/656826289.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\amb\\amb_interact\\amb_interact_mingjing_electball_get.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_qdzs_fafed"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_qdzs_fafed",
+      "EventId": 340363497
+    },
+    "MaximumDuration": 1.9506942,
+    "MinimumDuration": 1.9506942,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 500.0
+  }
+]

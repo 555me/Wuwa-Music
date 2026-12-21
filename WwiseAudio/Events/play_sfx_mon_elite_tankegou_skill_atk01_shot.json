@@ -1,0 +1,99 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_elite_tankegou_skill_atk01_shot",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_elite_tankegou_skill_atk01_shot",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2439757902,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2439757902,
+                "SoundBankPathName": "Event/play_sfx_mon_elite_tankegou_skill_atk01_shot.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_elite_tankegou_skill_atk01_shot",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 73009805,
+                "MediaPathName": "Media/73009805.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Elite\\tankegou\\sfx_mon_elite_tankegou_skill_atk01_shot_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 88592915,
+                "MediaPathName": "Media/88592915.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Elite\\tankegou\\sfx_mon_elite_tankegou_skill_atk01_shot_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 583234361,
+                "MediaPathName": "Media/583234361.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Elite\\tankegou\\sfx_mon_elite_tankegou_skill_atk01_shot_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 672650397,
+                "MediaPathName": "Media/672650397.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Elite\\tankegou\\sfx_mon_elite_tankegou_skill_atk01_shot_05.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 927560251,
+                "MediaPathName": "Media/927560251.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Elite\\tankegou\\sfx_mon_elite_tankegou_skill_atk01_shot_03.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_elite_tankegou_skill_atk01_shot"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_elite_tankegou_skill_atk01_shot",
+      "EventId": 2439757902
+    },
+    "MaximumDuration": 2.816875,
+    "MinimumDuration": 2.771875,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

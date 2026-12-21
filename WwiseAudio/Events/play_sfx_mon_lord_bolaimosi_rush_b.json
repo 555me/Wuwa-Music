@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_mon_lord_bolaimosi_rush_b",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_mon_lord_bolaimosi_rush_b",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 49109964,
+            "SoundBanks": [
+              {
+                "SoundBankId": 49109964,
+                "SoundBankPathName": "Event/play_sfx_mon_lord_bolaimosi_Rush_B.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_mon_lord_bolaimosi_Rush_B",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 707760209,
+                "MediaPathName": "Media/707760209.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\Enemy\\Lord\\bolaimosi\\sfx_mon_lord_bolaimosi_Rush_B.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_mon_lord_bolaimosi_Rush_B"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_mon_lord_bolaimosi_Rush_B",
+      "EventId": 49109964
+    },
+    "MaximumDuration": 2.0385833,
+    "MinimumDuration": 2.0385833,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 20000.0
+  }
+]

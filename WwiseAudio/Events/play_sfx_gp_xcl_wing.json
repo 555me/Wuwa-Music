@@ -1,0 +1,109 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_xcl_wing",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_xcl_wing",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1820066415,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1820066415,
+                "SoundBankPathName": "Event/play_sfx_gp_xcl_wing.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_xcl_wing",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 30380969,
+                "MediaPathName": "Media/30380969.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WCJ\\sfx_gp_xcl\\sfx_gp_xcl_wing_04.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 476402087,
+                "MediaPathName": "Media/476402087.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WCJ\\sfx_gp_xcl\\sfx_gp_xcl_wing_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 511884517,
+                "MediaPathName": "Media/511884517.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WCJ\\sfx_gp_xcl\\sfx_gp_xcl_wing_06.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 698195208,
+                "MediaPathName": "Media/698195208.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WCJ\\sfx_gp_xcl\\sfx_gp_xcl_wing_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 824624200,
+                "MediaPathName": "Media/824624200.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WCJ\\sfx_gp_xcl\\sfx_gp_xcl_wing_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 898045317,
+                "MediaPathName": "Media/898045317.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WCJ\\sfx_gp_xcl\\sfx_gp_xcl_wing_05.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_xcl_wing"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_xcl_wing",
+      "EventId": 1820066415
+    },
+    "MaximumDuration": 2.2063982,
+    "MinimumDuration": 1.9029983,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

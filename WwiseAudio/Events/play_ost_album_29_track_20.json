@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_ost_album_29_track_20",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_ost_album_29_track_20",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1897569733,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1897569733,
+                "SoundBankPathName": "Event/play_ost_album_29_track_20.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_ost_album_29_track_20",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 957643110,
+                "MediaPathName": "Media/957643110.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_phonograph_albums\\ost_album_29\\ost-album29_20_심월과 달의 노래 · 어디로 향하는가-all-full-null-null.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_ost_album_29_track_20"
+          }
+        }
+      ],
+      "DebugName": "play_ost_album_29_track_20",
+      "EventId": 1897569733
+    },
+    "MaximumDuration": 214.80681,
+    "MinimumDuration": 214.80681,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 2000.0
+  }
+]

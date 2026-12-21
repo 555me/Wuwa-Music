@@ -1,0 +1,79 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_test_spatial_mon_jtsheshou_exshot",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_test_spatial_mon_jtsheshou_exshot",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3702004732,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3702004732,
+                "SoundBankPathName": "Event/play_test_spatial_mon_jtsheshou_exshot.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_test_spatial_mon_jtsheshou_exshot",
+                "PackagedFile": null
+              },
+              {
+                "SoundBankId": 2524387888,
+                "SoundBankPathName": "Event/play_test_combat_02_medium.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_test_combat_02_medium",
+                "PackagedFile": null
+              },
+              {
+                "SoundBankId": 2481552290,
+                "SoundBankPathName": "Event/play_test_combat_03_high.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_test_combat_03_high",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 823847818,
+                "MediaPathName": "Media/823847818.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Ordinary\\jtsheshou\\mon_jtsheshou_exshot.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_test_spatial_mon_jtsheshou_exshot"
+          }
+        }
+      ],
+      "DebugName": "play_test_spatial_mon_jtsheshou_exshot",
+      "EventId": 3702004732
+    },
+    "MaximumDuration": 1.9737709,
+    "MinimumDuration": 1.9737709,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 3000.0
+  }
+]

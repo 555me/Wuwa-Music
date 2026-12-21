@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_sfx_gp_newspaper_collect",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_sfx_gp_newspaper_collect",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 4247405592,
+            "SoundBanks": [
+              {
+                "SoundBankId": 4247405592,
+                "SoundBankPathName": "Event/play_sfx_gp_newspaper_collect.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_sfx_gp_newspaper_collect",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 95138869,
+                "MediaPathName": "Media/95138869.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\gameplay\\4_0\\4_0_gp_WCJ\\sfx_gp_newspaper_collect.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_sfx_gp_newspaper_collect"
+          }
+        }
+      ],
+      "DebugName": "play_sfx_gp_newspaper_collect",
+      "EventId": 4247405592
+    },
+    "MaximumDuration": 0.59477085,
+    "MinimumDuration": 0.59477085,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_role_mechalink_qingxiao_skill01",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_role_mechalink_qingxiao_skill01",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2793391427,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2793391427,
+                "SoundBankPathName": "Event/play_role_mechalink_qingxiao_skill01.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_role_mechalink_qingxiao_skill01",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 66974501,
+                "MediaPathName": "Media/66974501.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\UI\\sfx_ui_page\\branch_4,0\\mechalink\\role_mechalink_qingxiao_skill01_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 258150218,
+                "MediaPathName": "Media/258150218.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\UI\\sfx_ui_page\\branch_4,0\\mechalink\\role_mechalink_qingxiao_skill01_03.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 358864824,
+                "MediaPathName": "Media/358864824.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\UI\\sfx_ui_page\\branch_4,0\\mechalink\\role_mechalink_qingxiao_skill01_01.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_role_mechalink_qingxiao_skill01"
+          }
+        }
+      ],
+      "DebugName": "play_role_mechalink_qingxiao_skill01",
+      "EventId": 2793391427
+    },
+    "MaximumDuration": 4.389974,
+    "MinimumDuration": 4.143584,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 5000.0
+  }
+]

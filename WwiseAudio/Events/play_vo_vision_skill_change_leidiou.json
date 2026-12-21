@@ -1,0 +1,299 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_vo_vision_skill_change_leidiou",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_vo_vision_skill_change_leidiou",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 1819748192,
+            "LanguageName": "en",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 3548376085,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3548376085,
+                "SoundBankPathName": "Event/en/play_vo_vision_skill_change_leidiou.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_vision_skill_change_leidiou",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 181044367,
+                "MediaPathName": "Media/en/181044367.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\leidiou\\en_vo_mon_leidiou_patroltofight_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 525839053,
+                "MediaPathName": "Media/en/525839053.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\leidiou\\en_vo_mon_leidiou_atk01_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 721788347,
+                "MediaPathName": "Media/en/721788347.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\leidiou\\en_vo_mon_leidiou_atk01_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 861577461,
+                "MediaPathName": "Media/en/861577461.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\leidiou\\en_vo_mon_leidiou_patroltofight_02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_vision_skill_change_leidiou"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1735860046,
+            "LanguageName": "ja",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 3548376085,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3548376085,
+                "SoundBankPathName": "Event/ja/play_vo_vision_skill_change_leidiou.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_vision_skill_change_leidiou",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 451442696,
+                "MediaPathName": "Media/ja/451442696.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\leidiou\\ja_vo_mon_leidiou_patroltofight_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 785746536,
+                "MediaPathName": "Media/ja/785746536.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\leidiou\\ja_vo_mon_leidiou_atk01_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 812486906,
+                "MediaPathName": "Media/ja/812486906.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\leidiou\\ja_vo_mon_leidiou_atk01_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 1030510382,
+                "MediaPathName": "Media/ja/1030510382.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\leidiou\\ja_vo_mon_leidiou_patroltofight_01.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_vision_skill_change_leidiou"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1719082483,
+            "LanguageName": "ko",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 3548376085,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3548376085,
+                "SoundBankPathName": "Event/ko/play_vo_vision_skill_change_leidiou.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_vision_skill_change_leidiou",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 284625226,
+                "MediaPathName": "Media/ko/284625226.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\leidiou\\ko_vo_mon_leidiou_patroltofight_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 356059751,
+                "MediaPathName": "Media/ko/356059751.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\leidiou\\ko_vo_mon_leidiou_atk01_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 540916248,
+                "MediaPathName": "Media/ko/540916248.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\leidiou\\ko_vo_mon_leidiou_atk01_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 832159741,
+                "MediaPathName": "Media/ko/832159741.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\leidiou\\ko_vo_mon_leidiou_patroltofight_02.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_vision_skill_change_leidiou"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 1467418007,
+            "LanguageName": "zh",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsDefault"
+          },
+          "Value": {
+            "EventId": 3548376085,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3548376085,
+                "SoundBankPathName": "Event/zh/play_vo_vision_skill_change_leidiou.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_vo_vision_skill_change_leidiou",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 112227304,
+                "MediaPathName": "Media/zh/112227304.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\leidiou\\zh_vo_mon_leidiou_patroltofight_01.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 373158782,
+                "MediaPathName": "Media/zh/373158782.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\leidiou\\zh_vo_mon_leidiou_patroltofight_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 593066461,
+                "MediaPathName": "Media/zh/593066461.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\leidiou\\zh_vo_mon_leidiou_atk01_02.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 811119642,
+                "MediaPathName": "Media/zh/811119642.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "enemy\\branch_4,0\\leidiou\\zh_vo_mon_leidiou_atk01_01.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_vo_vision_skill_change_leidiou"
+          }
+        }
+      ],
+      "DebugName": "play_vo_vision_skill_change_leidiou",
+      "EventId": 3548376085
+    },
+    "MaximumDuration": 3.37575,
+    "MinimumDuration": 1.3,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

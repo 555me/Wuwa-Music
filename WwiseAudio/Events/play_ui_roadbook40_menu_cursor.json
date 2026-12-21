@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_ui_roadbook40_menu_cursor",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_ui_roadbook40_menu_cursor",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3541246813,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3541246813,
+                "SoundBankPathName": "Event/play_ui_roadbook40_menu_cursor.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_ui_roadbook40_menu_cursor",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 943792211,
+                "MediaPathName": "Media/943792211.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\UI\\sfx_ui_page\\branch_4,0\\roadbook40\\ui_roadbook40_menu_cursor.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_ui_roadbook40_menu_cursor"
+          }
+        }
+      ],
+      "DebugName": "play_ui_roadbook40_menu_cursor",
+      "EventId": 3541246813
+    },
+    "MaximumDuration": 0.69854164,
+    "MinimumDuration": 0.69854164,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

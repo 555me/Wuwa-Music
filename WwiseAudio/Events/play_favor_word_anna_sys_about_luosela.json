@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_favor_word_anna_sys_about_luosela",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_favor_word_anna_sys_about_luosela",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1832612530,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1832612530,
+                "SoundBankPathName": "Event/play_favor_word_anna_sys_about_luosela.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_favor_word_anna_sys_about_luosela",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 843657248,
+                "MediaPathName": "Media/843657248.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\anna\\ko_vo_anna_sys_about_luosela_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 266355982,
+                "MediaPathName": "Media/266355982.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\anna\\zh_vo_anna_sys_about_luosela_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 325590716,
+                "MediaPathName": "Media/325590716.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\anna\\en_vo_anna_sys_about_luosela_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 612729146,
+                "MediaPathName": "Media/612729146.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\anna\\ja_vo_anna_sys_about_luosela_word.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_favor_word_anna_sys_about_luosela"
+          }
+        }
+      ],
+      "DebugName": "play_favor_word_anna_sys_about_luosela",
+      "EventId": 1832612530
+    },
+    "MaximumDuration": 42.31773,
+    "MinimumDuration": 29.892208,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

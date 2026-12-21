@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_role_vision_ordinary_leidiou_atk01_2",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_role_vision_ordinary_leidiou_atk01_2",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2416434885,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2416434885,
+                "SoundBankPathName": "Event/play_role_vision_ordinary_leidiou_atk01_2.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_role_vision_ordinary_leidiou_atk01_2",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 564104307,
+                "MediaPathName": "Media/564104307.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "SFX\\Enemy\\Vision\\role_vision_ordinary_leidiou_atk01_2.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_role_vision_ordinary_leidiou_atk01_2"
+          }
+        }
+      ],
+      "DebugName": "play_role_vision_ordinary_leidiou_atk01_2",
+      "EventId": 2416434885
+    },
+    "MaximumDuration": 1.28523,
+    "MinimumDuration": 1.28523,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 3000.0
+  }
+]

@@ -1,0 +1,69 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 1256202815,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1256202815,
+                "SoundBankPathName": "Event/play.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 284226253,
+                "MediaPathName": "Media/284226253.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "sfx_gp_chaoxi_tower_close_shake.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 752728867,
+                "MediaPathName": "Media/752728867.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "sfx_gp_chaoxi_seq_light.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play"
+          }
+        }
+      ],
+      "DebugName": "play",
+      "EventId": 1256202815
+    },
+    "MaximumDuration": 7.4,
+    "MinimumDuration": 7.4,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

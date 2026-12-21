@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_mov_gacha_weapon_anna",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_mov_gacha_weapon_anna",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 3118201967,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3118201967,
+                "SoundBankPathName": "Event/play_mov_gacha_weapon_anna.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_mov_gacha_weapon_anna",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 373894040,
+                "MediaPathName": "Media/373894040.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "music_next\\music_ui\\4_0\\mov-gacha_weapon_anna-all-full-null.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_mov_gacha_weapon_anna"
+          }
+        }
+      ],
+      "DebugName": "play_mov_gacha_weapon_anna",
+      "EventId": 3118201967
+    },
+    "MaximumDuration": 11.75,
+    "MinimumDuration": 11.75,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

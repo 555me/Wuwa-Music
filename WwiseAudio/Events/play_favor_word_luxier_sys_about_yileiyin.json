@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_favor_word_luxier_sys_about_yileiyin",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_favor_word_luxier_sys_about_yileiyin",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 115605540,
+            "SoundBanks": [
+              {
+                "SoundBankId": 115605540,
+                "SoundBankPathName": "Event/play_favor_word_luxier_sys_about_yileiyin.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_favor_word_luxier_sys_about_yileiyin",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 128982059,
+                "MediaPathName": "Media/128982059.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\zh\\role\\branch_4,0\\luxier\\zh_vo_luxier_sys_about_yileiyin_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 486654810,
+                "MediaPathName": "Media/486654810.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\ja\\role\\branch_4,0\\luxier\\ja_vo_luxier_sys_about_yileiyin_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 193642184,
+                "MediaPathName": "Media/193642184.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\en\\role\\branch_4,0\\luxier\\en_vo_luxier_sys_about_yileiyin_word.wav",
+                "PackagedFile": null
+              },
+              {
+                "MediaId": 476092240,
+                "MediaPathName": "Media/476092240.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "Voices\\ko\\role\\branch_4,0\\luxier\\ko_vo_luxier_sys_about_yileiyin_word.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_favor_word_luxier_sys_about_yileiyin"
+          }
+        }
+      ],
+      "DebugName": "play_favor_word_luxier_sys_about_yileiyin",
+      "EventId": 115605540
+    },
+    "MaximumDuration": 37.35521,
+    "MinimumDuration": 28.066334,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]

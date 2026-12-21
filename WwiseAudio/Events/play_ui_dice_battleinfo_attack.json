@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "play_ui_dice_battleinfo_attack",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "Client/Content/Aki/WwiseAudio/Events/play_ui_dice_battleinfo_attack",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 0,
+            "LanguageName": "SFX",
+            "LanguageRequirement": "EWwiseLanguageRequirement::SFX"
+          },
+          "Value": {
+            "EventId": 2581150762,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2581150762,
+                "SoundBankPathName": "Event/play_ui_dice_battleinfo_attack.bnk",
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "play_ui_dice_battleinfo_attack",
+                "PackagedFile": null
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 783352221,
+                "MediaPathName": "Media/783352221.wem",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 16,
+                "bDeviceMemory": false,
+                "bStreaming": true,
+                "DebugName": "SFX\\UI\\sfx_ui_page\\branch_4,0\\dice_ingame\\ui_dice_battleinfo_attack.wav",
+                "PackagedFile": null
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "play_ui_dice_battleinfo_attack"
+          }
+        }
+      ],
+      "DebugName": "play_ui_dice_battleinfo_attack",
+      "EventId": 2581150762
+    },
+    "MaximumDuration": 3.6333334,
+    "MinimumDuration": 3.6333334,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 0.0
+  }
+]
